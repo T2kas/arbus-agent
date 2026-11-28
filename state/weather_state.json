@@ -18985,29 +18985,24 @@
    }
   },
   "model_target": {
-   "a32c202e-0dcb-4980-9d0a-5d566b3475d0": 47.68,
-   "b4b11955-07ea-43f2-8756-910aaa059b11": 50.49,
-   "cba8b9a6-fd54-42fb-b1ce-acc435723efa": 1.84
-  },
-  "mt_v": 2,
-  "pending_target": {
-   "a32c202e-0dcb-4980-9d0a-5d566b3475d0": 52.13,
+   "a32c202e-0dcb-4980-9d0a-5d566b3475d0": 52.12,
    "b4b11955-07ea-43f2-8756-910aaa059b11": 46.88,
    "cba8b9a6-fd54-42fb-b1ce-acc435723efa": 1.0
   },
+  "mt_v": 2,
   "reprice": {
    "floor": -4.1,
-   "lead": 0.53,
+   "lead": 0.47,
    "models": {
-    "ecmwf_aifs025_single": -4.6,
+    "ecmwf_aifs025_single": -4.0,
     "icon_seamless": -2.4,
     "ukmo_seamless": -2.9
    },
-   "move_pp": 5.0,
-   "mu": -3.42,
-   "sigma": 1.07
+   "move_pp": 4.4,
+   "mu": -3.12,
+   "sigma": 0.83
   },
-  "repriced_at": "2026-11-28T22:21:01.565701+00:00",
+  "repriced_at": "2026-11-28T23:45:48.842992+00:00",
   "resolved": false,
   "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
   "station": "vilniaus-ams"
