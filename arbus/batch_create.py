@@ -30,6 +30,13 @@ def load(path: str) -> list[dict]:
 def validate(spec: dict, now: datetime | None = None) -> list[str]:
     """Problems with one spec ([] = valid)."""
     now = now or datetime.now(timezone.utc)
+    if spec.get("update_only"):
+        # {"title", "update_only": true, "image_url" or "image_file"}: swaps the picture of an
+        # existing market, never creates one, so nothing else is needed or checked.
+        errs = [] if spec.get("title") else ["missing title"]
+        if not spec.get("image_file") and not str(spec.get("image_url") or "").startswith("https://"):
+            errs.append("update_only needs image_file or an https image_url")
+        return errs
     errs = [f"missing {k}" for k in REQUIRED if spec.get(k) in (None, "", [])]
     if errs:
         return errs
@@ -131,6 +138,25 @@ def run(path: str, *, dry_run: bool, alert: bool = True) -> tuple[list[dict], st
     reports = []
     for s in specs:
         title = s["title"].strip()
+        if s.get("update_only"):
+            row = _open_row(rows, title)
+            if row is None:
+                reports.append({"status": "skipped", "title": title, "detail": "no open market with this title"})
+                continue
+            url = with_vs_image(s).get("image_url") if s.get("image_file") else s.get("image_url")
+            if not url:
+                reports.append({"status": "error", "title": title, "detail": "picture upload failed"})
+                continue
+            if url == row.get("image_url"):
+                reports.append({"status": "skipped", "title": title, "detail": "picture already set"})
+                continue
+            if dry_run:
+                reports.append({"status": "would-update", "title": title, "detail": url})
+                continue
+            ok3, d3 = app_api.update_market(row, image_url=url)
+            reports.append({"status": "updated" if ok3 else "error", "title": title,
+                            "detail": "picture replaced" if ok3 else f"picture: {d3}"})
+            continue
         structure = s.get("outcome_structure") or "single_outcome"
         if title in have:
             row = _open_row(rows, title)

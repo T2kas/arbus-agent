@@ -402,7 +402,9 @@ CITIES = {
     "klaipeda": {"station": "klaipedos-ams", "place": "klaipeda",
                  "lat": 55.73135, "lon": 21.09157,
                  "loc": "Klaipėdoje", "gen": "Klaipėdos",
-                 "image": "https://orai.kasvyksta.lt/wp-content/uploads/2023/09/Klaipeda_rez.jpg"},
+                 # Public domain (Wikimedia Commons). The old orai.kasvyksta.lt picture had no CORS
+                 # header, so admin > Įrašai could not export a slideshow with it.
+                 "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Klaipeda_old_town.jpg/1280px-Klaipeda_old_town.jpg"},
 }
 
 
@@ -850,6 +852,17 @@ def _context_text(loc: str, month_name: str, forecast_max: float) -> str:
     )
 
 
+# Picture hosts that send Access-Control-Allow-Origin, so the web admin can put the picture
+# into an exported PNG (Įrašai). A picture from anywhere else is not copied to the next market.
+EMBEDDABLE_HOSTS = ("supabase.co", "arbus.lt", "upload.wikimedia.org")
+
+
+def embeddable_image(url: str) -> bool:
+    from urllib.parse import urlparse
+    host = urlparse(url).hostname or ""
+    return url.startswith("https://") and any(host == h or host.endswith("." + h) for h in EMBEDDABLE_HOSTS)
+
+
 def market_spec(city_key: str, target_iso: str, image_url: str = "",
                 sigma: float | None = None, tz: ZoneInfo | None = None,
                 now: datetime | None = None, bias: float | None = None) -> dict | None:
@@ -911,7 +924,7 @@ def plan_new_markets(existing_rows: list[dict], now: datetime, tz: ZoneInfo,
         station, iso = wt
         have.add((station, iso))
         img = str(m.get("image_url") or "")
-        if img and station not in images:               # newest image per station
+        if img and station not in images and embeddable_image(img):   # newest usable image per station
             images[station] = img
     specs = []
     for n in range(1, horizon + 1):

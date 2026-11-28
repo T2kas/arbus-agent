@@ -301,7 +301,7 @@ def test_plan_skips_existing_and_reuses_city_image(monkeypatch):
     monkeypatch.setattr(weather, "models_forecast_max", lambda city, iso: {})
     tz = weather._tz()
     now = datetime(2026, 9, 9, 20, 0, tzinfo=_tz2.utc)
-    existing = [{"id": "v10", "category": "orai", "image_url": "vilnius.png",
+    existing = [{"id": "v10", "category": "orai", "image_url": "https://x.supabase.co/vilnius.png",
                  "title": "Aukščiausia temperatūra Vilniuje rugsėjo 10 d.?",
                  "subtitle": "2026 m. rugsėjo 10 d."}]      # Vilnius 09-10 already exists
     specs = weather.plan_new_markets(existing, now, tz)     # horizon 2 → 09-10, 09-11
@@ -310,7 +310,7 @@ def test_plan_skips_existing_and_reuses_city_image(monkeypatch):
     assert ("kaunas", "2026-09-10") in made
     assert made >= {("vilnius", "2026-09-11"), ("kaunas", "2026-09-11")}
     vil = next(s for s in specs if s["city"] == "vilnius")
-    assert vil["image_url"] == "vilnius.png"                # reused the city's image
+    assert vil["image_url"] == "https://x.supabase.co/vilnius.png"                # reused the city's image
 
 
 def test_create_markets_calls_rpc_per_spec(monkeypatch):
@@ -655,3 +655,10 @@ def test_reprice_failure_alerts_once(monkeypatch):
         _rp(m, st, now, root=root)
         _rp(m, st, now, root=root)
     assert len(msgs) == 1 and "reprice_market.sql" in msgs[0]
+
+
+def test_only_embeddable_pictures_are_reused_and_klaipeda_default_is_embeddable():
+    from arbus import weather
+    assert weather.embeddable_image(weather.CITIES["klaipeda"]["image"])
+    assert not weather.embeddable_image("https://orai.kasvyksta.lt/wp-content/uploads/2023/09/Klaipeda_rez.jpg")
+    assert not weather.embeddable_image("https://evilarbus.lt/x.jpg")

@@ -1,0 +1,25 @@
+[
+ {
+  "title": "Mantas Rimdeika vs Nico Horta",
+  "update_only": true,
+  "image_file": "assets/posters/utma21-rimdeika-horta.png",
+  "note": "Official poster moved to Supabase: uniquetma.com sends no CORS header, so admin > Įrašai could not export PNGs with it."
+ },
+ {
+  "title": "Aukščiausia temperatūra Klaipėdoje lapkričio 29 d.?",
+  "update_only": true,
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Klaipeda_old_town.jpg/1280px-Klaipeda_old_town.jpg",
+  "note": "orai.kasvyksta.lt sends no CORS header; public-domain Wikimedia Commons photo instead."
+ },
+ {
+  "title": "Aukščiausia temperatūra Klaipėdoje lapkričio 28 d.?",
+  "update_only": true,
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Klaipeda_old_town.jpg/1280px-Klaipeda_old_town.jpg"
+ },
+ {
+  "title": "Aukščiausia temperatūra Klaipėdoje lapkričio 30 d.?",
+  "update_only": true,
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Klaipeda_old_town.jpg/1280px-Klaipeda_old_town.jpg",
+  "note": "Only if the weather bot created it before this fix; skipped otherwise (update_only never creates)."
+ }
+]

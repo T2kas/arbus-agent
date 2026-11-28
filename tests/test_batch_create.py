@@ -244,3 +244,27 @@ def test_rerun_replaces_picture_of_existing_market(monkeypatch, tmp_path):
     reports, err = batch_create.run(str(batch), dry_run=False, alert=False)
     assert err == "" and reports[0]["status"] == "updated"
     assert calls == [{"image_url": "https://new/batch-a-vs-b-poster.png"}]
+
+
+def test_update_only_never_creates_and_swaps_picture(monkeypatch, tmp_path):
+    import json
+    from arbus import app as app_api, batch_create
+    batch = tmp_path / "b.json"
+    batch.write_text(json.dumps([
+        {"title": "Live one", "update_only": True, "image_url": "https://upload.wikimedia.org/x.jpg"},
+        {"title": "Missing one", "update_only": True, "image_url": "https://upload.wikimedia.org/x.jpg"}]))
+    row = {"id": "m1", "title": "Live one", "status": "closed", "image_url": "https://orai.kasvyksta.lt/a.jpg"}
+    monkeypatch.setattr(app_api, "markets", lambda *a, **k: ([row], ""))
+    monkeypatch.setattr(app_api, "create_market", lambda *a, **k: (_ for _ in ()).throw(AssertionError("created")))
+    calls = []
+    monkeypatch.setattr(app_api, "update_market", lambda r, **k: calls.append((r["id"], k)) or (True, "ok"))
+    reports, err = batch_create.run(str(batch), dry_run=False, alert=False)
+    assert err == ""
+    assert [r["status"] for r in reports] == ["updated", "skipped"]
+    assert calls == [("m1", {"image_url": "https://upload.wikimedia.org/x.jpg"})]
+
+
+def test_update_only_validation():
+    from arbus import batch_create
+    assert batch_create.validate({"title": "A", "update_only": True, "image_url": "https://x/y.png"}) == []
+    assert batch_create.validate({"title": "A", "update_only": True, "image_url": "http://x"}) != []
