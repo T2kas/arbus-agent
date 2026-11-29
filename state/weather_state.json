@@ -3657,6 +3657,12 @@
    "7fd21bff-f63e-4728-8562-4ae031fa3e32": 1.02
   },
   "mt_v": 2,
+  "pending_target": {
+   "5011df20-fdf2-4a1b-8dab-7f4d4fbe221a": 1.0,
+   "53f86621-a1bb-4123-b59d-3d9f285e3f09": 49.84,
+   "644fb8b1-0831-4ad2-ad9f-c7beb70cfbee": 48.04,
+   "7fd21bff-f63e-4728-8562-4ae031fa3e32": 1.11
+  },
   "reprice": {
    "floor": null,
    "lead": 1.46,
@@ -10632,10 +10638,10 @@
   },
   "mt_v": 2,
   "pending_target": {
-   "1f22c299-9d2a-478e-990e-9152dbb03d5e": 61.03,
-   "4597ddee-b1ce-4a0c-b091-ddc89e3fbafb": 3.45,
+   "1f22c299-9d2a-478e-990e-9152dbb03d5e": 61.62,
+   "4597ddee-b1ce-4a0c-b091-ddc89e3fbafb": 4.39,
    "c6c300d1-702d-4be8-a4ac-8db56074b4ed": 1.0,
-   "eaadce89-61b3-4b81-a41d-fe4d2d449af3": 34.53
+   "eaadce89-61b3-4b81-a41d-fe4d2d449af3": 33.0
   },
   "reprice": {
    "floor": null,
@@ -13010,10 +13016,10 @@
   },
   "mt_v": 2,
   "pending_target": {
-   "27fae4d1-9e08-44eb-98f5-73060043327f": 9.74,
-   "556fc0b6-e546-4991-b815-ea2699ec777f": 40.42,
-   "9277277c-24c8-4f29-bbf9-0b18c3fbd817": 12.44,
-   "c32bc97b-bebf-4fc1-845a-697673199e45": 37.41
+   "27fae4d1-9e08-44eb-98f5-73060043327f": 10.02,
+   "556fc0b6-e546-4991-b815-ea2699ec777f": 39.99,
+   "9277277c-24c8-4f29-bbf9-0b18c3fbd817": 13.94,
+   "c32bc97b-bebf-4fc1-845a-697673199e45": 36.05
   },
   "reprice": {
    "floor": null,
@@ -19048,29 +19054,24 @@
    }
   },
   "model_target": {
-   "a32c202e-0dcb-4980-9d0a-5d566b3475d0": 55.71,
-   "b4b11955-07ea-43f2-8756-910aaa059b11": 42.54,
-   "cba8b9a6-fd54-42fb-b1ce-acc435723efa": 1.76
-  },
-  "mt_v": 2,
-  "pending_target": {
    "a32c202e-0dcb-4980-9d0a-5d566b3475d0": 57.29,
    "b4b11955-07ea-43f2-8756-910aaa059b11": 40.08,
-   "cba8b9a6-fd54-42fb-b1ce-acc435723efa": 2.64
+   "cba8b9a6-fd54-42fb-b1ce-acc435723efa": 2.63
   },
+  "mt_v": 2,
   "reprice": {
    "floor": -4.1,
-   "lead": 0.45,
+   "lead": 0.3,
    "models": {
     "ecmwf_aifs025_single": -4.0,
-    "icon_seamless": -2.1,
+    "icon_seamless": -1.9,
     "ukmo_seamless": -2.9
    },
-   "move_pp": 4.3,
-   "mu": -3.05,
-   "sigma": 0.92
+   "move_pp": 2.5,
+   "mu": -3.0,
+   "sigma": 0.97
   },
-  "repriced_at": "2026-11-29T00:10:49.164233+00:00",
+  "repriced_at": "2026-11-29T03:40:49.746067+00:00",
   "resolved": false,
   "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
   "station": "vilniaus-ams"
