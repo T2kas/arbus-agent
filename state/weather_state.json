@@ -794,7 +794,7 @@
   "resolved_winner": "Different Dimension, QV – Sakartvelas - Special Version"
  },
  "090a4498-fbdf-480c-8bea-b5c2cd011585": {
-  "checksum": "6ae37b580dc96dc905c88215dfa47f8287c787b3f44536954b70b8807e36e249",
+  "checksum": "9dfc88bb4bb64338d4ebac059c43365bc573c7b36a0efecd4fef9cd77182fb8a",
   "current_maximum": -2.6,
   "date": "2026-11-29",
   "eliminated": [
@@ -874,6 +874,12 @@
     "received_at": "2026-11-29T09:10:54.769322+00:00",
     "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
     "temp": -3.9
+   },
+   "2026-11-29 10:00:00": {
+    "checksum": "9dfc88bb4bb64338d4ebac059c43365bc573c7b36a0efecd4fef9cd77182fb8a",
+    "received_at": "2026-11-29T10:10:47.255275+00:00",
+    "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
+    "temp": -3.5
    }
   },
   "model_target": {
@@ -2852,7 +2858,7 @@
  },
  "159770bf-1661-4270-adb3-7a42a00eb6b4": {},
  "15eb1471-c2eb-415b-a51b-cf603954814a": {
-  "checksum": "fee403458a70439c0bda75f133a91810bab0dd5eea0a4dc165e104257f0c9b4d",
+  "checksum": "6978f6c49708462949ec907dc6a3fbd25e5620062f34f21772f4edc14c86be11",
   "current_maximum": -2.8,
   "date": "2026-11-29",
   "eliminated": [
@@ -2931,6 +2937,12 @@
     "received_at": "2026-11-29T09:10:54.769322+00:00",
     "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
     "temp": -3.5
+   },
+   "2026-11-29 10:00:00": {
+    "checksum": "6978f6c49708462949ec907dc6a3fbd25e5620062f34f21772f4edc14c86be11",
+    "received_at": "2026-11-29T10:10:47.255275+00:00",
+    "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
+    "temp": -3.4
    }
   },
   "model_target": {
@@ -3718,7 +3730,7 @@
   "station": "klaipedos-ams"
  },
  "1adf98a9-52dd-44df-9612-5958ebd4fdb4": {
-  "checksum": "2cae86b5928d0c856a59d0dad7a03b04a97474dd4a14bb994065799ee32da255",
+  "checksum": "b2ea4e7000c623d0c137c8cff1f31c27b3cb23127ecede7c007b64f12756d81a",
   "current_maximum": null,
   "date": "2026-11-30",
   "measurements": {},
@@ -10692,7 +10704,7 @@
   "resolved_source": "https://www.ena.lt/Naujiena/kdk-20261118/"
  },
  "51d16d25-e087-4fa6-8e19-805489eda13d": {
-  "checksum": "6ae37b580dc96dc905c88215dfa47f8287c787b3f44536954b70b8807e36e249",
+  "checksum": "9dfc88bb4bb64338d4ebac059c43365bc573c7b36a0efecd4fef9cd77182fb8a",
   "current_maximum": null,
   "date": "2026-11-30",
   "measurements": {},
@@ -13064,7 +13076,7 @@
   "station": "vilniaus-ams"
  },
  "655e4137-7640-4d8f-a0e1-a5d60b477586": {
-  "checksum": "fee403458a70439c0bda75f133a91810bab0dd5eea0a4dc165e104257f0c9b4d",
+  "checksum": "6978f6c49708462949ec907dc6a3fbd25e5620062f34f21772f4edc14c86be11",
   "current_maximum": null,
   "date": "2026-11-30",
   "measurements": {},
@@ -19062,13 +19074,13 @@
   "period_alerted": true
  },
  "9a4f1993-8e8d-4944-b1b0-e947e42ed790": {
-  "checksum": "2cae86b5928d0c856a59d0dad7a03b04a97474dd4a14bb994065799ee32da255",
-  "current_maximum": -4.1,
+  "checksum": "b2ea4e7000c623d0c137c8cff1f31c27b3cb23127ecede7c007b64f12756d81a",
+  "current_maximum": -3.9,
   "date": "2026-11-29",
   "eliminated": [
    "28bc817f-3bcd-4311-9fe8-76976c7c11cf"
   ],
-  "max_received_at": "2026-11-28T22:10:52.201162+00:00",
+  "max_received_at": "2026-11-29T10:10:47.255275+00:00",
   "measurements": {
    "2026-11-28 22:00:00": {
     "checksum": "36cdf8046d3f47bb8d61b82af12890157529761c7009d59460b3f4b24b576754",
@@ -19141,6 +19153,12 @@
     "received_at": "2026-11-29T09:10:54.769322+00:00",
     "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
     "temp": -4.3
+   },
+   "2026-11-29 10:00:00": {
+    "checksum": "b2ea4e7000c623d0c137c8cff1f31c27b3cb23127ecede7c007b64f12756d81a",
+    "received_at": "2026-11-29T10:10:47.255275+00:00",
+    "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
+    "temp": -3.9
    }
   },
   "model_target": {
@@ -19149,6 +19167,11 @@
    "cba8b9a6-fd54-42fb-b1ce-acc435723efa": 4.11
   },
   "mt_v": 2,
+  "pending_target": {
+   "a32c202e-0dcb-4980-9d0a-5d566b3475d0": 66.89,
+   "b4b11955-07ea-43f2-8756-910aaa059b11": 28.84,
+   "cba8b9a6-fd54-42fb-b1ce-acc435723efa": 4.27
+  },
   "reprice": {
    "floor": -4.1,
    "lead": 0.04,
