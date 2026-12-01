@@ -24093,31 +24093,24 @@
    }
   },
   "model_target": {
-   "03510a6b-6f0e-4cf1-87b8-e665ffb987c8": 0.98,
-   "124e01d4-e35b-4e47-bf2a-257487e22c97": 33.93,
-   "8d177eb1-2e76-49ad-947c-f2ea4ceb5fd0": 0.98,
-   "c4a775e1-d062-4f26-9420-a6657a3864be": 64.1
+   "124e01d4-e35b-4e47-bf2a-257487e22c97": 28.19,
+   "8d177eb1-2e76-49ad-947c-f2ea4ceb5fd0": 0.99,
+   "c4a775e1-d062-4f26-9420-a6657a3864be": 70.82
   },
   "mt_v": 2,
-  "pending_target": {
-   "03510a6b-6f0e-4cf1-87b8-e665ffb987c8": 0.99,
-   "124e01d4-e35b-4e47-bf2a-257487e22c97": 27.88,
-   "8d177eb1-2e76-49ad-947c-f2ea4ceb5fd0": 0.99,
-   "c4a775e1-d062-4f26-9420-a6657a3864be": 70.15
-  },
   "reprice": {
-   "floor": -4.7,
-   "lead": 0.22,
+   "floor": -4.0,
+   "lead": 0.07,
    "models": {
     "ecmwf_aifs025_single": -2.4,
-    "icon_seamless": -3.3,
-    "ukmo_seamless": -1.8
+    "icon_seamless": -3.4,
+    "ukmo_seamless": -2.1
    },
-   "move_pp": 11.5,
-   "mu": -2.31,
-   "sigma": 0.66
+   "move_pp": 6.1,
+   "mu": -2.42,
+   "sigma": 0.64
   },
-  "repriced_at": "2026-12-01T05:45:58.023917+00:00",
+  "repriced_at": "2026-12-01T09:15:50.661450+00:00",
   "resolved": false,
   "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
   "station": "kauno-ams"
