@@ -1144,10 +1144,14 @@ FUEL_CREATE_HOUR = _env_int("FUEL_CREATE_HOUR", 12)
 # left). LEA's live map degalukainos.ena.lt shows stations' prices as they are
 # submitted before 10:00 and voluntary real-time updates (weekends too), so the
 # old 10:00 same-day close let anyone read the answer. The map's average stayed
-# frozen from ~17:00 on 2026-11-03 (A95 1.879 vs bulletin 1.878), so a late
-# evening close gives nothing away. 0 days before = the old same-day close.
+# frozen from ~17:00 on 2026-11-03 (A95 1.879 vs bulletin 1.878) — i.e. the
+# frozen evening map IS the next bulletin. 0 days before = the old same-day close.
+# 2026-12-01 (owner review of benje): all players' fuel buys on D-1 12–16 h
+# returned −57 % (n=37), 16–20 h +13 %, 20–24 h +37 % (n=74) — the day's moves
+# show up on the map in the afternoon. benje: 6/7 wins at avg price 0.27 when
+# buying < 8 h before the 23:30 close. So close 16:00 on D-1.
 FUEL_CLOSE_DAYS_BEFORE = _env_int("FUEL_CLOSE_DAYS_BEFORE", 1)
-FUEL_CLOSE_HOUR = _env_int("FUEL_CLOSE_HOUR", 23)
+FUEL_CLOSE_HOUR = _env_int("FUEL_CLOSE_HOUR", 16)
 # No market when a working day between the base bulletin and the market's date
 # had no bulletin (a holiday like Vėlinės 2026-11-02): the price moved unseen.
 FUEL_SKIP_AFTER_GAP = os.environ.get("FUEL_SKIP_AFTER_GAP", "on").strip().lower() not in (
@@ -1182,7 +1186,7 @@ GAMES_MIN_LEAD_HOURS = _env_int("GAMES_MIN_LEAD_HOURS", 3)   # never open a mark
 GAMES_LIQUIDITY = _env_int("GAMES_LIQUIDITY", 20000)         # owner 2026-11-07: sport 20k (10k since 2026-10-25)
 GAMES_LKL_IMAGE = _env_str("GAMES_LKL_IMAGE", "")             # empty -> the Žalgiris image
 GAMES_TOP_IMAGE = _env_str("GAMES_TOP_IMAGE", "")             # empty -> the TOPLYGA image
-FUEL_CLOSE_MINUTE = _env_int("FUEL_CLOSE_MINUTE", 30)
+FUEL_CLOSE_MINUTE = _env_int("FUEL_CLOSE_MINUTE", 0)
 
 # ── Market health (arbus stats) ─────────────────────────────────────────────
 # A market nobody trades is a wasted slot and, more usefully, evidence about
@@ -1196,3 +1200,10 @@ IMPORTANT_USERS = 10            # distinct users
 # price before it is worth a look. This is the generator's calibration score:
 # a market that opened at 20% and trades at 80% was mispriced at birth.
 CALIBRATION_GAP = 0.25
+
+# ── Date-ladder review freeze (arbus date-freeze) ───────────────────────────
+# Owner 2026-12-01: a cumulative-date market is closed DATE_FREEZE_DAYS before
+# each of its dates and Telegram is told; the owner resolves/reopens it. The
+# ledger remembers each (market, date) so a reopened market is not re-closed.
+DATE_FREEZE_DAYS = _env_int("DATE_FREEZE_DAYS", 5)
+DATE_FREEZE_LEDGER_PATH = os.environ.get("DATE_FREEZE_LEDGER_PATH", "state/date_freeze.json")

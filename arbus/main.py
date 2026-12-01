@@ -546,6 +546,19 @@ def cmd_audit(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_date_freeze(args: argparse.Namespace) -> int:
+    """Close date-ladder markets DATE_FREEZE_DAYS before their next date (Telegram)."""
+    from . import app as app_api, datefreeze
+
+    items = datefreeze.run(apply=not args.dry_run, alert=not args.no_telegram, days=args.days)
+    for it in items:
+        print(f"{'would close' if args.dry_run else 'closed'}: "
+              f"{app_api.question_of(it['market'])} — {it['option'].get('label')}")
+    if not items:
+        print("nothing due")
+    return 0
+
+
 def cmd_create_batch(args: argparse.Namespace) -> int:
     """Create a reviewed batch of markets from a JSON file (needs the service_role
     key). Validates every spec first; skips titles that already exist."""
@@ -1163,6 +1176,12 @@ def main() -> int:
     au.add_argument("--limit", type=int, default=None, help="AI-review only the first N markets")
     au.add_argument("--no-telegram", action="store_true")
     au.set_defaults(func=cmd_audit)
+
+    dfz = sub.add_parser("date-freeze", help="close date-ladder markets N days before each date")
+    dfz.add_argument("--days", type=int, default=None)
+    dfz.add_argument("--dry-run", action="store_true")
+    dfz.add_argument("--no-telegram", action="store_true")
+    dfz.set_defaults(func=cmd_date_freeze)
 
     stt = sub.add_parser("stats", help="market health: dead, important, overdue")
     stt.add_argument("--days", type=int, default=config.DEAD_MARKET_DAYS)

@@ -140,13 +140,13 @@ def test_new_market_reuses_previous_days_image(monkeypatch):
     monkeypatch.setattr(fuel, "latest_lea_price", lambda f, **k: (2.0, "u"))
     existing = _daily_market("benzino A95", "2026 m. rugsėjo 22 d.")
     existing["image_url"] = "https://img/yesterday.jpg"
-    now = datetime(2026, 9, 22, 12, tzinfo=timezone.utc)
+    now = datetime(2026, 9, 22, 9, tzinfo=timezone.utc)      # 12:00 Vilnius, creation time
     specs = fuel.plan_new_markets([existing], now, fuel._tz())
     petrol = [s for s in specs if s["fuel"] == "benzinas"]
     assert petrol and petrol[0]["image_url"] == "https://img/yesterday.jpg"
-    # closes late the evening BEFORE the market's date (Sept 23): LEA's live
-    # map shows the morning submissions
-    assert petrol[0]["closes_at"].startswith("2026-09-22T23:30")
+    # closes 16:00 the day BEFORE the market's date (Sept 23): from the
+    # afternoon LEA's live map already shows the next bulletin
+    assert petrol[0]["closes_at"].startswith("2026-09-22T16:00")
 
 
 def test_new_market_takes_image_from_resolved_fuel_market(monkeypatch):
@@ -156,7 +156,7 @@ def test_new_market_takes_image_from_resolved_fuel_market(monkeypatch):
     monkeypatch.setattr(fuel, "latest_lea_price", lambda f, **k: (2.0, "u"))
     old = _daily_market("benzino A95", "2026 m. rugsėjo 22 d.", resolved=True)
     old["image_url"] = "https://img/resolved.jpg"
-    now = datetime(2026, 9, 22, 12, tzinfo=timezone.utc)
+    now = datetime(2026, 9, 22, 9, tzinfo=timezone.utc)
     specs = fuel.plan_new_markets([], now, fuel._tz(), image_rows=[old])
     by_fuel = {s["fuel"]: s["image_url"] for s in specs}
     assert by_fuel["benzinas"] == "https://img/resolved.jpg"
@@ -308,7 +308,7 @@ def test_monday_market_closes_on_friday_and_holiday_gap_is_skipped(monkeypatch):
                         lambda f, **k: (2.0, "https://www.ena.lt/Naujiena/kdk-20260925/"))
     fri = datetime(2026, 9, 25, 10, tzinfo=timezone.utc)
     specs = fuel.plan_new_markets([], fri, fuel._tz())
-    assert specs and all(s["closes_at"].startswith("2026-09-25T23:30") for s in specs)
+    assert specs and all(s["closes_at"].startswith("2026-09-25T16:00") for s in specs)
     # Monday 2 Nov 2026 (Vėlinės): Tuesday's market would start from Friday's price
     monkeypatch.setattr(fuel, "latest_lea_price",
                         lambda f, **k: (2.0, "https://www.ena.lt/Naujiena/kdk-20261030/"))

@@ -1,0 +1,46 @@
+name: date-freeze
+# Owner 2026-12-01: every date-ladder market ("... iki ...?") is closed 5 days
+# before each of its dates and Telegram is told, so the owner can resolve that
+# date and reopen the market. Hourly, no LLM, costs nothing.
+on:
+  schedule:
+    - cron: "7 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write                    # commit state/date_freeze.json
+
+concurrency:
+  group: date-freeze
+  cancel-in-progress: false
+
+jobs:
+  freeze:
+    if: github.event_name == 'workflow_dispatch' || vars.DATE_FREEZE_ENABLED != 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Close date markets near their date
+        env:
+          PYTHONUNBUFFERED: "1"
+          ARBUS_API_URL: ${{ secrets.ARBUS_API_URL }}
+          ARBUS_API_KEY: ${{ secrets.ARBUS_API_KEY }}
+          ARBUS_WRITE_KEY: ${{ secrets.ARBUS_WRITE_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DATE_FREEZE_DAYS: ${{ vars.DATE_FREEZE_DAYS }}
+        run: python -m arbus date-freeze
+      - name: Commit the ledger if it changed
+        run: |
+          git config user.name "arbus-bot"
+          git config user.email "arbus-bot@users.noreply.github.com"
+          git add state/date_freeze.json 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "date-freeze ledger $(date -u +%FT%TZ) [skip ci]"
+          git pull --rebase origin "${GITHUB_REF_NAME}" || true
+          git push || true
