@@ -101,7 +101,7 @@ def run(*, apply: bool = True, alert: bool = True, now: datetime | None = None,
     if apply and items:
         _save(path, done)
     if alert and (lines or failed):
-        text = (f"⏸ Užklausinta {days} d. prieš datą — peržiūrėk, išspręsk datą, jei jau aišku, "
+        text = (f"🔒 Rinka uždaryta {days} d. prieš datą — peržiūrėk, išspręsk datą, jei jau aišku, "
                 f"ir atidaryk rinką:\n\n" + "\n".join(lines))
         if failed:
             text += "\n\n⚠️ Nepavyko uždaryti:\n" + "\n".join(failed)

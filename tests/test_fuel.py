@@ -144,9 +144,9 @@ def test_new_market_reuses_previous_days_image(monkeypatch):
     specs = fuel.plan_new_markets([existing], now, fuel._tz())
     petrol = [s for s in specs if s["fuel"] == "benzinas"]
     assert petrol and petrol[0]["image_url"] == "https://img/yesterday.jpg"
-    # closes 16:00 the day BEFORE the market's date (Sept 23): from the
+    # closes 18:00 the day BEFORE the market's date (Sept 23): from the
     # afternoon LEA's live map already shows the next bulletin
-    assert petrol[0]["closes_at"].startswith("2026-09-22T16:00")
+    assert petrol[0]["closes_at"].startswith("2026-09-22T18:00")
 
 
 def test_new_market_takes_image_from_resolved_fuel_market(monkeypatch):
@@ -308,7 +308,7 @@ def test_monday_market_closes_on_friday_and_holiday_gap_is_skipped(monkeypatch):
                         lambda f, **k: (2.0, "https://www.ena.lt/Naujiena/kdk-20260925/"))
     fri = datetime(2026, 9, 25, 10, tzinfo=timezone.utc)
     specs = fuel.plan_new_markets([], fri, fuel._tz())
-    assert specs and all(s["closes_at"].startswith("2026-09-25T16:00") for s in specs)
+    assert specs and all(s["closes_at"].startswith("2026-09-25T18:00") for s in specs)
     # Monday 2 Nov 2026 (Vėlinės): Tuesday's market would start from Friday's price
     monkeypatch.setattr(fuel, "latest_lea_price",
                         lambda f, **k: (2.0, "https://www.ena.lt/Naujiena/kdk-20261030/"))

@@ -1149,9 +1149,11 @@ FUEL_CREATE_HOUR = _env_int("FUEL_CREATE_HOUR", 12)
 # 2026-12-01 (owner review of benje): all players' fuel buys on D-1 12–16 h
 # returned −57 % (n=37), 16–20 h +13 %, 20–24 h +37 % (n=74) — the day's moves
 # show up on the map in the afternoon. benje: 6/7 wins at avg price 0.27 when
-# buying < 8 h before the 23:30 close. So close 16:00 on D-1.
+# buying < 8 h before the 23:30 close. By hour: up to 17:xx players won about
+# what the price implied (17 h: hit .25 at price .22), from 19 h on +70…+139 %.
+# Owner wants enough betting time, so close 18:00 on D-1 (open 12:00–18:00).
 FUEL_CLOSE_DAYS_BEFORE = _env_int("FUEL_CLOSE_DAYS_BEFORE", 1)
-FUEL_CLOSE_HOUR = _env_int("FUEL_CLOSE_HOUR", 16)
+FUEL_CLOSE_HOUR = _env_int("FUEL_CLOSE_HOUR", 18)
 # No market when a working day between the base bulletin and the market's date
 # had no bulletin (a holiday like Vėlinės 2026-11-02): the price moved unseen.
 FUEL_SKIP_AFTER_GAP = os.environ.get("FUEL_SKIP_AFTER_GAP", "on").strip().lower() not in (
