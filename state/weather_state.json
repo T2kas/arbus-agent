@@ -10329,7 +10329,7 @@
   "resolved_via": "sports"
  },
  "4b801af3-39d0-401e-a1cf-0858e3aee235": {
-  "checksum": "8b0754231e88aa05baf824c25dae2fa8dee1c11b8556c76a471ed251091dedc4",
+  "checksum": "7c14c805a89bb17099ca2db4c0d751ff2a642c3750fdc95f155962d849500377",
   "current_maximum": null,
   "date": "2026-12-04",
   "measurements": {},
@@ -15876,7 +15876,7 @@
   "resolved_winner": "Different Dimension,QV – Sakartvelas – Special Version"
  },
  "7e54d0b1-fad2-4bee-bc9a-d43d08eaf30b": {
-  "checksum": "8b0754231e88aa05baf824c25dae2fa8dee1c11b8556c76a471ed251091dedc4",
+  "checksum": "7c14c805a89bb17099ca2db4c0d751ff2a642c3750fdc95f155962d849500377",
   "current_maximum": null,
   "date": "2026-12-03",
   "measurements": {},
@@ -15887,6 +15887,12 @@
    "bcdebfa2-ff5f-4625-a13c-697f1c0e0882": 78.22
   },
   "mt_v": 2,
+  "pending_target": {
+   "069b34e1-658b-4308-85e0-8cd177ddb985": 23.57,
+   "465e45e9-c44f-43b2-af42-fe52895a9540": 0.99,
+   "8154de71-43f5-4715-b46e-7d84eced50c3": 2.37,
+   "bcdebfa2-ff5f-4625-a13c-697f1c0e0882": 73.07
+  },
   "reprice": {
    "floor": null,
    "lead": 0.71,
@@ -19350,7 +19356,7 @@
   "station": "kauno-ams"
  },
  "9690b02d-490e-4659-8720-6c19eb09e3be": {
-  "checksum": "483b7e2815b8a53711b1e347971bfac594a312062f1db2260757dbf7a7875678",
+  "checksum": "a404bd5ed81b7b4a842aefecfc778d76a04e4877e020a7d23c8a434137958ff1",
   "current_maximum": null,
   "date": "2026-12-03",
   "measurements": {},
@@ -25658,7 +25664,7 @@
   "station": "kauno-ams"
  },
  "b8a4ffcf-8582-48c2-992b-19813442c2c4": {
-  "checksum": "5876f24a97b7e9a12a4280c7512084d7eb6eac666b4501b0e52727155f8bb309",
+  "checksum": "f1cd6895974d28bf174cf74d167e36b79d0ef3b23ab8e3554439c236c118d07b",
   "current_maximum": null,
   "date": "2026-12-03",
   "measurements": {},
@@ -30851,7 +30857,7 @@
   "resolved_via": "sports"
  },
  "d3fbd12c-9b36-4973-a66d-d642f5b9af22": {
-  "checksum": "5876f24a97b7e9a12a4280c7512084d7eb6eac666b4501b0e52727155f8bb309",
+  "checksum": "f1cd6895974d28bf174cf74d167e36b79d0ef3b23ab8e3554439c236c118d07b",
   "current_maximum": null,
   "date": "2026-12-04",
   "measurements": {},
@@ -31316,7 +31322,7 @@
   "resolved_via": "sports"
  },
  "d51ca98d-1dcc-47ae-a0d2-1db98c7f3278": {
-  "checksum": "483b7e2815b8a53711b1e347971bfac594a312062f1db2260757dbf7a7875678",
+  "checksum": "a404bd5ed81b7b4a842aefecfc778d76a04e4877e020a7d23c8a434137958ff1",
   "current_maximum": null,
   "date": "2026-12-04",
   "measurements": {},
@@ -33679,7 +33685,7 @@
   "resolved_via": "sports"
  },
  "e5e0bc75-d743-43f8-b170-9ca960e34d80": {
-  "checksum": "5876f24a97b7e9a12a4280c7512084d7eb6eac666b4501b0e52727155f8bb309",
+  "checksum": "f1cd6895974d28bf174cf74d167e36b79d0ef3b23ab8e3554439c236c118d07b",
   "current_maximum": -1.6,
   "date": "2026-12-02",
   "eliminated": [
@@ -33806,6 +33812,12 @@
     "received_at": "2026-12-02T17:10:56.645325+00:00",
     "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
     "temp": -1.9
+   },
+   "2026-12-02 18:00:00": {
+    "checksum": "f1cd6895974d28bf174cf74d167e36b79d0ef3b23ab8e3554439c236c118d07b",
+    "received_at": "2026-12-02T18:10:55.744048+00:00",
+    "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
+    "temp": -2.0
    }
   },
   "model_target": {
