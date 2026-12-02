@@ -15841,7 +15841,7 @@
   "resolved_winner": "Different Dimension,QV – Sakartvelas – Special Version"
  },
  "7e54d0b1-fad2-4bee-bc9a-d43d08eaf30b": {
-  "checksum": "f00d8808b8bc7d160da8304346788d8189670fcf5e6273d04a35a54a9ae39730",
+  "checksum": "6a6ce9231915580e75940bfb295ea2524a5fd676769837a9c68c6151df8fe6ce",
   "current_maximum": null,
   "date": "2026-12-03",
   "measurements": {},
@@ -18175,7 +18175,7 @@
   "station": "klaipedos-ams"
  },
  "89b1a459-d896-4219-b7a7-0e609e8ccc74": {
-  "checksum": "e009951d21272b1422af0483ac1e350fc0b567152f95a04507e9de4c64b46a2c",
+  "checksum": "764699f22331bfc3833459928109111ebc1728ea47c110f77b5e156399163d79",
   "current_maximum": 4.8,
   "date": "2026-12-02",
   "eliminated": [
@@ -18219,6 +18219,12 @@
     "received_at": "2026-12-02T03:10:50.762120+00:00",
     "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
     "temp": 4.4
+   },
+   "2026-12-02 04:00:00": {
+    "checksum": "764699f22331bfc3833459928109111ebc1728ea47c110f77b5e156399163d79",
+    "received_at": "2026-12-02T04:10:50.878406+00:00",
+    "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
+    "temp": 1.9
    }
   },
   "model_target": {
@@ -19227,7 +19233,7 @@
   "station": "kauno-ams"
  },
  "9690b02d-490e-4659-8720-6c19eb09e3be": {
-  "checksum": "e009951d21272b1422af0483ac1e350fc0b567152f95a04507e9de4c64b46a2c",
+  "checksum": "764699f22331bfc3833459928109111ebc1728ea47c110f77b5e156399163d79",
   "current_maximum": null,
   "date": "2026-12-03",
   "measurements": {},
@@ -22893,13 +22899,13 @@
   "station": "vilniaus-ams"
  },
  "a6b494e3-2820-48dd-984d-36225aee4648": {
-  "checksum": "f00d8808b8bc7d160da8304346788d8189670fcf5e6273d04a35a54a9ae39730",
-  "current_maximum": -1.5,
+  "checksum": "6a6ce9231915580e75940bfb295ea2524a5fd676769837a9c68c6151df8fe6ce",
+  "current_maximum": -1.4,
   "date": "2026-12-02",
   "eliminated": [
    "16a2a763-8282-4703-b345-17c86fb502bd"
   ],
-  "max_received_at": "2026-12-02T03:10:50.762120+00:00",
+  "max_received_at": "2026-12-02T04:10:50.878406+00:00",
   "measurements": {
    "2026-12-01 22:00:00": {
     "checksum": "d29b0f096e58a251c306591acb823bc98dff3813595644645f78652cb2934c69",
@@ -22936,6 +22942,12 @@
     "received_at": "2026-12-02T03:10:50.762120+00:00",
     "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
     "temp": -1.5
+   },
+   "2026-12-02 04:00:00": {
+    "checksum": "6a6ce9231915580e75940bfb295ea2524a5fd676769837a9c68c6151df8fe6ce",
+    "received_at": "2026-12-02T04:10:50.878406+00:00",
+    "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
+    "temp": -1.4
    }
   },
   "model_target": {
@@ -25445,7 +25457,7 @@
   "station": "kauno-ams"
  },
  "b8a4ffcf-8582-48c2-992b-19813442c2c4": {
-  "checksum": "9c6288b881b9282a8297542f77389c51dd47d5e7c257da0064c0d9276d6a2eb2",
+  "checksum": "6f9c6a41e8f329862cf0846cee942650e60fda876afac5ff1908a053ca707901",
   "current_maximum": null,
   "date": "2026-12-03",
   "measurements": {},
@@ -33423,7 +33435,7 @@
   "resolved_via": "sports"
  },
  "e5e0bc75-d743-43f8-b170-9ca960e34d80": {
-  "checksum": "9c6288b881b9282a8297542f77389c51dd47d5e7c257da0064c0d9276d6a2eb2",
+  "checksum": "6f9c6a41e8f329862cf0846cee942650e60fda876afac5ff1908a053ca707901",
   "current_maximum": -4.0,
   "date": "2026-12-02",
   "max_received_at": "2026-12-02T03:10:50.762120+00:00",
@@ -33463,6 +33475,12 @@
     "received_at": "2026-12-02T03:10:50.762120+00:00",
     "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
     "temp": -4.0
+   },
+   "2026-12-02 04:00:00": {
+    "checksum": "6f9c6a41e8f329862cf0846cee942650e60fda876afac5ff1908a053ca707901",
+    "received_at": "2026-12-02T04:10:50.878406+00:00",
+    "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
+    "temp": -4.0
    }
   },
   "model_target": {
@@ -33472,6 +33490,12 @@
    "c62af51b-3770-4340-9220-d6c49f3046c2": 0.98
   },
   "mt_v": 2,
+  "pending_target": {
+   "277a7d6b-e67f-48cf-8874-3a224eb67391": 13.7,
+   "6260e5e5-b34c-44b5-acf2-bc6b1542678f": 84.34,
+   "92cfb4e6-5586-45f1-9628-600064151a1a": 0.98,
+   "c62af51b-3770-4340-9220-d6c49f3046c2": 0.98
+  },
   "reprice": {
    "floor": -4.3,
    "lead": 0.46,
