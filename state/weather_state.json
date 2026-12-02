@@ -10340,6 +10340,12 @@
    "f8d98661-962d-432e-9d68-b1fad2127099": 29.44
   },
   "mt_v": 2,
+  "pending_target": {
+   "0fd0cd35-780f-4060-9616-deb411a03a2d": 60.78,
+   "285f77d4-cf0a-4410-b7c0-ebfa52d0a72e": 0.99,
+   "710309c9-b261-463e-a6b7-9d8b5432de32": 2.33,
+   "f8d98661-962d-432e-9d68-b1fad2127099": 35.9
+  },
   "reprice": {
    "floor": null,
    "lead": 1.71,
@@ -25663,31 +25669,25 @@
   "date": "2026-12-03",
   "measurements": {},
   "model_target": {
-   "026b031f-a4c9-41e2-a51c-35e9c2a5d028": 46.85,
-   "7ccbe58f-6140-45f0-9c85-f1f791d0d9b8": 1.0,
-   "b738b4b8-224e-4eea-8fda-9b9a6b4beac3": 51.05,
-   "cfa910b2-e7a0-4efb-b31e-11e081fc9ee5": 1.1
-  },
-  "mt_v": 2,
-  "pending_target": {
    "026b031f-a4c9-41e2-a51c-35e9c2a5d028": 50.12,
    "7ccbe58f-6140-45f0-9c85-f1f791d0d9b8": 1.09,
    "b738b4b8-224e-4eea-8fda-9b9a6b4beac3": 47.79,
    "cfa910b2-e7a0-4efb-b31e-11e081fc9ee5": 1.0
   },
+  "mt_v": 2,
   "reprice": {
    "floor": null,
-   "lead": 0.87,
+   "lead": 0.69,
    "models": {
-    "ecmwf_aifs025_single": 2.5,
-    "icon_seamless": 2.5,
+    "ecmwf_aifs025_single": 2.4,
+    "icon_seamless": 2.4,
     "ukmo_seamless": 3.8
    },
-   "move_pp": 2.2,
-   "mu": 3.0,
-   "sigma": 0.85
+   "move_pp": 3.3,
+   "mu": 2.92,
+   "sigma": 0.86
   },
-  "repriced_at": "2026-12-02T14:05:43.090652+00:00",
+  "repriced_at": "2026-12-02T18:25:47.039597+00:00",
   "resolved": false,
   "station": "vilniaus-ams"
  },
@@ -30862,18 +30862,25 @@
   "date": "2026-12-04",
   "measurements": {},
   "model_target": {
-   "03d60c6b-6ac8-4eaf-8ece-deaed60592a9": 1.0,
-   "7b70846b-63aa-48bb-8a27-ff0ea3f6802f": 27.0,
-   "95d46da2-69f4-49b4-ae99-aa7a90f31304": 1.0,
-   "d575aed3-368b-4302-8b4a-188f51804391": 71.0
+   "03d60c6b-6ac8-4eaf-8ece-deaed60592a9": 1.32,
+   "7b70846b-63aa-48bb-8a27-ff0ea3f6802f": 21.16,
+   "95d46da2-69f4-49b4-ae99-aa7a90f31304": 0.99,
+   "d575aed3-368b-4302-8b4a-188f51804391": 76.53
   },
   "mt_v": 2,
-  "pending_target": {
-   "03d60c6b-6ac8-4eaf-8ece-deaed60592a9": 1.32,
-   "7b70846b-63aa-48bb-8a27-ff0ea3f6802f": 21.17,
-   "95d46da2-69f4-49b4-ae99-aa7a90f31304": 0.99,
-   "d575aed3-368b-4302-8b4a-188f51804391": 76.52
+  "reprice": {
+   "floor": null,
+   "lead": 1.69,
+   "models": {
+    "ecmwf_aifs025_single": 2.4,
+    "icon_seamless": 2.0,
+    "ukmo_seamless": 2.2
+   },
+   "move_pp": 5.8,
+   "mu": 2.42,
+   "sigma": 0.66
   },
+  "repriced_at": "2026-12-02T18:25:47.039597+00:00",
   "resolved": false,
   "station": "vilniaus-ams"
  },
