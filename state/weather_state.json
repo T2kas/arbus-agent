@@ -19238,31 +19238,25 @@
   "date": "2026-12-03",
   "measurements": {},
   "model_target": {
-   "347e906d-7f5d-4672-8fb8-41476dc178a2": 47.54,
-   "54a061ec-29df-4afa-aeea-1d924a53c56b": 2.69,
-   "ed8bc07a-2ee9-4cbb-8278-4db1f59c6332": 46.96,
-   "f443a1c0-a7bd-4188-be5d-28ddaf96426d": 2.8
-  },
-  "mt_v": 2,
-  "pending_target": {
    "347e906d-7f5d-4672-8fb8-41476dc178a2": 45.05,
-   "54a061ec-29df-4afa-aeea-1d924a53c56b": 3.26,
-   "ed8bc07a-2ee9-4cbb-8278-4db1f59c6332": 49.25,
+   "54a061ec-29df-4afa-aeea-1d924a53c56b": 3.25,
+   "ed8bc07a-2ee9-4cbb-8278-4db1f59c6332": 49.26,
    "f443a1c0-a7bd-4188-be5d-28ddaf96426d": 2.44
   },
+  "mt_v": 2,
   "reprice": {
    "floor": null,
-   "lead": 1.46,
+   "lead": 1.28,
    "models": {
     "ecmwf_aifs025_single": 7.0,
-    "icon_seamless": 8.0,
-    "ukmo_seamless": 7.4
+    "icon_seamless": 8.1,
+    "ukmo_seamless": 7.6
    },
-   "move_pp": 4.3,
-   "mu": 7.94,
-   "sigma": 1.04
+   "move_pp": 2.5,
+   "mu": 8.02,
+   "sigma": 1.05
   },
-  "repriced_at": "2026-12-01T23:55:43.063166+00:00",
+  "repriced_at": "2026-12-02T04:20:58.689525+00:00",
   "resolved": false,
   "station": "klaipedos-ams"
  },
@@ -22957,30 +22951,24 @@
    }
   },
   "model_target": {
-   "15f344ea-77f8-458d-afab-b92a9faa4a70": 82.62,
-   "16a2a763-8282-4703-b345-17c86fb502bd": 0.99,
-   "2739cf90-66d4-44e5-98cc-c4f40fa29dfa": 15.36,
-   "9f7d208d-9777-4b72-8bde-5b59e0787607": 1.03
-  },
-  "mt_v": 2,
-  "pending_target": {
-   "15f344ea-77f8-458d-afab-b92a9faa4a70": 88.59,
-   "2739cf90-66d4-44e5-98cc-c4f40fa29dfa": 10.42,
+   "15f344ea-77f8-458d-afab-b92a9faa4a70": 88.62,
+   "2739cf90-66d4-44e5-98cc-c4f40fa29dfa": 10.38,
    "9f7d208d-9777-4b72-8bde-5b59e0787607": 0.99
   },
+  "mt_v": 2,
   "reprice": {
-   "floor": null,
-   "lead": 0.56,
+   "floor": -1.4,
+   "lead": 0.28,
    "models": {
-    "ecmwf_aifs025_single": 0.3,
-    "icon_seamless": 0.2,
-    "ukmo_seamless": 0.8
+    "ecmwf_aifs025_single": 0.4,
+    "icon_seamless": 0.3,
+    "ukmo_seamless": 0.7
    },
-   "move_pp": 6.9,
-   "mu": 0.56,
-   "sigma": 0.6
+   "move_pp": 5.2,
+   "mu": 0.6,
+   "sigma": 0.52
   },
-  "repriced_at": "2026-12-01T21:31:13.483945+00:00",
+  "repriced_at": "2026-12-02T04:20:58.689525+00:00",
   "resolved": false,
   "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
   "station": "kauno-ams"
