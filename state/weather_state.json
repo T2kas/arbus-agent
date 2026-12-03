@@ -15937,31 +15937,25 @@
    }
   },
   "model_target": {
-   "069b34e1-658b-4308-85e0-8cd177ddb985": 16.14,
-   "465e45e9-c44f-43b2-af42-fe52895a9540": 0.99,
-   "8154de71-43f5-4715-b46e-7d84eced50c3": 4.75,
-   "bcdebfa2-ff5f-4625-a13c-697f1c0e0882": 78.12
-  },
-  "mt_v": 2,
-  "pending_target": {
    "069b34e1-658b-4308-85e0-8cd177ddb985": 21.29,
    "465e45e9-c44f-43b2-af42-fe52895a9540": 0.99,
    "8154de71-43f5-4715-b46e-7d84eced50c3": 4.74,
    "bcdebfa2-ff5f-4625-a13c-697f1c0e0882": 72.98
   },
+  "mt_v": 2,
   "reprice": {
-   "floor": -1.9,
-   "lead": 0.21,
+   "floor": -1.6,
+   "lead": 0.19,
    "models": {
     "ecmwf_aifs025_single": 4.1,
-    "icon_seamless": 4.1,
+    "icon_seamless": 3.7,
     "ukmo_seamless": 5.8
    },
-   "move_pp": 2.5,
-   "mu": 4.69,
-   "sigma": 0.76
+   "move_pp": 5.1,
+   "mu": 4.59,
+   "sigma": 0.82
   },
-  "repriced_at": "2026-12-03T06:01:23.901424+00:00",
+  "repriced_at": "2026-12-03T06:25:39.750051+00:00",
   "resolved": false,
   "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
   "station": "kauno-ams"
@@ -25843,31 +25837,25 @@
    }
   },
   "model_target": {
-   "026b031f-a4c9-41e2-a51c-35e9c2a5d028": 42.27,
-   "7ccbe58f-6140-45f0-9c85-f1f791d0d9b8": 1.0,
-   "b738b4b8-224e-4eea-8fda-9b9a6b4beac3": 54.79,
-   "cfa910b2-e7a0-4efb-b31e-11e081fc9ee5": 1.94
-  },
-  "mt_v": 2,
-  "pending_target": {
    "026b031f-a4c9-41e2-a51c-35e9c2a5d028": 46.13,
    "7ccbe58f-6140-45f0-9c85-f1f791d0d9b8": 1.62,
    "b738b4b8-224e-4eea-8fda-9b9a6b4beac3": 50.1,
    "cfa910b2-e7a0-4efb-b31e-11e081fc9ee5": 2.14
   },
+  "mt_v": 2,
   "reprice": {
    "floor": -2.0,
-   "lead": 0.21,
+   "lead": 0.19,
    "models": {
     "ecmwf_aifs025_single": 2.4,
-    "icon_seamless": 2.8,
+    "icon_seamless": 2.4,
     "ukmo_seamless": 4.2
    },
-   "move_pp": 3.5,
-   "mu": 3.1,
-   "sigma": 0.89
+   "move_pp": 4.7,
+   "mu": 3.0,
+   "sigma": 0.96
   },
-  "repriced_at": "2026-12-03T06:01:23.901424+00:00",
+  "repriced_at": "2026-12-03T06:25:39.750051+00:00",
   "resolved": false,
   "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
   "station": "vilniaus-ams"
