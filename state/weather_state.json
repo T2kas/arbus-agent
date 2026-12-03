@@ -17414,31 +17414,25 @@
   "date": "2026-12-05",
   "measurements": {},
   "model_target": {
-   "545c7c7b-5fdb-4e1a-bd2e-4dbac6138710": 40.73,
-   "8c81a445-3aab-4a69-a49a-05e101137377": 9.24,
-   "b6b875f4-af1c-4cbe-90c8-c5119d1d4f81": 40.76,
-   "ce86b0fb-672a-4835-a8f9-95cd5339a1c9": 9.26
-  },
-  "mt_v": 2,
-  "pending_target": {
-   "545c7c7b-5fdb-4e1a-bd2e-4dbac6138710": 37.53,
+   "545c7c7b-5fdb-4e1a-bd2e-4dbac6138710": 37.54,
    "8c81a445-3aab-4a69-a49a-05e101137377": 8.99,
    "b6b875f4-af1c-4cbe-90c8-c5119d1d4f81": 41.31,
    "ce86b0fb-672a-4835-a8f9-95cd5339a1c9": 12.16
   },
+  "mt_v": 2,
   "reprice": {
    "floor": null,
-   "lead": 1.57,
+   "lead": 1.46,
    "models": {
-    "ecmwf_aifs025_single": 4.3,
+    "ecmwf_aifs025_single": 4.1,
     "icon_seamless": 6.2,
     "ukmo_seamless": 6.5
    },
-   "move_pp": 4.6,
-   "mu": 5.95,
-   "sigma": 1.51
+   "move_pp": 3.2,
+   "mu": 5.81,
+   "sigma": 1.59
   },
-  "repriced_at": "2026-12-03T21:25:42.051934+00:00",
+  "repriced_at": "2026-12-03T23:50:51.186692+00:00",
   "resolved": false,
   "station": "klaipedos-ams"
  },
@@ -31408,30 +31402,24 @@
    }
   },
   "model_target": {
-   "03d60c6b-6ac8-4eaf-8ece-deaed60592a9": 0.98,
-   "7b70846b-63aa-48bb-8a27-ff0ea3f6802f": 52.81,
-   "95d46da2-69f4-49b4-ae99-aa7a90f31304": 0.98,
-   "d575aed3-368b-4302-8b4a-188f51804391": 45.22
-  },
-  "mt_v": 2,
-  "pending_target": {
-   "7b70846b-63aa-48bb-8a27-ff0ea3f6802f": 50.72,
+   "7b70846b-63aa-48bb-8a27-ff0ea3f6802f": 50.71,
    "95d46da2-69f4-49b4-ae99-aa7a90f31304": 0.99,
    "d575aed3-368b-4302-8b4a-188f51804391": 48.29
   },
+  "mt_v": 2,
   "reprice": {
-   "floor": null,
-   "lead": 0.54,
+   "floor": 1.5,
+   "lead": 0.46,
    "models": {
-    "ecmwf_aifs025_single": 2.8,
+    "ecmwf_aifs025_single": 2.7,
     "icon_seamless": 2.4,
     "ukmo_seamless": 3.3
    },
-   "move_pp": 2.0,
-   "mu": 3.01,
-   "sigma": 0.63
+   "move_pp": 2.6,
+   "mu": 2.96,
+   "sigma": 0.62
   },
-  "repriced_at": "2026-12-03T22:05:41.282695+00:00",
+  "repriced_at": "2026-12-03T23:50:51.186692+00:00",
   "resolved": false,
   "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
   "station": "vilniaus-ams"
