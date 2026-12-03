@@ -10340,6 +10340,12 @@
    "f8d98661-962d-432e-9d68-b1fad2127099": 35.89
   },
   "mt_v": 2,
+  "pending_target": {
+   "0fd0cd35-780f-4060-9616-deb411a03a2d": 55.9,
+   "285f77d4-cf0a-4410-b7c0-ebfa52d0a72e": 0.99,
+   "710309c9-b261-463e-a6b7-9d8b5432de32": 1.33,
+   "f8d98661-962d-432e-9d68-b1fad2127099": 41.77
+  },
   "reprice": {
    "floor": null,
    "lead": 1.69,
@@ -15895,31 +15901,25 @@
    }
   },
   "model_target": {
-   "069b34e1-658b-4308-85e0-8cd177ddb985": 18.88,
+   "069b34e1-658b-4308-85e0-8cd177ddb985": 14.07,
    "465e45e9-c44f-43b2-af42-fe52895a9540": 0.99,
-   "8154de71-43f5-4715-b46e-7d84eced50c3": 3.18,
-   "bcdebfa2-ff5f-4625-a13c-697f1c0e0882": 76.96
+   "8154de71-43f5-4715-b46e-7d84eced50c3": 3.44,
+   "bcdebfa2-ff5f-4625-a13c-697f1c0e0882": 81.5
   },
   "mt_v": 2,
-  "pending_target": {
-   "069b34e1-658b-4308-85e0-8cd177ddb985": 14.09,
-   "465e45e9-c44f-43b2-af42-fe52895a9540": 0.99,
-   "8154de71-43f5-4715-b46e-7d84eced50c3": 3.45,
-   "bcdebfa2-ff5f-4625-a13c-697f1c0e0882": 81.47
-  },
   "reprice": {
    "floor": -2.2,
-   "lead": 0.52,
+   "lead": 0.43,
    "models": {
-    "ecmwf_aifs025_single": 4.0,
+    "ecmwf_aifs025_single": 4.2,
     "icon_seamless": 4.2,
     "ukmo_seamless": 5.5
    },
-   "move_pp": 2.6,
-   "mu": 4.59,
-   "sigma": 0.73
+   "move_pp": 4.8,
+   "mu": 4.69,
+   "sigma": 0.69
   },
-  "repriced_at": "2026-12-02T22:25:39.622751+00:00",
+  "repriced_at": "2026-12-03T00:45:48.347222+00:00",
   "resolved": false,
   "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
   "station": "kauno-ams"
@@ -25726,31 +25726,25 @@
    }
   },
   "model_target": {
-   "026b031f-a4c9-41e2-a51c-35e9c2a5d028": 47.63,
-   "7ccbe58f-6140-45f0-9c85-f1f791d0d9b8": 1.37,
-   "b738b4b8-224e-4eea-8fda-9b9a6b4beac3": 49.44,
-   "cfa910b2-e7a0-4efb-b31e-11e081fc9ee5": 1.56
-  },
-  "mt_v": 2,
-  "pending_target": {
    "026b031f-a4c9-41e2-a51c-35e9c2a5d028": 40.77,
    "7ccbe58f-6140-45f0-9c85-f1f791d0d9b8": 0.99,
    "b738b4b8-224e-4eea-8fda-9b9a6b4beac3": 56.86,
    "cfa910b2-e7a0-4efb-b31e-11e081fc9ee5": 1.37
   },
+  "mt_v": 2,
   "reprice": {
-   "floor": null,
-   "lead": 0.57,
+   "floor": -2.0,
+   "lead": 0.43,
    "models": {
-    "ecmwf_aifs025_single": 2.4,
-    "icon_seamless": 2.4,
+    "ecmwf_aifs025_single": 2.7,
+    "icon_seamless": 2.5,
     "ukmo_seamless": 4.0
    },
-   "move_pp": 2.5,
-   "mu": 2.97,
-   "sigma": 0.92
+   "move_pp": 7.4,
+   "mu": 3.13,
+   "sigma": 0.83
   },
-  "repriced_at": "2026-12-02T21:25:39.898206+00:00",
+  "repriced_at": "2026-12-03T00:45:48.347222+00:00",
   "resolved": false,
   "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
   "station": "vilniaus-ams"
@@ -30927,31 +30921,25 @@
   "date": "2026-12-04",
   "measurements": {},
   "model_target": {
-   "03d60c6b-6ac8-4eaf-8ece-deaed60592a9": 1.32,
-   "7b70846b-63aa-48bb-8a27-ff0ea3f6802f": 21.16,
+   "03d60c6b-6ac8-4eaf-8ece-deaed60592a9": 0.99,
+   "7b70846b-63aa-48bb-8a27-ff0ea3f6802f": 26.36,
    "95d46da2-69f4-49b4-ae99-aa7a90f31304": 0.99,
-   "d575aed3-368b-4302-8b4a-188f51804391": 76.53
+   "d575aed3-368b-4302-8b4a-188f51804391": 71.66
   },
   "mt_v": 2,
-  "pending_target": {
-   "03d60c6b-6ac8-4eaf-8ece-deaed60592a9": 0.99,
-   "7b70846b-63aa-48bb-8a27-ff0ea3f6802f": 26.37,
-   "95d46da2-69f4-49b4-ae99-aa7a90f31304": 0.99,
-   "d575aed3-368b-4302-8b4a-188f51804391": 71.65
-  },
   "reprice": {
    "floor": null,
-   "lead": 1.69,
+   "lead": 1.43,
    "models": {
-    "ecmwf_aifs025_single": 2.4,
+    "ecmwf_aifs025_single": 2.6,
     "icon_seamless": 2.0,
-    "ukmo_seamless": 2.2
+    "ukmo_seamless": 2.3
    },
-   "move_pp": 5.8,
-   "mu": 2.42,
-   "sigma": 0.66
+   "move_pp": 5.2,
+   "mu": 2.53,
+   "sigma": 0.68
   },
-  "repriced_at": "2026-12-02T18:25:47.039597+00:00",
+  "repriced_at": "2026-12-03T00:45:48.347222+00:00",
   "resolved": false,
   "station": "vilniaus-ams"
  },
@@ -31417,6 +31405,12 @@
    "d63aa17e-c813-4ed1-b215-4bcc8ad0487f": 4.28
   },
   "mt_v": 2,
+  "pending_target": {
+   "17beed88-6f77-4312-9c23-5313b667e908": 43.52,
+   "76ae7166-c7ec-42d8-b4a8-b28e33f866c9": 47.44,
+   "93261c8c-b5db-4f9a-8102-b05dd4507feb": 5.13,
+   "d63aa17e-c813-4ed1-b215-4bcc8ad0487f": 3.91
+  },
   "reprice": {
    "floor": null,
    "lead": 1.71,
