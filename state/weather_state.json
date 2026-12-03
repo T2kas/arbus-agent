@@ -19448,30 +19448,24 @@
    }
   },
   "model_target": {
-   "347e906d-7f5d-4672-8fb8-41476dc178a2": 45.75,
-   "54a061ec-29df-4afa-aeea-1d924a53c56b": 2.08,
-   "ed8bc07a-2ee9-4cbb-8278-4db1f59c6332": 50.69,
-   "f443a1c0-a7bd-4188-be5d-28ddaf96426d": 1.48
-  },
-  "mt_v": 2,
-  "pending_target": {
    "347e906d-7f5d-4672-8fb8-41476dc178a2": 42.6,
    "54a061ec-29df-4afa-aeea-1d924a53c56b": 1.82,
    "ed8bc07a-2ee9-4cbb-8278-4db1f59c6332": 55.58
   },
+  "mt_v": 2,
   "reprice": {
-   "floor": null,
-   "lead": 0.57,
+   "floor": 6.7,
+   "lead": 0.28,
    "models": {
     "ecmwf_aifs025_single": 7.0,
     "icon_seamless": 8.0,
-    "ukmo_seamless": 7.7
+    "ukmo_seamless": 7.6
    },
-   "move_pp": 2.2,
+   "move_pp": 4.1,
    "mu": 8.02,
-   "sigma": 0.95
+   "sigma": 0.91
   },
-  "repriced_at": "2026-12-02T21:25:39.898206+00:00",
+  "repriced_at": "2026-12-03T04:15:54.896299+00:00",
   "resolved": false,
   "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
   "station": "klaipedos-ams"
