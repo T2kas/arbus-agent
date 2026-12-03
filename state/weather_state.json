@@ -15913,31 +15913,25 @@
    }
   },
   "model_target": {
-   "069b34e1-658b-4308-85e0-8cd177ddb985": 14.07,
+   "069b34e1-658b-4308-85e0-8cd177ddb985": 13.63,
    "465e45e9-c44f-43b2-af42-fe52895a9540": 0.99,
-   "8154de71-43f5-4715-b46e-7d84eced50c3": 3.44,
-   "bcdebfa2-ff5f-4625-a13c-697f1c0e0882": 81.5
+   "8154de71-43f5-4715-b46e-7d84eced50c3": 5.66,
+   "bcdebfa2-ff5f-4625-a13c-697f1c0e0882": 79.72
   },
   "mt_v": 2,
-  "pending_target": {
-   "069b34e1-658b-4308-85e0-8cd177ddb985": 13.65,
-   "465e45e9-c44f-43b2-af42-fe52895a9540": 0.99,
-   "8154de71-43f5-4715-b46e-7d84eced50c3": 5.68,
-   "bcdebfa2-ff5f-4625-a13c-697f1c0e0882": 79.68
-  },
   "reprice": {
-   "floor": -2.2,
-   "lead": 0.43,
+   "floor": -2.1,
+   "lead": 0.36,
    "models": {
     "ecmwf_aifs025_single": 4.2,
     "icon_seamless": 4.2,
-    "ukmo_seamless": 5.5
+    "ukmo_seamless": 5.8
    },
-   "move_pp": 4.8,
-   "mu": 4.69,
-   "sigma": 0.69
+   "move_pp": 2.2,
+   "mu": 4.77,
+   "sigma": 0.75
   },
-  "repriced_at": "2026-12-03T00:45:48.347222+00:00",
+  "repriced_at": "2026-12-03T02:16:27.071821+00:00",
   "resolved": false,
   "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
   "station": "kauno-ams"
@@ -30964,30 +30958,24 @@
   "measurements": {},
   "model_target": {
    "03d60c6b-6ac8-4eaf-8ece-deaed60592a9": 0.99,
-   "7b70846b-63aa-48bb-8a27-ff0ea3f6802f": 26.36,
-   "95d46da2-69f4-49b4-ae99-aa7a90f31304": 0.99,
-   "d575aed3-368b-4302-8b4a-188f51804391": 71.66
-  },
-  "mt_v": 2,
-  "pending_target": {
-   "03d60c6b-6ac8-4eaf-8ece-deaed60592a9": 0.99,
-   "7b70846b-63aa-48bb-8a27-ff0ea3f6802f": 30.34,
+   "7b70846b-63aa-48bb-8a27-ff0ea3f6802f": 30.33,
    "95d46da2-69f4-49b4-ae99-aa7a90f31304": 0.99,
    "d575aed3-368b-4302-8b4a-188f51804391": 67.69
   },
+  "mt_v": 2,
   "reprice": {
    "floor": null,
-   "lead": 1.43,
+   "lead": 1.36,
    "models": {
     "ecmwf_aifs025_single": 2.6,
     "icon_seamless": 2.0,
-    "ukmo_seamless": 2.3
+    "ukmo_seamless": 2.6
    },
-   "move_pp": 5.2,
-   "mu": 2.53,
-   "sigma": 0.68
+   "move_pp": 4.0,
+   "mu": 2.6,
+   "sigma": 0.69
   },
-  "repriced_at": "2026-12-03T00:45:48.347222+00:00",
+  "repriced_at": "2026-12-03T02:16:27.071821+00:00",
   "resolved": false,
   "station": "vilniaus-ams"
  },
