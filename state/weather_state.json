@@ -10345,30 +10345,24 @@
    }
   },
   "model_target": {
-   "0fd0cd35-780f-4060-9616-deb411a03a2d": 57.33,
-   "285f77d4-cf0a-4410-b7c0-ebfa52d0a72e": 0.98,
-   "710309c9-b261-463e-a6b7-9d8b5432de32": 0.98,
-   "f8d98661-962d-432e-9d68-b1fad2127099": 40.71
+   "0fd0cd35-780f-4060-9616-deb411a03a2d": 49.07,
+   "285f77d4-cf0a-4410-b7c0-ebfa52d0a72e": 0.99,
+   "f8d98661-962d-432e-9d68-b1fad2127099": 49.94
   },
   "mt_v": 2,
-  "pending_target": {
-   "0fd0cd35-780f-4060-9616-deb411a03a2d": 49.03,
-   "285f77d4-cf0a-4410-b7c0-ebfa52d0a72e": 0.99,
-   "f8d98661-962d-432e-9d68-b1fad2127099": 49.97
-  },
   "reprice": {
-   "floor": null,
-   "lead": 0.54,
+   "floor": 3.3,
+   "lead": 0.53,
    "models": {
     "ecmwf_aifs025_single": 3.7,
     "icon_seamless": 3.5,
     "ukmo_seamless": 3.8
    },
-   "move_pp": 2.8,
+   "move_pp": 8.8,
    "mu": 3.83,
    "sigma": 0.57
   },
-  "repriced_at": "2026-12-03T22:05:41.282695+00:00",
+  "repriced_at": "2026-12-03T22:20:49.643867+00:00",
   "resolved": false,
   "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
   "station": "kauno-ams"
@@ -31886,30 +31880,24 @@
    }
   },
   "model_target": {
-   "17beed88-6f77-4312-9c23-5313b667e908": 44.26,
-   "76ae7166-c7ec-42d8-b4a8-b28e33f866c9": 48.69,
-   "93261c8c-b5db-4f9a-8102-b05dd4507feb": 4.06,
-   "d63aa17e-c813-4ed1-b215-4bcc8ad0487f": 2.99
-  },
-  "mt_v": 2,
-  "pending_target": {
    "17beed88-6f77-4312-9c23-5313b667e908": 62.79,
    "76ae7166-c7ec-42d8-b4a8-b28e33f866c9": 33.3,
-   "d63aa17e-c813-4ed1-b215-4bcc8ad0487f": 3.92
+   "d63aa17e-c813-4ed1-b215-4bcc8ad0487f": 3.91
   },
+  "mt_v": 2,
   "reprice": {
-   "floor": null,
-   "lead": 0.59,
+   "floor": 6.3,
+   "lead": 0.53,
    "models": {
     "ecmwf_aifs025_single": 5.6,
     "icon_seamless": 7.0,
     "ukmo_seamless": 6.8
    },
-   "move_pp": 3.9,
-   "mu": 6.87,
+   "move_pp": 17.5,
+   "mu": 6.84,
    "sigma": 1.1
   },
-  "repriced_at": "2026-12-03T20:50:50.700528+00:00",
+  "repriced_at": "2026-12-03T22:20:49.643867+00:00",
   "resolved": false,
   "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
   "station": "klaipedos-ams"
