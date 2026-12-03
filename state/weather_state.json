@@ -10334,31 +10334,25 @@
   "date": "2026-12-04",
   "measurements": {},
   "model_target": {
-   "0fd0cd35-780f-4060-9616-deb411a03a2d": 63.8,
+   "0fd0cd35-780f-4060-9616-deb411a03a2d": 66.13,
    "285f77d4-cf0a-4410-b7c0-ebfa52d0a72e": 0.99,
-   "710309c9-b261-463e-a6b7-9d8b5432de32": 1.31,
-   "f8d98661-962d-432e-9d68-b1fad2127099": 33.9
+   "710309c9-b261-463e-a6b7-9d8b5432de32": 1.47,
+   "f8d98661-962d-432e-9d68-b1fad2127099": 31.4
   },
   "mt_v": 2,
-  "pending_target": {
-   "0fd0cd35-780f-4060-9616-deb411a03a2d": 66.11,
-   "285f77d4-cf0a-4410-b7c0-ebfa52d0a72e": 0.99,
-   "710309c9-b261-463e-a6b7-9d8b5432de32": 1.48,
-   "f8d98661-962d-432e-9d68-b1fad2127099": 31.42
-  },
   "reprice": {
    "floor": null,
-   "lead": 1.21,
+   "lead": 1.06,
    "models": {
     "ecmwf_aifs025_single": 3.7,
     "icon_seamless": 3.6,
-    "ukmo_seamless": 2.9
+    "ukmo_seamless": 2.7
    },
-   "move_pp": 7.9,
-   "mu": 3.64,
+   "move_pp": 2.5,
+   "mu": 3.59,
    "sigma": 0.76
   },
-  "repriced_at": "2026-12-03T05:50:53.535312+00:00",
+  "repriced_at": "2026-12-03T09:35:40.753353+00:00",
   "resolved": false,
   "station": "kauno-ams"
  },
@@ -15961,31 +15955,25 @@
    }
   },
   "model_target": {
-   "069b34e1-658b-4308-85e0-8cd177ddb985": 21.29,
-   "465e45e9-c44f-43b2-af42-fe52895a9540": 0.99,
-   "8154de71-43f5-4715-b46e-7d84eced50c3": 4.74,
-   "bcdebfa2-ff5f-4625-a13c-697f1c0e0882": 72.98
-  },
-  "mt_v": 2,
-  "pending_target": {
    "069b34e1-658b-4308-85e0-8cd177ddb985": 23.78,
    "465e45e9-c44f-43b2-af42-fe52895a9540": 0.99,
    "8154de71-43f5-4715-b46e-7d84eced50c3": 2.14,
    "bcdebfa2-ff5f-4625-a13c-697f1c0e0882": 73.1
   },
+  "mt_v": 2,
   "reprice": {
-   "floor": -1.6,
-   "lead": 0.19,
+   "floor": 0.7,
+   "lead": 0.06,
    "models": {
     "ecmwf_aifs025_single": 4.1,
-    "icon_seamless": 3.7,
-    "ukmo_seamless": 5.8
+    "icon_seamless": 3.6,
+    "ukmo_seamless": 5.4
    },
-   "move_pp": 5.1,
-   "mu": 4.59,
-   "sigma": 0.82
+   "move_pp": 2.6,
+   "mu": 4.47,
+   "sigma": 0.73
   },
-  "repriced_at": "2026-12-03T06:25:39.750051+00:00",
+  "repriced_at": "2026-12-03T09:35:40.753353+00:00",
   "resolved": false,
   "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
   "station": "kauno-ams"
@@ -25903,31 +25891,25 @@
    }
   },
   "model_target": {
-   "026b031f-a4c9-41e2-a51c-35e9c2a5d028": 46.13,
-   "7ccbe58f-6140-45f0-9c85-f1f791d0d9b8": 1.62,
-   "b738b4b8-224e-4eea-8fda-9b9a6b4beac3": 50.1,
-   "cfa910b2-e7a0-4efb-b31e-11e081fc9ee5": 2.14
-  },
-  "mt_v": 2,
-  "pending_target": {
    "026b031f-a4c9-41e2-a51c-35e9c2a5d028": 49.54,
    "7ccbe58f-6140-45f0-9c85-f1f791d0d9b8": 1.39,
    "b738b4b8-224e-4eea-8fda-9b9a6b4beac3": 47.84,
    "cfa910b2-e7a0-4efb-b31e-11e081fc9ee5": 1.23
   },
+  "mt_v": 2,
   "reprice": {
-   "floor": -2.0,
-   "lead": 0.19,
+   "floor": -1.9,
+   "lead": 0.06,
    "models": {
     "ecmwf_aifs025_single": 2.4,
-    "icon_seamless": 2.4,
-    "ukmo_seamless": 4.2
+    "icon_seamless": 2.3,
+    "ukmo_seamless": 4.0
    },
-   "move_pp": 4.7,
-   "mu": 3.0,
-   "sigma": 0.96
+   "move_pp": 3.4,
+   "mu": 2.93,
+   "sigma": 0.9
   },
-  "repriced_at": "2026-12-03T06:25:39.750051+00:00",
+  "repriced_at": "2026-12-03T09:35:40.753353+00:00",
   "resolved": false,
   "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
   "station": "vilniaus-ams"
@@ -31104,31 +31086,25 @@
   "date": "2026-12-04",
   "measurements": {},
   "model_target": {
-   "03d60c6b-6ac8-4eaf-8ece-deaed60592a9": 0.99,
-   "7b70846b-63aa-48bb-8a27-ff0ea3f6802f": 27.42,
-   "95d46da2-69f4-49b4-ae99-aa7a90f31304": 0.99,
-   "d575aed3-368b-4302-8b4a-188f51804391": 70.6
-  },
-  "mt_v": 2,
-  "pending_target": {
    "03d60c6b-6ac8-4eaf-8ece-deaed60592a9": 1.2,
    "7b70846b-63aa-48bb-8a27-ff0ea3f6802f": 21.15,
    "95d46da2-69f4-49b4-ae99-aa7a90f31304": 0.99,
-   "d575aed3-368b-4302-8b4a-188f51804391": 76.66
+   "d575aed3-368b-4302-8b4a-188f51804391": 76.67
   },
+  "mt_v": 2,
   "reprice": {
    "floor": null,
-   "lead": 1.21,
+   "lead": 1.06,
    "models": {
     "ecmwf_aifs025_single": 2.5,
-    "icon_seamless": 2.0,
-    "ukmo_seamless": 2.6
+    "icon_seamless": 1.9,
+    "ukmo_seamless": 2.2
    },
-   "move_pp": 2.9,
-   "mu": 2.55,
-   "sigma": 0.67
+   "move_pp": 6.3,
+   "mu": 2.43,
+   "sigma": 0.66
   },
-  "repriced_at": "2026-12-03T05:50:53.535312+00:00",
+  "repriced_at": "2026-12-03T09:35:40.753353+00:00",
   "resolved": false,
   "station": "vilniaus-ams"
  },
