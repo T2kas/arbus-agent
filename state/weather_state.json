@@ -312,7 +312,7 @@
   "resolved_via": "sports"
  },
  "060b1ac2-3641-4bac-991a-87d5dbcb0693": {
-  "checksum": "03cc28748885bb508685392d7766c06e1968ed05d970b7eaede2bf4855c1003a",
+  "checksum": "5c28f1713d5ced4ab318fd152b4819e4d280c7fd100f243a3339fcd95ae129e2",
   "current_maximum": null,
   "date": "2026-12-06",
   "measurements": {},
@@ -10354,7 +10354,7 @@
   "resolved_via": "sports"
  },
  "4b801af3-39d0-401e-a1cf-0858e3aee235": {
-  "checksum": "33860b55db668e62c3a580da6feabc1053aa3d6f4dd55018aead9abbc8ea332f",
+  "checksum": "d48fe6294c3fa1f8023e318b6efac1d9e37c7380dbbeac240832da7aa6c197ac",
   "current_maximum": 3.8,
   "date": "2026-12-04",
   "eliminated": [
@@ -10469,6 +10469,12 @@
     "received_at": "2026-12-04T15:10:48.354193+00:00",
     "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
     "temp": 3.6
+   },
+   "2026-12-04 16:00:00": {
+    "checksum": "d48fe6294c3fa1f8023e318b6efac1d9e37c7380dbbeac240832da7aa6c197ac",
+    "received_at": "2026-12-04T16:10:48.239220+00:00",
+    "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
+    "temp": 3.0
    }
   },
   "model_target": {
@@ -10490,7 +10496,17 @@
    "sigma": 0.51
   },
   "repriced_at": "2026-12-04T06:10:51.023696+00:00",
-  "resolved": false,
+  "resolved": true,
+  "resolved_at": "2026-12-04T16:10:48.239220+00:00",
+  "resolved_label": "2,0 iki 3,9 °C",
+  "resolved_option_id": "0fd0cd35-780f-4060-9616-deb411a03a2d",
+  "resolved_peak_lt": "2026-12-04T16:00:00+02:00",
+  "resolved_sources": [
+   "https://api.meteo.lt/v1/stations/kauno-ams/observations/2026-12-03",
+   "https://api.meteo.lt/v1/stations/kauno-ams/observations/2026-12-04"
+  ],
+  "resolved_temp": 3.8,
+  "resolved_via": "decline",
   "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
   "station": "kauno-ams"
  },
@@ -15510,7 +15526,7 @@
   "station": "klaipedos-ams"
  },
  "7bfbd6d8-b926-4b46-b6f6-0944c47d4d75": {
-  "checksum": "33860b55db668e62c3a580da6feabc1053aa3d6f4dd55018aead9abbc8ea332f",
+  "checksum": "d48fe6294c3fa1f8023e318b6efac1d9e37c7380dbbeac240832da7aa6c197ac",
   "current_maximum": null,
   "date": "2026-12-05",
   "measurements": {},
@@ -17531,7 +17547,7 @@
   "station": "klaipedos-ams"
  },
  "873479be-f52b-4356-9cb5-9c5d889b1cdc": {
-  "checksum": "03cc28748885bb508685392d7766c06e1968ed05d970b7eaede2bf4855c1003a",
+  "checksum": "5c28f1713d5ced4ab318fd152b4819e4d280c7fd100f243a3339fcd95ae129e2",
   "current_maximum": null,
   "date": "2026-12-05",
   "measurements": {},
@@ -17911,7 +17927,7 @@
   "resolved_source": "https://www.ena.lt/Naujiena/kdk-20260923/"
  },
  "87ef9ba7-5b5a-4742-840f-d47d77d3093d": {
-  "checksum": "893eb1fbe85b65a9d223ec30f801c5b0dacfbf61f805d50aafe84a9a8185575f",
+  "checksum": "7e9e044ad1d6733eb9bca0c3cfe83f5e469288dd233083da1008280abd7cb8f0",
   "current_maximum": null,
   "date": "2026-12-06",
   "measurements": {},
@@ -17926,7 +17942,7 @@
   "station": "vilniaus-ams"
  },
  "8817ad01-178d-402a-992c-d37db78bad5c": {
-  "checksum": "33860b55db668e62c3a580da6feabc1053aa3d6f4dd55018aead9abbc8ea332f",
+  "checksum": "d48fe6294c3fa1f8023e318b6efac1d9e37c7380dbbeac240832da7aa6c197ac",
   "current_maximum": null,
   "date": "2026-12-06",
   "measurements": {},
@@ -29926,7 +29942,7 @@
   "station": "kauno-ams"
  },
  "cbc70b64-847f-4ff2-a684-211b6c47d95d": {
-  "checksum": "893eb1fbe85b65a9d223ec30f801c5b0dacfbf61f805d50aafe84a9a8185575f",
+  "checksum": "7e9e044ad1d6733eb9bca0c3cfe83f5e469288dd233083da1008280abd7cb8f0",
   "current_maximum": null,
   "date": "2026-12-05",
   "measurements": {},
@@ -31543,13 +31559,13 @@
   "resolved_via": "sports"
  },
  "d3fbd12c-9b36-4973-a66d-d642f5b9af22": {
-  "checksum": "893eb1fbe85b65a9d223ec30f801c5b0dacfbf61f805d50aafe84a9a8185575f",
-  "current_maximum": 2.6,
+  "checksum": "7e9e044ad1d6733eb9bca0c3cfe83f5e469288dd233083da1008280abd7cb8f0",
+  "current_maximum": 2.7,
   "date": "2026-12-04",
   "eliminated": [
    "03d60c6b-6ac8-4eaf-8ece-deaed60592a9"
   ],
-  "max_received_at": "2026-12-04T02:10:53.687502+00:00",
+  "max_received_at": "2026-12-04T16:10:48.239220+00:00",
   "measurements": {
    "2026-12-03 22:00:00": {
     "checksum": "163bce3c3b26d93b11777b5875ead99e77f7df97c866707251d89eccf8e41bca",
@@ -31658,6 +31674,12 @@
     "received_at": "2026-12-04T15:10:48.354193+00:00",
     "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
     "temp": 2.4
+   },
+   "2026-12-04 16:00:00": {
+    "checksum": "7e9e044ad1d6733eb9bca0c3cfe83f5e469288dd233083da1008280abd7cb8f0",
+    "received_at": "2026-12-04T16:10:48.239220+00:00",
+    "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
+    "temp": 2.7
    }
   },
   "model_target": {
@@ -32134,7 +32156,7 @@
   "resolved_via": "sports"
  },
  "d51ca98d-1dcc-47ae-a0d2-1db98c7f3278": {
-  "checksum": "03cc28748885bb508685392d7766c06e1968ed05d970b7eaede2bf4855c1003a",
+  "checksum": "5c28f1713d5ced4ab318fd152b4819e4d280c7fd100f243a3339fcd95ae129e2",
   "current_maximum": 7.1,
   "date": "2026-12-04",
   "eliminated": [
@@ -32250,6 +32272,12 @@
     "received_at": "2026-12-04T15:10:48.354193+00:00",
     "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
     "temp": 6.0
+   },
+   "2026-12-04 16:00:00": {
+    "checksum": "5c28f1713d5ced4ab318fd152b4819e4d280c7fd100f243a3339fcd95ae129e2",
+    "received_at": "2026-12-04T16:10:48.239220+00:00",
+    "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
+    "temp": 4.6
    }
   },
   "model_target": {
@@ -32271,7 +32299,17 @@
    "sigma": 0.98
   },
   "repriced_at": "2026-12-04T09:15:46.807516+00:00",
-  "resolved": false,
+  "resolved": true,
+  "resolved_at": "2026-12-04T16:10:48.239220+00:00",
+  "resolved_label": "7,0 iki 8,9 °C",
+  "resolved_option_id": "17beed88-6f77-4312-9c23-5313b667e908",
+  "resolved_peak_lt": "2026-12-04T13:00:00+02:00",
+  "resolved_sources": [
+   "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/2026-12-03",
+   "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/2026-12-04"
+  ],
+  "resolved_temp": 7.1,
+  "resolved_via": "decline",
   "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
   "station": "klaipedos-ams"
  },
