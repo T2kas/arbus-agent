@@ -15532,30 +15532,24 @@
   "measurements": {},
   "model_target": {
    "89cf7fa8-a166-4fce-b7bc-b2c5e5d876c5": 0.99,
-   "95006095-a4d6-4d5f-a70e-e6d0dac97e28": 78.23,
-   "a7b2e08c-0e0b-458d-8bc4-1c7d1f65b602": 1.96,
-   "da91d17a-2b87-4635-83af-09205a8b0170": 18.82
+   "95006095-a4d6-4d5f-a70e-e6d0dac97e28": 80.29,
+   "a7b2e08c-0e0b-458d-8bc4-1c7d1f65b602": 1.41,
+   "da91d17a-2b87-4635-83af-09205a8b0170": 17.32
   },
   "mt_v": 2,
-  "pending_target": {
-   "89cf7fa8-a166-4fce-b7bc-b2c5e5d876c5": 0.99,
-   "95006095-a4d6-4d5f-a70e-e6d0dac97e28": 80.25,
-   "a7b2e08c-0e0b-458d-8bc4-1c7d1f65b602": 1.41,
-   "da91d17a-2b87-4635-83af-09205a8b0170": 17.34
-  },
   "reprice": {
    "floor": null,
-   "lead": 0.9,
+   "lead": 0.7,
    "models": {
     "ecmwf_aifs025_single": 1.9,
     "icon_seamless": 2.4,
     "ukmo_seamless": 2.6
    },
-   "move_pp": 4.2,
+   "move_pp": 2.1,
    "mu": 2.35,
-   "sigma": 0.68
+   "sigma": 0.64
   },
-  "repriced_at": "2026-12-04T13:31:07.243937+00:00",
+  "repriced_at": "2026-12-04T18:05:38.545948+00:00",
   "resolved": false,
   "station": "kauno-ams"
  },
