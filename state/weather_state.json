@@ -10329,7 +10329,7 @@
   "resolved_via": "sports"
  },
  "4b801af3-39d0-401e-a1cf-0858e3aee235": {
-  "checksum": "1e78bdbf5c54ec29fdecf5f890241195f6e94356784af72d54a2af81348da9ad",
+  "checksum": "2db94404ed92b0c678a52cbdaeec3a42df964d9eee15d0f5f98e80d5e3c08ff4",
   "current_maximum": 3.6,
   "date": "2026-12-04",
   "eliminated": [
@@ -10354,6 +10354,12 @@
     "received_at": "2026-12-04T00:10:51.102350+00:00",
     "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
     "temp": 3.4
+   },
+   "2026-12-04 01:00:00": {
+    "checksum": "2db94404ed92b0c678a52cbdaeec3a42df964d9eee15d0f5f98e80d5e3c08ff4",
+    "received_at": "2026-12-04T01:10:51.484227+00:00",
+    "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
+    "temp": 3.1
    }
   },
   "model_target": {
@@ -15394,7 +15400,7 @@
   "station": "klaipedos-ams"
  },
  "7bfbd6d8-b926-4b46-b6f6-0944c47d4d75": {
-  "checksum": "1e78bdbf5c54ec29fdecf5f890241195f6e94356784af72d54a2af81348da9ad",
+  "checksum": "2db94404ed92b0c678a52cbdaeec3a42df964d9eee15d0f5f98e80d5e3c08ff4",
   "current_maximum": null,
   "date": "2026-12-05",
   "measurements": {},
@@ -17415,7 +17421,7 @@
   "station": "klaipedos-ams"
  },
  "873479be-f52b-4356-9cb5-9c5d889b1cdc": {
-  "checksum": "657097ce8d5fe080a966b918fe14c6eea89271bdab5c7357ff3e724690acbc55",
+  "checksum": "ee74868e0dcf95d1a2f80bbea8d921400e1d6b6ec4e93109909d017f96dc7a24",
   "current_maximum": null,
   "date": "2026-12-05",
   "measurements": {},
@@ -29776,7 +29782,7 @@
   "station": "kauno-ams"
  },
  "cbc70b64-847f-4ff2-a684-211b6c47d95d": {
-  "checksum": "062b9340de9d42248debd1d1ccf468544fed3f3e4595675ff82f10ac235ea59b",
+  "checksum": "bcc38911f23fbda2a09ac427309082ad1046965c604e8ceb3a218fb2e61fb1df",
   "current_maximum": null,
   "date": "2026-12-05",
   "measurements": {},
@@ -31386,13 +31392,13 @@
   "resolved_via": "sports"
  },
  "d3fbd12c-9b36-4973-a66d-d642f5b9af22": {
-  "checksum": "062b9340de9d42248debd1d1ccf468544fed3f3e4595675ff82f10ac235ea59b",
-  "current_maximum": 2.1,
+  "checksum": "bcc38911f23fbda2a09ac427309082ad1046965c604e8ceb3a218fb2e61fb1df",
+  "current_maximum": 2.5,
   "date": "2026-12-04",
   "eliminated": [
    "03d60c6b-6ac8-4eaf-8ece-deaed60592a9"
   ],
-  "max_received_at": "2026-12-04T00:10:51.102350+00:00",
+  "max_received_at": "2026-12-04T01:10:51.484227+00:00",
   "measurements": {
    "2026-12-03 22:00:00": {
     "checksum": "163bce3c3b26d93b11777b5875ead99e77f7df97c866707251d89eccf8e41bca",
@@ -31411,6 +31417,12 @@
     "received_at": "2026-12-04T00:10:51.102350+00:00",
     "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
     "temp": 2.1
+   },
+   "2026-12-04 01:00:00": {
+    "checksum": "bcc38911f23fbda2a09ac427309082ad1046965c604e8ceb3a218fb2e61fb1df",
+    "received_at": "2026-12-04T01:10:51.484227+00:00",
+    "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
+    "temp": 2.5
    }
   },
   "model_target": {
@@ -31419,6 +31431,11 @@
    "d575aed3-368b-4302-8b4a-188f51804391": 43.19
   },
   "mt_v": 2,
+  "pending_target": {
+   "7b70846b-63aa-48bb-8a27-ff0ea3f6802f": 65.43,
+   "95d46da2-69f4-49b4-ae99-aa7a90f31304": 0.99,
+   "d575aed3-368b-4302-8b4a-188f51804391": 33.58
+  },
   "reprice": {
    "floor": 2.1,
    "lead": 0.45,
@@ -31887,7 +31904,7 @@
   "resolved_via": "sports"
  },
  "d51ca98d-1dcc-47ae-a0d2-1db98c7f3278": {
-  "checksum": "657097ce8d5fe080a966b918fe14c6eea89271bdab5c7357ff3e724690acbc55",
+  "checksum": "ee74868e0dcf95d1a2f80bbea8d921400e1d6b6ec4e93109909d017f96dc7a24",
   "current_maximum": 6.3,
   "date": "2026-12-04",
   "eliminated": [
@@ -31912,6 +31929,12 @@
     "received_at": "2026-12-04T00:10:51.102350+00:00",
     "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
     "temp": 5.9
+   },
+   "2026-12-04 01:00:00": {
+    "checksum": "ee74868e0dcf95d1a2f80bbea8d921400e1d6b6ec4e93109909d017f96dc7a24",
+    "received_at": "2026-12-04T01:10:51.484227+00:00",
+    "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
+    "temp": 6.0
    }
   },
   "model_target": {
