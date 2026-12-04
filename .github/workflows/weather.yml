@@ -87,6 +87,8 @@ jobs:
           FUEL_LIQUIDITY: ${{ vars.FUEL_LIQUIDITY }}
           FUEL_CATEGORY: ${{ vars.FUEL_CATEGORY }}
           FUEL_CLOSE_HOUR: ${{ vars.FUEL_CLOSE_HOUR }}
+          FUEL_HORIZON_DAYS: ${{ vars.FUEL_HORIZON_DAYS }}
+          FUEL_MORNING_FREEZE_HOUR: ${{ vars.FUEL_MORNING_FREEZE_HOUR }}
         run: |
           # Resolve + create only when opted in: WEATHER_RESOLVE=true (schedule)
           # or the dispatch input. Otherwise monitor + alert without any writes.

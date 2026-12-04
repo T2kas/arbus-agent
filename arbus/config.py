@@ -1133,7 +1133,13 @@ FUEL_WEEKDAY_MODEL = {
     3: (-0.0115, 0.0125),
     4: (-0.0095, 0.018),
 }
-FUEL_HORIZON_DAYS = _env_int("FUEL_HORIZON_DAYS", 1)     # create tomorrow's
+# 2 = the market for day D opens on D-2 after that day's bulletin (~12:00) and
+# closes 18:00 on D-1, so players get an evening to bet (2026-12-04: players
+# complained the 12:00–18:00 same-day window was too short). On D-1 it is
+# paused from FUEL_MORNING_FREEZE_HOUR until D-1's bulletin, then repriced from
+# it and reopened (fuel.rebase_markets). 1 = the old same-day market.
+FUEL_HORIZON_DAYS = _env_int("FUEL_HORIZON_DAYS", 2)
+FUEL_MORNING_FREEZE_HOUR = _env_int("FUEL_MORNING_FREEZE_HOUR", 7)   # 0 = no morning pause
 # LEA publishes each day's average mid-morning (~11:00 Vilnius), when the market
 # resolves. So close at 10:00 (before it is knowable) and create the next day's
 # market at 12:00 — right after the old one has resolved. Its own gate, separate

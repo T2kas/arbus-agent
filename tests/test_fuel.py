@@ -179,7 +179,8 @@ def test_friday_creation_targets_monday(monkeypatch):
     monkeypatch.setattr(fuel, "latest_lea_price", lambda f, **k: (2.0, "u"))
     now = datetime(2026, 9, 25, 10, tzinfo=timezone.utc)      # Fri 13:00 Vilnius
     specs = fuel.plan_new_markets([], now, fuel._tz())
-    assert {s["date"] for s in specs} == {"2026-09-28"}
+    # two publication days ahead: Monday's and Tuesday's market
+    assert {s["date"] for s in specs} == {"2026-09-28", "2026-09-29"}
 
 
 def test_weekend_market_is_flagged_not_guessed(monkeypatch):
@@ -299,7 +300,8 @@ def test_no_market_opened_after_its_evening_close(monkeypatch):
     from datetime import datetime, timezone
     monkeypatch.setattr(fuel, "latest_lea_price", lambda f, **k: (2.0, "u"))
     late = datetime(2026, 9, 22, 20, 0, tzinfo=timezone.utc)       # 23:00 Vilnius
-    assert fuel.plan_new_markets([], late, fuel._tz()) == []
+    # Sept 23's market closed at 18:00 — only the day after's is opened
+    assert {s["date"] for s in fuel.plan_new_markets([], late, fuel._tz())} == {"2026-09-24"}
 
 
 def test_monday_market_closes_on_friday_and_holiday_gap_is_skipped(monkeypatch):
@@ -308,9 +310,110 @@ def test_monday_market_closes_on_friday_and_holiday_gap_is_skipped(monkeypatch):
                         lambda f, **k: (2.0, "https://www.ena.lt/Naujiena/kdk-20260925/"))
     fri = datetime(2026, 9, 25, 10, tzinfo=timezone.utc)
     specs = fuel.plan_new_markets([], fri, fuel._tz())
-    assert specs and all(s["closes_at"].startswith("2026-09-25T18:00") for s in specs)
+    closes = {s["date"]: s["closes_at"][:16] for s in specs}
+    assert closes == {"2026-09-28": "2026-09-25T18:00", "2026-09-29": "2026-09-28T18:00"}
     # Monday 2 Nov 2026 (Vėlinės): Tuesday's market would start from Friday's price
     monkeypatch.setattr(fuel, "latest_lea_price",
                         lambda f, **k: (2.0, "https://www.ena.lt/Naujiena/kdk-20261030/"))
     hol = datetime(2026, 11, 2, 11, tzinfo=timezone.utc)
     assert fuel.plan_new_markets([], hol, fuel._tz()) == []
+
+
+def test_two_days_ahead_waits_for_todays_bulletin(monkeypatch):
+    """At 12:00 the base must be TODAY's bulletin; with only yesterday's the
+    market for the day after tomorrow is not made (retried on the next pass)."""
+    monkeypatch.setattr(fuel, "latest_lea_price",
+                        lambda f, **k: (2.0, "https://www.ena.lt/Naujiena/kdk-20260921/"))
+    now = datetime(2026, 9, 22, 9, tzinfo=timezone.utc)      # Tue 12:00, Tue bulletin not out
+    assert fuel.plan_new_markets([], now, fuel._tz()) == []
+    monkeypatch.setattr(fuel, "latest_lea_price",
+                        lambda f, **k: (2.0, "https://www.ena.lt/Naujiena/kdk-20260922/"))
+    assert {s["date"] for s in fuel.plan_new_markets([], now, fuel._tz())} == {
+        "2026-09-23", "2026-09-24"}
+
+
+def _two_day_market(status="open"):
+    from datetime import date
+    spec = fuel.market_spec("benzinas", "2026-09-24", "", 2.000, fuel._tz(),
+                            date(2026, 9, 22))
+    m = {"id": "m2", "status": status, "winning_option_id": None,
+         "title": spec["title"], "rules": spec["rules"],
+         "created_at": "2026-09-22T09:05:00+00:00", "closes_at": spec["closes_at"],
+         "market_options": [{"id": f"o{i}", "label": o["label"],
+                             "probability": o["probability"]}
+                            for i, o in enumerate(spec["options"])]}
+    opening = {f"o{i}": float(o["probability"]) for i, o in enumerate(spec["options"])}
+    return m, opening
+
+
+def _wire_rebase(monkeypatch, bulletin):
+    from arbus import config
+    calls = {"freeze": [], "unfreeze": [], "reprice": [], "tg": []}
+    monkeypatch.setattr(config, "ARBUS_WRITE_KEY", "k")
+    monkeypatch.setattr(fuel, "bulletin_prices", lambda iso: bulletin.get(iso, {}))
+    monkeypatch.setattr(fuel.app_api, "freeze_market",
+                        lambda mid: calls["freeze"].append(mid) or (True, "ok"))
+    monkeypatch.setattr(fuel.app_api, "unfreeze_market",
+                        lambda mid: calls["unfreeze"].append(mid) or (True, "ok"))
+    monkeypatch.setattr(fuel.app_api, "reprice_market",
+                        lambda mid, p: calls["reprice"].append((mid, p)) or (True, "ok"))
+    monkeypatch.setattr(fuel.notify, "send", lambda t: calls["tg"].append(t))
+    return calls
+
+
+def test_morning_pause_then_rebase_on_the_eves_bulletin(monkeypatch):
+    m, opening = _two_day_market()
+    bulletin = {}
+    calls = _wire_rebase(monkeypatch, bulletin)
+    monkeypatch.setattr(fuel.app_api, "opening_prices", lambda mid: opening)
+    state = {}
+    tz = fuel._tz()
+    # D-2 evening: nothing happens
+    fuel.rebase_markets([m], datetime(2026, 9, 22, 17, tzinfo=timezone.utc), tz, state,
+                        alert=True, do_resolve=True)
+    assert calls["freeze"] == []
+    # D-1 06:00 Vilnius: still open; 08:00: paused (bulletin not out)
+    fuel.rebase_markets([m], datetime(2026, 9, 23, 3, tzinfo=timezone.utc), tz, state,
+                        alert=True, do_resolve=True)
+    assert calls["freeze"] == []
+    fuel.rebase_markets([m], datetime(2026, 9, 23, 5, tzinfo=timezone.utc), tz, state,
+                        alert=True, do_resolve=True)
+    assert calls["freeze"] == ["m2"] and state["m2"]["fuel_frozen"]
+    m["status"] = "closed"
+    fuel.rebase_markets([m], datetime(2026, 9, 23, 6, tzinfo=timezone.utc), tz, state,
+                        alert=True, do_resolve=True)
+    assert calls["freeze"] == ["m2"]                     # paused once only
+    # bulletin out: Wednesday fell 6 ct (model said −2.7) -> reopened, the book moves down
+    bulletin["2026-09-23"] = {"benzinas": 1.940, "dyzelinas": 2.2}
+    reports, changed = fuel.rebase_markets([m], datetime(2026, 9, 23, 9, tzinfo=timezone.utc),
+                                           tz, state, alert=True, do_resolve=True)
+    assert calls["unfreeze"] == ["m2"] and len(calls["reprice"]) == 1 and changed
+    new = calls["reprice"][0][1]
+    assert new["o0"] > opening["o0"] and new["o4"] < opening["o4"]
+    assert sum(new.values()) == pytest.approx(100, abs=0.1)
+    assert "fuel_frozen" not in state["m2"]
+    # done for the day
+    fuel.rebase_markets([m], datetime(2026, 9, 23, 10, tzinfo=timezone.utc), tz, state,
+                        alert=True, do_resolve=True)
+    assert len(calls["reprice"]) == 1 and calls["tg"] == []
+
+
+def test_rebase_keeps_players_moves(monkeypatch):
+    m, opening = _two_day_market()
+    for o in m["market_options"]:                         # players piled into the top bucket
+        o["probability"] = {"o4": 60.0}.get(o["id"], 10.0)
+    from datetime import date
+    drift, _ = fuel.drift_and_sigma(date(2026, 9, 23), date(2026, 9, 22))
+    new = fuel.rebase_prices(m, "benzinas", date(2026, 9, 24), 2.0 + drift + 0.02,
+                             date(2026, 9, 23), opening, None)
+    assert new["o4"] > 60.0                               # moved from the players' price
+
+
+def test_same_day_market_is_not_paused(monkeypatch):
+    """A market made on its close day is already priced from that bulletin."""
+    m, opening = _two_day_market()
+    m["created_at"] = "2026-09-23T09:05:00+00:00"
+    calls = _wire_rebase(monkeypatch, {})
+    fuel.rebase_markets([m], datetime(2026, 9, 23, 6, tzinfo=timezone.utc), fuel._tz(), {},
+                        alert=True, do_resolve=True)
+    assert calls["freeze"] == [] and calls["reprice"] == []

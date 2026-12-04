@@ -286,12 +286,18 @@ def _fmt(price: float) -> str:
     return f"{price:.3f}".replace(".", ",")
 
 
-def build_buckets(forecast: float) -> list[dict]:
-    """Five contiguous €/l buckets ~1 cent wide, the middle one centred on the
-    forecast, matching the app's label style."""
-    b = round(forecast, 2)
-    edges = [b - 0.016, b - 0.006, b + 0.004, b + 0.014]          # inclusive label bounds
-    bnds = [b - 0.0155, b - 0.0055, b + 0.0045, b + 0.0145]       # probability boundaries
+def bucket_width(sigma: float) -> float:
+    """1, 2 or 3 cents: wide enough that the middle bucket is not a long shot
+    when the spread is large (a market made two days ahead has σ ≈ 3 ct)."""
+    return min(3, max(1, round(sigma / 0.0135))) / 100
+
+
+def build_buckets(forecast: float, width: float = 0.01) -> list[dict]:
+    """Five contiguous €/l buckets `width` wide (1 ct by default), the middle
+    one centred on the forecast, matching the app's label style."""
+    b, w = round(forecast, 2), width
+    edges = [round(b + k * w - 0.001, 3) for k in (-1.5, -0.5, 0.5, 1.5)]  # inclusive label bounds
+    bnds = [b + k * w - 0.0005 for k in (-1.5, -0.5, 0.5, 1.5)]            # probability boundaries
     return [
         {"label": f"{_fmt(edges[0] - 0.001)} €/l arba mažiau", "lo": None, "hi": bnds[0]},
         {"label": f"Nuo {_fmt(edges[0])} iki {_fmt(edges[1])} €/l", "lo": bnds[0], "hi": bnds[1]},
@@ -464,18 +470,14 @@ def market_spec(fuel: str, target_iso: str, image_url: str,
     d = date.fromisoformat(target_iso)
     drift, sigma = drift_and_sigma(d, base, model)
     expected = forecast + drift              # weekly pump-price cycle (Tuesday jump)
-    buckets = build_buckets(expected)
+    buckets = build_buckets(expected, bucket_width(sigma))
     pcts = bucket_probabilities(expected, buckets, sigma)
     # Closes late on the LAST PUBLICATION DAY BEFORE the market's date (Monday's
     # market on Friday): LEA's own live map (degalukainos.ena.lt) shows each
     # station's price as it is submitted before 10:00, plus voluntary real-time
     # updates (also at weekends), so a market open on the morning — or over the
     # weekend — before its date can be read off the map.
-    close_day = d
-    if config.FUEL_CLOSE_DAYS_BEFORE > 0:
-        close_day = d - timedelta(days=1)
-        while not is_publication_day(close_day):
-            close_day -= timedelta(days=1)
+    close_day = close_day_of(d) if config.FUEL_CLOSE_DAYS_BEFORE > 0 else d
     closes_at = datetime.combine(
         close_day, dtime(hour=config.FUEL_CLOSE_HOUR, minute=config.FUEL_CLOSE_MINUTE), tzinfo=tz)
     return {
@@ -550,11 +552,12 @@ def plan_new_markets(rows: list[dict], now: datetime, tz: ZoneInfo,
             iso = d.isoformat()
             if skip_existing and (fuel, iso) in have:
                 continue
-            if (config.FUEL_SKIP_AFTER_GAP and base is not None and any(
-                    (base + timedelta(days=i)).weekday() < 5 for i in range(1, (d - base).days))):
+            if config.FUEL_SKIP_AFTER_GAP and base is not None and _has_gap(base, d, today):
                 # A working day without a bulletin in between (a holiday, or
                 # today's bulletin not out yet): the price has moved unseen for a
-                # day while the live map may already show it — no market.
+                # day while the live map may already show it — no market. A
+                # FUTURE working day in between is fine (the market made two
+                # days ahead): its bulletin rebases the market that morning.
                 log.info("fuel %s %s: base bulletin %s is not the previous working day — skipped",
                          fuel, iso, base)
                 continue
@@ -565,6 +568,24 @@ def plan_new_markets(rows: list[dict], now: datetime, tz: ZoneInfo,
                 continue
             specs.append(spec)
     return specs
+
+
+def _has_gap(base: date, target: date, today: date) -> bool:
+    """True when a working day between the base bulletin and `target` has no
+    bulletin: a holiday, or a day up to today whose bulletin is not out."""
+    for i in range(1, (target - base).days):
+        x = base + timedelta(days=i)
+        if x.weekday() < 5 and (x <= today or not is_publication_day(x)):
+            return True
+    return False
+
+
+def close_day_of(d: date) -> date:
+    """The last LEA publication day before `d` — when d's market closes."""
+    c = d - timedelta(days=1)
+    while not is_publication_day(c):
+        c -= timedelta(days=1)
+    return c
 
 
 def _created_message(spec: dict) -> str:
@@ -682,4 +703,165 @@ def resolve_markets(rows: list[dict], now: datetime, tz: ZoneInfo, state: dict,
                 notify.send(f"⚠️ DEGALŲ RINKA: nepavyko resolvinti ({detail[:150]}) — "
                             f"{app_api.question_of(m)}")
             reports.append({"status": "error", "market_id": mid, "reason": f"resolve: {detail}"})
+    return reports, changed
+
+
+# ── two-day markets: morning pause + rebase on the eve's bulletin ────────────
+# Since 2026-12-04 a market for day D opens on D-2 (~12:00, right after that
+# day's bulletin) and closes 18:00 on D-1, so players get an evening to bet
+# (they complained the 12:00–18:00 same-day window was too short). It is priced
+# from D-2's bulletin with two days of drift. On D-1 two things guard it:
+#   • from FUEL_MORNING_FREEZE_HOUR the market is paused: stations submit D-1's
+#     prices before 10:00 and LEA's live map shows them before the bulletin;
+#   • once D-1's bulletin is out, the bot reopens it and shifts the prices by
+#     how much the model moved (D-2 base → D-1 base) — never undoing players'
+#     own moves, the same rule as the weather repricing.
+
+def _phi(x: float) -> float:
+    return 0.5 * (1.0 + math.erf(x / math.sqrt(2.0)))
+
+
+def _bucket_probs(mu: float, sigma: float, buckets: list[dict]) -> list[float]:
+    """Exact % per market bucket (label bounds are inclusive to 0,001 €/l)."""
+    w = []
+    for b in buckets:
+        lo = _phi((b["low"] - 0.0005 - mu) / sigma) if b["low"] is not None else 0.0
+        hi = _phi((b["high"] + 0.0005 - mu) / sigma) if b["high"] is not None else 1.0
+        w.append(max(hi - lo, 0.0))
+    tot = sum(w) or 1.0
+    return [x * 100 / tot for x in w]
+
+
+def _created_day(market: dict, tz: ZoneInfo) -> date | None:
+    raw = str(market.get("created_at") or "")
+    try:
+        return datetime.fromisoformat(raw.replace("Z", "+00:00")).astimezone(tz).date()
+    except ValueError:
+        return None
+
+
+def _closes(market: dict) -> datetime | None:
+    raw = str(market.get("closes_at") or "")
+    try:
+        return datetime.fromisoformat(raw.replace("Z", "+00:00")) if raw else None
+    except ValueError:
+        return None
+
+
+def rebase_prices(market: dict, fuel: str, target: date, base_price: float,
+                  base_day: date, opening: dict, model: dict | None) -> dict | None:
+    """New {option_id: %} for the open options: current price + (model target
+    from `base_day`'s bulletin − the opening price). None when the market's
+    buckets cannot be read or nothing would move ≥1 pp."""
+    buckets = [b for b in buckets_from_market(market)
+               if b["option_id"] and not any(
+                   str(o.get("id")) == b["option_id"] and o.get("resolved_outcome")
+                   for o in market.get("market_options") or [])]
+    if len(buckets) < 2 or any(b["low"] is None and b["high"] is None for b in buckets):
+        return None
+    if not all(b["option_id"] in opening for b in buckets):
+        return None
+    cur = {str(o.get("id")): float(o.get("probability") or 0)
+           for o in market.get("market_options") or []}
+    drift, sigma = drift_and_sigma(target, base_day, model)
+    new_t = _bucket_probs(base_price + drift, sigma, buckets)
+    share = sum(cur.get(b["option_id"], 0) for b in buckets) or 100.0
+    open_sum = sum(opening[b["option_id"]] for b in buckets) or 1.0
+    delta = [t * share / 100 - opening[b["option_id"]] * share / open_sum
+             for t, b in zip(new_t, buckets)]
+    if max(abs(x) for x in delta) < 1.0:
+        return None
+    new = [max(cur.get(b["option_id"], 0) + dlt, 1.0) for b, dlt in zip(buckets, delta)]
+    tot = sum(new)
+    return {b["option_id"]: round(x * share / tot, 2) for b, x in zip(buckets, new)}
+
+
+def rebase_markets(rows: list[dict], now: datetime, tz: ZoneInfo, state: dict,
+                   *, alert: bool, do_resolve: bool) -> tuple[list[dict], bool]:
+    """On the close day of a market made the day before: pause it in the
+    morning until that day's bulletin is out, then reprice and reopen it."""
+    reports, changed = [], False
+    if not (do_resolve and config.ARBUS_WRITE_KEY):
+        return reports, changed
+    local = now.astimezone(tz)
+    today = local.date()
+    prices: dict[str, dict] = {}
+    for m in rows:
+        if app_api.winning_option_of(m) or app_api.status_of(m) in config.APP_SETTLED_STATUSES:
+            continue
+        tgt = fuel_target(m)
+        if not tgt:
+            continue
+        fuel, iso = tgt
+        d = date.fromisoformat(iso)
+        if not is_publication_day(d) or close_day_of(d) != today:
+            continue
+        created = _created_day(m, tz)
+        if created is None or created >= today:          # already priced from today's bulletin
+            continue
+        closes = _closes(m)
+        if closes is not None and now >= closes:
+            continue
+        mid = app_api.market_id_of(m)
+        st = state.setdefault(mid, {})
+        if st.get("fuel_rebased") == today.isoformat():
+            continue
+        tiso = today.isoformat()
+        if tiso not in prices:
+            hist = state.get("_fuel_hist") or {}
+            prices[tiso] = hist.get(tiso) or {}
+            if not prices[tiso]:
+                try:
+                    prices[tiso] = bulletin_prices(tiso)
+                except Exception as exc:                 # noqa: BLE001
+                    log.warning("fuel rebase: bulletin %s: %s", tiso, exc)
+                    prices[tiso] = {}
+        price = prices[tiso].get(fuel)
+        if price is None:
+            # bulletin not out yet: pause from the morning (the live map fills up)
+            if (config.FUEL_MORNING_FREEZE_HOUR > 0 and local.hour >= config.FUEL_MORNING_FREEZE_HOUR
+                    and not st.get("fuel_frozen") and app_api.status_of(m) == "open"):
+                ok, detail = app_api.freeze_market(mid)
+                if ok:
+                    st["fuel_frozen"] = now.isoformat()
+                    reports.append({"status": "paused", "market_id": mid, "via": "fuel"})
+                    log.info("fuel %s: paused until the %s bulletin", mid, tiso)
+                else:
+                    log.warning("fuel pause %s failed: %s", mid, detail)
+                    if alert and not st.get("fuel_freeze_alerted"):
+                        notify.send(f"⚠️ DEGALŲ RINKA: nepavyko pristabdyti ryte ({detail[:150]}) "
+                                    f"— {app_api.question_of(m)}")
+                        st["fuel_freeze_alerted"] = True
+                changed = True
+            continue
+        if st.get("fuel_frozen"):
+            ok, detail = app_api.unfreeze_market(mid)
+            if not ok:
+                log.warning("fuel unpause %s failed: %s", mid, detail)
+                if alert and st.get("fuel_unfreeze_alerted") != tiso:
+                    notify.send(f"⚠️ DEGALŲ RINKA: nepavyko atidaryti po biuletenio "
+                                f"({detail[:150]}) — {app_api.question_of(m)}. Atidaryk rankiniu būdu.")
+                    st["fuel_unfreeze_alerted"] = tiso
+                    changed = True
+                continue
+            st.pop("fuel_frozen", None)
+        hist = state.get("_fuel_hist") or {}
+        model = recent_weekday_model(hist, d) if hist and config.FUEL_RECENT_WEEKS > 0 else None
+        opening = app_api.opening_prices(mid)
+        new = rebase_prices(m, fuel, d, price, today, opening, model) if opening else None
+        detail = "no move"
+        if new:
+            ok, detail = app_api.reprice_market(mid, new)
+            if not ok:
+                log.warning("fuel reprice %s failed: %s", mid, detail)
+                if alert:
+                    notify.send(f"⚠️ DEGALŲ RINKA: perkainoti nepavyko ({detail[:150]}) — "
+                                f"{app_api.question_of(m)}")
+        st.update({"fuel_rebased": tiso, "fuel_rebase_price": price,
+                   "fuel_rebase_detail": detail, "fuel_rebased_at": now.isoformat()})
+        if new:
+            st["fuel_rebase_to"] = new
+        changed = True
+        reports.append({"status": "repriced" if new else "rebased", "market_id": mid,
+                        "via": "fuel", "note": f"{_fmt(price)} €/l {tiso}"})
     return reports, changed
