@@ -10337,7 +10337,7 @@
   "resolved_via": "sports"
  },
  "4b801af3-39d0-401e-a1cf-0858e3aee235": {
-  "checksum": "0ef15b2e2170f0a623bad21ad4bb717d2f8a95b8550e3e49ce598e038a74d625",
+  "checksum": "5d10cd2fb6b72609c9220ca4c04b28fb5ff3dcf54b874a5385917e3dfa61f2a5",
   "current_maximum": 3.8,
   "date": "2026-12-04",
   "eliminated": [
@@ -10432,6 +10432,12 @@
    "2026-12-04 12:00:00": {
     "checksum": "0ef15b2e2170f0a623bad21ad4bb717d2f8a95b8550e3e49ce598e038a74d625",
     "received_at": "2026-12-04T12:10:51.904300+00:00",
+    "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
+    "temp": 3.8
+   },
+   "2026-12-04 13:00:00": {
+    "checksum": "5d10cd2fb6b72609c9220ca4c04b28fb5ff3dcf54b874a5385917e3dfa61f2a5",
+    "received_at": "2026-12-04T13:10:44.026584+00:00",
     "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
     "temp": 3.8
    }
@@ -15474,7 +15480,7 @@
   "station": "klaipedos-ams"
  },
  "7bfbd6d8-b926-4b46-b6f6-0944c47d4d75": {
-  "checksum": "0ef15b2e2170f0a623bad21ad4bb717d2f8a95b8550e3e49ce598e038a74d625",
+  "checksum": "5d10cd2fb6b72609c9220ca4c04b28fb5ff3dcf54b874a5385917e3dfa61f2a5",
   "current_maximum": null,
   "date": "2026-12-05",
   "measurements": {},
@@ -17495,7 +17501,7 @@
   "station": "klaipedos-ams"
  },
  "873479be-f52b-4356-9cb5-9c5d889b1cdc": {
-  "checksum": "22a4b60e05d11b0c8c6d3de5fdce91dddc51b0f8b7c65d678740939352ea857f",
+  "checksum": "6df458929ededdf739533a6acb23890ac2b587a2e4bd689f2a5b29eaddaa9424",
   "current_maximum": null,
   "date": "2026-12-05",
   "measurements": {},
@@ -29860,7 +29866,7 @@
   "station": "kauno-ams"
  },
  "cbc70b64-847f-4ff2-a684-211b6c47d95d": {
-  "checksum": "c42fcba52c2f8913e4a565754bb1ccd441ff3cc971853a3a2a4c1cc197cb6219",
+  "checksum": "d6c123c56820ba63775adc0516dfb4a11a856e43333f8d1bde88eadea502713d",
   "current_maximum": null,
   "date": "2026-12-05",
   "measurements": {},
@@ -31477,7 +31483,7 @@
   "resolved_via": "sports"
  },
  "d3fbd12c-9b36-4973-a66d-d642f5b9af22": {
-  "checksum": "c42fcba52c2f8913e4a565754bb1ccd441ff3cc971853a3a2a4c1cc197cb6219",
+  "checksum": "d6c123c56820ba63775adc0516dfb4a11a856e43333f8d1bde88eadea502713d",
   "current_maximum": 2.6,
   "date": "2026-12-04",
   "eliminated": [
@@ -31574,6 +31580,12 @@
     "received_at": "2026-12-04T12:10:51.904300+00:00",
     "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
     "temp": 1.6
+   },
+   "2026-12-04 13:00:00": {
+    "checksum": "d6c123c56820ba63775adc0516dfb4a11a856e43333f8d1bde88eadea502713d",
+    "received_at": "2026-12-04T13:10:44.026584+00:00",
+    "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
+    "temp": 1.8
    }
   },
   "model_target": {
@@ -32050,7 +32062,7 @@
   "resolved_via": "sports"
  },
  "d51ca98d-1dcc-47ae-a0d2-1db98c7f3278": {
-  "checksum": "22a4b60e05d11b0c8c6d3de5fdce91dddc51b0f8b7c65d678740939352ea857f",
+  "checksum": "6df458929ededdf739533a6acb23890ac2b587a2e4bd689f2a5b29eaddaa9424",
   "current_maximum": 7.1,
   "date": "2026-12-04",
   "eliminated": [
@@ -32148,6 +32160,12 @@
     "received_at": "2026-12-04T12:10:51.904300+00:00",
     "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
     "temp": 6.9
+   },
+   "2026-12-04 13:00:00": {
+    "checksum": "6df458929ededdf739533a6acb23890ac2b587a2e4bd689f2a5b29eaddaa9424",
+    "received_at": "2026-12-04T13:10:44.026584+00:00",
+    "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
+    "temp": 6.3
    }
   },
   "model_target": {
@@ -34695,7 +34713,15 @@
   "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
   "station": "vilniaus-ams"
  },
- "e6455d81-a464-49c0-a57b-47327ded8d7b": {},
+ "e6455d81-a464-49c0-a57b-47327ded8d7b": {
+  "resolved": true,
+  "resolved_adm": 12670.0,
+  "resolved_at": "2026-12-04T13:10:44.026584+00:00",
+  "resolved_label": "Kitas filmas",
+  "resolved_option_id": "45f5fb9f-2b4b-4f50-9478-e09084563d8d",
+  "resolved_via": "cinema",
+  "resolved_winner": "Bado žaidynės: Aukų dienai auštant (Hunger Games Sunrise on the Reaping)"
+ },
  "e666398e-6e42-4b6b-8dac-9b93cddbfd9c": {
   "checksum": "d208eedace6bb8b64e35892794b95371b46a519d5badf1825785cb6fdedec9b2",
   "current_maximum": 11.1,
