@@ -263,7 +263,7 @@ def test_recent_model_skips_changes_across_a_holiday():
     h.pop("2026-10-19")                             # a Monday without a bulletin
     h["2026-10-20"] = {"benzinas": 1.0, "dyzelinas": 1.3}   # wild Fri->Tue gap, then back
     h["2026-10-21"] = dict(h["2026-10-20"])
-    m = fuel.recent_weekday_model(h, date(2026, 10, 27))
+    m = fuel.recent_weekday_model(h, date(2026, 10, 27), weeks=12)
     assert m[1][0] == pytest.approx(0.04)          # the Fri->Tue pair is not a "Tuesday"
 
 
@@ -417,3 +417,26 @@ def test_same_day_market_is_not_paused(monkeypatch):
     fuel.rebase_markets([m], datetime(2026, 9, 23, 6, tzinfo=timezone.utc), fuel._tz(), {},
                         alert=True, do_resolve=True)
     assert calls["freeze"] == [] and calls["reprice"] == []
+
+
+def test_t_cdf_matches_simpson_and_normal():
+    for z in (-3, -1, 0, 0.7, 2.5):
+        assert fuel.t_cdf(z, 4) == pytest.approx(fuel.t_cdf(z, 4.0001), abs=1e-4)
+        assert fuel.t_cdf(z, 0) == pytest.approx(fuel._phi(z))
+    assert fuel.t_cdf(3, 4) < fuel._phi(3)                # fatter tails
+
+
+def test_refresh_reprices_by_model_change_only_once(monkeypatch):
+    m, opening = _two_day_market()
+    calls = {"reprice": []}
+    monkeypatch.setattr(fuel.app_api, "reprice_market",
+                        lambda mid, p: calls["reprice"].append(p) or (True, "ok"))
+    monkeypatch.setattr(fuel.app_api, "opening_prices", lambda mid: dict(opening))
+    monkeypatch.setattr(fuel.config, "ARBUS_WRITE_KEY", "k")
+    state = {"_fuel_hist": {"2026-09-21": {"benzinas": 2.05, "dyzelinas": 2.3},
+                            "2026-09-22": {"benzinas": 2.05, "dyzelinas": 2.3}}}
+    now = datetime(2026, 9, 22, 14, tzinfo=timezone.utc)
+    fuel.refresh_markets([m], now, fuel._tz(), state, do_resolve=True)
+    assert len(calls["reprice"]) == 1                     # +5 ct vs the 2.0 opening -> moved
+    fuel.refresh_markets([m], now, fuel._tz(), state, do_resolve=True)
+    assert len(calls["reprice"]) == 1                     # same target -> no second move

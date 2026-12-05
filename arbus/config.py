@@ -1167,9 +1167,30 @@ FUEL_SKIP_AFTER_GAP = os.environ.get("FUEL_SKIP_AFTER_GAP", "on").strip().lower(
 # The weekday table is re-fitted every day on the last N weeks of LEA bulletins
 # (kept in the bot state); FUEL_WEEKDAY_MODEL above is only the fallback.
 # 0 = use the static table.
-FUEL_RECENT_WEEKS = _env_int("FUEL_RECENT_WEEKS", 12)
-FUEL_RECENT_MIN_CHANGES = _env_int("FUEL_RECENT_MIN_CHANGES", 8)   # per weekday, fuels pooled
+# 2026-12-05 refit: the weekly cycle drifts within weeks (Thursday was −1.55 ct
+# over 12 weeks but +1.2 ct over the last 3; Tuesday +3.4 vs +1.5), so the
+# 12-week table put the middle bucket on the wrong side and the tails won 4 of 4
+# markets Dec 1–4. A player betting "last bulletin + 4-week weekday median" at
+# the opening prices made +109 % ROI on 48 markets since Nov 3. Walk-forward on
+# 140 LEA bulletins (2026-04 → 12-04, mean log density at the real change):
+# 12 w normal 2.50 (last 6 weeks 2.11) → 4 w normal 2.51 (2.35) → 4 w Student-t
+# df 4 2.69 (2.74). Adaptive window choice and σ inflation were tested and lost.
+FUEL_RECENT_WEEKS = _env_int("FUEL_RECENT_WEEKS", 4)
+FUEL_RECENT_MIN_CHANGES = _env_int("FUEL_RECENT_MIN_CHANGES", 5)   # per weekday, fuels pooled
 FUEL_SIGMA_FLOOR = _env_float("FUEL_SIGMA_FLOOR", 0.010)
+# Day changes have fat tails (oil shocks, a chain's price war): bucket odds come
+# from a Student-t with this many degrees of freedom, scaled by the weekday sd.
+# 0 = normal.
+FUEL_T_DF = _env_float("FUEL_T_DF", 4)
+# Open daily fuel markets are repriced whenever the model's target for them
+# moves by at least this many percentage points (a refit, a new bulletin): by
+# the model's change since the bot's last target, so players' moves stay.
+FUEL_REFRESH_MIN_PP = _env_float("FUEL_REFRESH_MIN_PP", 2.0)
+# Period-maximum markets ("Aukščiausia vidutinė ... kaina gruodį?") are repriced
+# once per new bulletin from a simulation of the rest of the period.
+FUEL_PERIOD_REPRICE = os.environ.get("FUEL_PERIOD_REPRICE", "on").strip().lower() not in (
+    "off", "false", "0", "no")
+FUEL_PERIOD_SIMS = _env_int("FUEL_PERIOD_SIMS", 20000)
 
 # ── Game markets (arbus games): LKL + TOPLYGA, created ~a week ahead ─────────
 # Each run creates a market for every game starting within GAMES_HORIZON_DAYS

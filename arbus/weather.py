@@ -1690,6 +1690,10 @@ def run(now: datetime | None = None, *, alert: bool = True, do_resolve: bool = T
                                                    alert=alert, do_resolve=do_resolve)
         reports += r_reports
         changed = changed or r_changed
+        # Every open daily fuel market follows the current model (refit, new bulletin).
+        x_reports, x_changed = fuel.refresh_markets(rows, now, tz, state, do_resolve=do_resolve)
+        reports += x_reports
+        changed = changed or x_changed
         # Period fuel markets: monthly/yearly maximum + "pasieks X €/l iki...?"
         from . import fuel_period
         p_reports, p_changed = fuel_period.resolve_markets(rows, now, tz, state,

@@ -350,6 +350,56 @@ def _context_text(fuel: str, forecast: float, d: date | None = None) -> str:
 # density at the real price, lower = better): static table 2.257 → 12-week
 # window 2.150 (2.218 → 2.093 on the later half).
 
+HISTORY_KEEP_WEEKS = 13        # the period-max simulation measures weekly swings on ~12 weeks
+
+
+def t_cdf(z: float, df: float | None = None) -> float:
+    """P(T <= z) for Student-t with `df` degrees of freedom (config.FUEL_T_DF;
+    0 = standard normal). Closed forms for the usual small df, else Simpson."""
+    df = config.FUEL_T_DF if df is None else df
+    if not df or df > 200:
+        return _phi(z)
+    if df == 4:
+        u = z / math.sqrt(4 + z * z)
+        return 0.5 + 0.75 * u - 0.25 * u ** 3
+    if df == 3:
+        return 0.5 + (math.atan(z / math.sqrt(3)) + z * math.sqrt(3) / (3 + z * z)) / math.pi
+    c = math.exp(math.lgamma((df + 1) / 2) - math.lgamma(df / 2)) / math.sqrt(df * math.pi)
+    n, a = 400, abs(z)
+    hstep = a / n
+    f = [c * (1 + (k * hstep) ** 2 / df) ** (-(df + 1) / 2) for k in range(n + 1)]
+    area = hstep / 3 * (f[0] + f[-1] + 4 * sum(f[1:-1:2]) + 2 * sum(f[2:-1:2]))
+    return 0.5 + area if z >= 0 else 0.5 - area
+
+
+def round_pcts(exact: list[float]) -> list[int]:
+    """Integer percentages, each >= 1, summing to 100 (the app's rule)."""
+    pct = [max(int(math.floor(x)), 1) for x in exact]
+    order = sorted(range(len(exact)), key=lambda i: exact[i] - math.floor(exact[i]), reverse=True)
+    i = 0
+    while sum(pct) < 100:
+        pct[order[i % len(order)]] += 1
+        i += 1
+    while sum(pct) > 100:
+        big = max(range(len(pct)), key=lambda k: pct[k])
+        if pct[big] <= 1:
+            break
+        pct[big] -= 1
+    return pct
+
+
+def fuel_bucket_probabilities(mu: float, buckets: list[dict], sigma: float) -> list[int]:
+    """Like weather.bucket_probabilities (buckets with "lo"/"hi" boundaries) but
+    with the fat-tailed t_cdf."""
+    w = []
+    for b in buckets:
+        lo = t_cdf((b["lo"] - mu) / sigma) if b["lo"] is not None else 0.0
+        hi = t_cdf((b["hi"] - mu) / sigma) if b["hi"] is not None else 1.0
+        w.append(max(hi - lo, 0.0))
+    tot = sum(w) or 1.0
+    return round_pcts([x * 100 / tot for x in w])
+
+
 def bulletin_prices(iso: str) -> dict[str, float]:
     """Both fuels' LEA averages for the EXACT date (from its dated URL), or {}."""
     for prefix in ("kdk", "ndk"):
@@ -400,7 +450,7 @@ def update_history(state: dict, today: date, weeks: int | None = None,
     weeks = config.FUEL_RECENT_WEEKS if weeks is None else weeks
     fetch = fetch or _bulletin_prices_with_sitemap()
     hist = state.setdefault("_fuel_hist", {})
-    start = today - timedelta(days=7 * weeks + 7)
+    start = today - timedelta(days=7 * max(weeks, HISTORY_KEEP_WEEKS) + 7)
     for iso in [k for k in hist if k < start.isoformat()]:
         del hist[iso]
     d = start
@@ -471,7 +521,7 @@ def market_spec(fuel: str, target_iso: str, image_url: str,
     drift, sigma = drift_and_sigma(d, base, model)
     expected = forecast + drift              # weekly pump-price cycle (Tuesday jump)
     buckets = build_buckets(expected, bucket_width(sigma))
-    pcts = bucket_probabilities(expected, buckets, sigma)
+    pcts = fuel_bucket_probabilities(expected, buckets, sigma)
     # Closes late on the LAST PUBLICATION DAY BEFORE the market's date (Monday's
     # market on Friday): LEA's own live map (degalukainos.ena.lt) shows each
     # station's price as it is submitted before 10:00, plus voluntary real-time
@@ -725,8 +775,8 @@ def _bucket_probs(mu: float, sigma: float, buckets: list[dict]) -> list[float]:
     """Exact % per market bucket (label bounds are inclusive to 0,001 €/l)."""
     w = []
     for b in buckets:
-        lo = _phi((b["low"] - 0.0005 - mu) / sigma) if b["low"] is not None else 0.0
-        hi = _phi((b["high"] + 0.0005 - mu) / sigma) if b["high"] is not None else 1.0
+        lo = t_cdf((b["low"] - 0.0005 - mu) / sigma) if b["low"] is not None else 0.0
+        hi = t_cdf((b["high"] + 0.0005 - mu) / sigma) if b["high"] is not None else 1.0
         w.append(max(hi - lo, 0.0))
     tot = sum(w) or 1.0
     return [x * 100 / tot for x in w]
@@ -748,32 +798,51 @@ def _closes(market: dict) -> datetime | None:
         return None
 
 
-def rebase_prices(market: dict, fuel: str, target: date, base_price: float,
-                  base_day: date, opening: dict, model: dict | None) -> dict | None:
-    """New {option_id: %} for the open options: current price + (model target
-    from `base_day`'s bulletin − the opening price). None when the market's
-    buckets cannot be read or nothing would move ≥1 pp."""
-    buckets = [b for b in buckets_from_market(market)
-               if b["option_id"] and not any(
-                   str(o.get("id")) == b["option_id"] and o.get("resolved_outcome")
-                   for o in market.get("market_options") or [])]
+def _open_buckets(market: dict) -> list[dict]:
+    return [b for b in buckets_from_market(market)
+            if b["option_id"] and not any(
+                str(o.get("id")) == b["option_id"] and o.get("resolved_outcome")
+                for o in market.get("market_options") or [])]
+
+
+def rebase_target(market: dict, target: date, base_price: float, base_day: date,
+                  model: dict | None) -> dict | None:
+    """{option_id: model %} for the open buckets from `base_day`'s bulletin."""
+    buckets = _open_buckets(market)
     if len(buckets) < 2 or any(b["low"] is None and b["high"] is None for b in buckets):
         return None
-    if not all(b["option_id"] in opening for b in buckets):
+    drift, sigma = drift_and_sigma(target, base_day, model)
+    return {b["option_id"]: p for b, p in zip(buckets, _bucket_probs(base_price + drift, sigma, buckets))}
+
+
+def shift_prices(market: dict, reference: dict, target: dict, min_pp: float = 1.0) -> dict | None:
+    """Current price + (new model target − `reference`), the reference being the
+    bot's last target (or the opening price): only the MODEL's change moves the
+    price, the players' moves stay. None when nothing moves >= `min_pp`."""
+    ids = list(target)
+    if not ids or not all(i in reference for i in ids):
         return None
     cur = {str(o.get("id")): float(o.get("probability") or 0)
            for o in market.get("market_options") or []}
-    drift, sigma = drift_and_sigma(target, base_day, model)
-    new_t = _bucket_probs(base_price + drift, sigma, buckets)
-    share = sum(cur.get(b["option_id"], 0) for b in buckets) or 100.0
-    open_sum = sum(opening[b["option_id"]] for b in buckets) or 1.0
-    delta = [t * share / 100 - opening[b["option_id"]] * share / open_sum
-             for t, b in zip(new_t, buckets)]
-    if max(abs(x) for x in delta) < 1.0:
+    share = sum(cur.get(i, 0) for i in ids) or 100.0
+    ref_sum = sum(reference[i] for i in ids) or 1.0
+    tgt_sum = sum(target[i] for i in ids) or 1.0
+    delta = [target[i] * share / tgt_sum - reference[i] * share / ref_sum for i in ids]
+    if max(abs(x) for x in delta) < min_pp:
         return None
-    new = [max(cur.get(b["option_id"], 0) + dlt, 1.0) for b, dlt in zip(buckets, delta)]
+    new = [max(cur.get(i, 0) + d, 1.0) for i, d in zip(ids, delta)]
     tot = sum(new)
-    return {b["option_id"]: round(x * share / tot, 2) for b, x in zip(buckets, new)}
+    return {i: round(x * share / tot, 2) for i, x in zip(ids, new)}
+
+
+def rebase_prices(market: dict, fuel: str, target: date, base_price: float,
+                  base_day: date, opening: dict, model: dict | None) -> dict | None:
+    """New {option_id: %} for the open options: current price + (model target
+    from `base_day`'s bulletin − `opening`, i.e. the reference price: the bot's
+    last target, else the opening price). None when the market's buckets cannot
+    be read or nothing would move ≥1 pp."""
+    tgt = rebase_target(market, target, base_price, base_day, model)
+    return shift_prices(market, opening, tgt) if tgt else None
 
 
 def rebase_markets(rows: list[dict], now: datetime, tz: ZoneInfo, state: dict,
@@ -847,8 +916,11 @@ def rebase_markets(rows: list[dict], now: datetime, tz: ZoneInfo, state: dict,
             st.pop("fuel_frozen", None)
         hist = state.get("_fuel_hist") or {}
         model = recent_weekday_model(hist, d) if hist and config.FUEL_RECENT_WEEKS > 0 else None
-        opening = app_api.opening_prices(mid)
-        new = rebase_prices(m, fuel, d, price, today, opening, model) if opening else None
+        reference = st.get("fuel_last_target") or app_api.opening_prices(mid)
+        tgt = rebase_target(m, d, price, today, model) if reference else None
+        new = shift_prices(m, reference, tgt) if tgt else None
+        if tgt and (new or not st.get("fuel_last_target")):
+            st["fuel_last_target"] = tgt if new else reference
         detail = "no move"
         if new:
             ok, detail = app_api.reprice_market(mid, new)
@@ -864,4 +936,63 @@ def rebase_markets(rows: list[dict], now: datetime, tz: ZoneInfo, state: dict,
         changed = True
         reports.append({"status": "repriced" if new else "rebased", "market_id": mid,
                         "via": "fuel", "note": f"{_fmt(price)} €/l {tiso}"})
+    return reports, changed
+
+
+def refresh_markets(rows: list[dict], now: datetime, tz: ZoneInfo, state: dict,
+                    *, do_resolve: bool) -> tuple[list[dict], bool]:
+    """Keep every OPEN daily fuel market on the current model: whenever the
+    target from the latest bulletin before its date (re-fitted weekday table,
+    a new bulletin) moves >= FUEL_REFRESH_MIN_PP from the bot's last target,
+    reprice by that change. The D-1 pause/rebase (rebase_markets) runs first
+    and both share the same `fuel_last_target`, so nothing is counted twice."""
+    reports, changed = [], False
+    if not (do_resolve and config.ARBUS_WRITE_KEY):
+        return reports, changed
+    hist = state.get("_fuel_hist") or {}
+    if not hist:
+        return reports, changed
+    today = now.astimezone(tz).date()
+    for m in rows:
+        if app_api.winning_option_of(m) or app_api.status_of(m) != "open":
+            continue
+        tgt = fuel_target(m)
+        if not tgt:
+            continue
+        fuel, iso = tgt
+        d = date.fromisoformat(iso)
+        closes = _closes(m)
+        if closes is not None and now >= closes:
+            continue
+        mid = app_api.market_id_of(m)
+        st = state.setdefault(mid, {})
+        if st.get("fuel_frozen"):
+            continue
+        days = [k for k, v in hist.items() if v and fuel in v and k < iso and k <= today.isoformat()]
+        if not days:
+            continue
+        base = max(days)
+        model = recent_weekday_model(hist, d) if config.FUEL_RECENT_WEEKS > 0 else None
+        target = rebase_target(m, d, hist[base][fuel], date.fromisoformat(base), model)
+        if not target:
+            continue
+        reference = st.get("fuel_last_target") or app_api.opening_prices(mid)
+        if not reference:
+            continue
+        new = shift_prices(m, reference, target, config.FUEL_REFRESH_MIN_PP)
+        if not new:
+            if not st.get("fuel_last_target"):
+                st["fuel_last_target"] = reference
+                changed = True
+            continue
+        ok, detail = app_api.reprice_market(mid, new)
+        if ok:
+            st.update({"fuel_last_target": target, "fuel_refreshed_at": now.isoformat(),
+                       "fuel_refresh_base": base})
+            reports.append({"status": "repriced", "market_id": mid, "via": "fuel-refresh",
+                            "note": f"bazė {base} {_fmt(hist[base][fuel])} €/l"})
+            log.info("fuel %s: repriced to the current model (base %s)", mid, base)
+        else:
+            log.warning("fuel refresh %s failed: %s", mid, detail)
+        changed = True
     return reports, changed

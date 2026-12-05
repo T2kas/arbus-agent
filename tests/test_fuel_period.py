@@ -159,3 +159,17 @@ def test_settle_option_routes_no_through_elimination(monkeypatch):
                         lambda mid, ids: (False, "cannot eliminate all remaining options; resolve a winner instead"))
     app_api.settle_option("m", "o", "no")
     assert calls == ["no"]                     # last open option -> resolve_option
+
+
+def test_max_probabilities_running_max_kills_low_buckets():
+    from datetime import date
+    from arbus import fuel_period as fp, config
+    bk = [{"option_id": "a", "low": None, "high": 1.699, "label": ""},
+          {"option_id": "b", "low": 1.700, "high": 1.749, "label": ""},
+          {"option_id": "c", "low": 1.750, "high": None, "label": ""}]
+    p = fp.max_probabilities(bk, 1.72, 1.66, date(2026, 12, 4), date(2026, 12, 31),
+                             config.FUEL_WEEKDAY_MODEL, 0.03, n=2000, seed=1)
+    assert p["a"] == 0 and abs(sum(p.values()) - 100) < 1e-6
+    q = fp.max_probabilities(bk, None, 1.60, date(2026, 12, 29), date(2026, 12, 31),
+                             config.FUEL_WEEKDAY_MODEL, 0.03, n=2000, seed=1)
+    assert q["a"] > 95                                # two days left, far below
