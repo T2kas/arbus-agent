@@ -1621,6 +1621,21 @@
   "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
   "station": "kauno-ams"
  },
+ "0edf69d1-66d0-4fb3-9962-3c2b96bf2a1e": {
+  "checksum": "bd18c8c031b31a4d26038e9bbc200b0d16ba92a9770ce86d0da4b4eafc8d56b8",
+  "current_maximum": null,
+  "date": "2026-12-07",
+  "measurements": {},
+  "model_target": {
+   "7168e174-42d0-4c3a-9165-cdc79b8e116d": 42.0,
+   "a8bdb383-9ad8-407c-b03b-5d061b368216": 1.0,
+   "cdffe238-ba8d-4b18-99d1-5bcf1206c7f3": 54.0,
+   "e5142ec8-141a-4967-a6f6-e952af8b5046": 3.0
+  },
+  "mt_v": 2,
+  "resolved": false,
+  "station": "vilniaus-ams"
+ },
  "0f0f8099-409a-47b9-89b9-7e22678af6c8": {
   "resolved": true,
   "resolved_at": "2026-09-30T08:45:43.670761+00:00",
@@ -13835,6 +13850,21 @@
   "resolved_temp": -1.0,
   "resolved_via": "decline",
   "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
+  "station": "klaipedos-ams"
+ },
+ "65b8d132-1090-4a17-aedc-0c4a83621ef7": {
+  "checksum": "c68f36ffeb9de86d41b993cf10e2aa27da936bd1af99f71bebfc47d7decbef93",
+  "current_maximum": null,
+  "date": "2026-12-07",
+  "measurements": {},
+  "model_target": {
+   "029051a8-608f-4a7c-afd9-0c03e6bbb4aa": 39.0,
+   "9a40f573-9998-4daf-b49d-9c9e297d96b0": 5.0,
+   "c179463e-e993-4e64-a273-d70a43b1da5a": 54.0,
+   "e26109de-316c-412c-9019-bfd3e2abfcdb": 2.0
+  },
+  "mt_v": 2,
+  "resolved": false,
   "station": "klaipedos-ams"
  },
  "688030ca-f9d6-4389-ad91-a9bf265059b5": {},
@@ -29145,6 +29175,21 @@
   "resolved_option_id": "0da53015-1cd9-4514-8b37-390caec9de4e",
   "resolved_price": 1.914,
   "resolved_source": "https://www.ena.lt/Naujiena/kdk-20261012/"
+ },
+ "c2e3aca7-d09c-4796-820d-59298bb2d4f7": {
+  "checksum": "82bdd2a17b1352abf8e229dd1f4304936c6601e1696059055ec44724ef42b5b7",
+  "current_maximum": null,
+  "date": "2026-12-07",
+  "measurements": {},
+  "model_target": {
+   "29d466d7-1763-44b3-b86b-bec4dd165e8a": 3.0,
+   "4e8fb4f2-8b02-478b-af7e-0b7d9c857410": 1.0,
+   "e034487e-2962-425e-8446-ac21f15e52a0": 36.0,
+   "eb6b47d3-d8e4-4ddd-8944-ae3a3e8970ca": 60.0
+  },
+  "mt_v": 2,
+  "resolved": false,
+  "station": "kauno-ams"
  },
  "c34f13be-6cf6-41cb-9521-990844ec0509": {
   "resolved": true,
