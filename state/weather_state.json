@@ -312,7 +312,7 @@
   "resolved_via": "sports"
  },
  "060b1ac2-3641-4bac-991a-87d5dbcb0693": {
-  "checksum": "adc28d5aa74913cc3d4759d2954c542eca03e1ca14b8ce3e61f058a0287e612f",
+  "checksum": "dcb0a0c000c424ee05bd2577d9e1a541ea84fec37aa514b85748726ee347d4cb",
   "current_maximum": null,
   "date": "2026-12-06",
   "measurements": {},
@@ -15539,7 +15539,7 @@
   "station": "klaipedos-ams"
  },
  "7bfbd6d8-b926-4b46-b6f6-0944c47d4d75": {
-  "checksum": "1ebff890edac0c91e90de9dac4eb9fa9a5519debf9091834b449bcce70296687",
+  "checksum": "106d80dca33be1acc2b7ff9d008084dc4004295b48ccc2baf7b9d0bd49ea6d2b",
   "current_maximum": 2.8,
   "date": "2026-12-05",
   "eliminated": [
@@ -15630,6 +15630,12 @@
     "received_at": "2026-12-05T11:10:53.073450+00:00",
     "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
     "temp": 1.7
+   },
+   "2026-12-05 12:00:00": {
+    "checksum": "106d80dca33be1acc2b7ff9d008084dc4004295b48ccc2baf7b9d0bd49ea6d2b",
+    "received_at": "2026-12-05T12:10:50.604773+00:00",
+    "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
+    "temp": 1.8
    }
   },
   "model_target": {
@@ -17649,7 +17655,7 @@
   "station": "klaipedos-ams"
  },
  "873479be-f52b-4356-9cb5-9c5d889b1cdc": {
-  "checksum": "adc28d5aa74913cc3d4759d2954c542eca03e1ca14b8ce3e61f058a0287e612f",
+  "checksum": "dcb0a0c000c424ee05bd2577d9e1a541ea84fec37aa514b85748726ee347d4cb",
   "current_maximum": 4.8,
   "date": "2026-12-05",
   "eliminated": [
@@ -17740,6 +17746,12 @@
     "received_at": "2026-12-05T11:10:53.073450+00:00",
     "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
     "temp": 4.8
+   },
+   "2026-12-05 12:00:00": {
+    "checksum": "dcb0a0c000c424ee05bd2577d9e1a541ea84fec37aa514b85748726ee347d4cb",
+    "received_at": "2026-12-05T12:10:50.604773+00:00",
+    "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
+    "temp": 4.7
    }
   },
   "model_target": {
@@ -18118,7 +18130,7 @@
   "resolved_source": "https://www.ena.lt/Naujiena/kdk-20260923/"
  },
  "87ef9ba7-5b5a-4742-840f-d47d77d3093d": {
-  "checksum": "7fc35ef1108621956c9388b92bffab7ff32ba2eb3af314e5b2a5bf248fff3988",
+  "checksum": "0eefbbde632e5a38fe36d4225bb8121b989d2894ca2091911511ba2c65db3fab",
   "current_maximum": null,
   "date": "2026-12-06",
   "measurements": {},
@@ -18146,7 +18158,7 @@
   "station": "vilniaus-ams"
  },
  "8817ad01-178d-402a-992c-d37db78bad5c": {
-  "checksum": "1ebff890edac0c91e90de9dac4eb9fa9a5519debf9091834b449bcce70296687",
+  "checksum": "106d80dca33be1acc2b7ff9d008084dc4004295b48ccc2baf7b9d0bd49ea6d2b",
   "current_maximum": null,
   "date": "2026-12-06",
   "measurements": {},
@@ -30164,7 +30176,7 @@
   "station": "kauno-ams"
  },
  "cbc70b64-847f-4ff2-a684-211b6c47d95d": {
-  "checksum": "7fc35ef1108621956c9388b92bffab7ff32ba2eb3af314e5b2a5bf248fff3988",
+  "checksum": "0eefbbde632e5a38fe36d4225bb8121b989d2894ca2091911511ba2c65db3fab",
   "current_maximum": 2.5,
   "date": "2026-12-05",
   "eliminated": [
@@ -30254,6 +30266,12 @@
    "2026-12-05 11:00:00": {
     "checksum": "7fc35ef1108621956c9388b92bffab7ff32ba2eb3af314e5b2a5bf248fff3988",
     "received_at": "2026-12-05T11:10:53.073450+00:00",
+    "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
+    "temp": 1.6
+   },
+   "2026-12-05 12:00:00": {
+    "checksum": "0eefbbde632e5a38fe36d4225bb8121b989d2894ca2091911511ba2c65db3fab",
+    "received_at": "2026-12-05T12:10:50.604773+00:00",
     "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
     "temp": 1.6
    }
