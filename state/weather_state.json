@@ -370,29 +370,24 @@
    }
   },
   "model_target": {
-   "50b25cd4-b0d9-46de-b12c-0175487de0fa": 2.99,
-   "5c4db539-52ed-41fc-92ae-07bc92b39971": 69.79,
-   "7b44bba9-dca1-4823-937a-e0b7dc430197": 27.22
-  },
-  "mt_v": 2,
-  "pending_target": {
    "50b25cd4-b0d9-46de-b12c-0175487de0fa": 3.9,
    "5c4db539-52ed-41fc-92ae-07bc92b39971": 71.4,
    "7b44bba9-dca1-4823-937a-e0b7dc430197": 24.7
   },
+  "mt_v": 2,
   "reprice": {
    "floor": 5.4,
-   "lead": 0.45,
+   "lead": 0.21,
    "models": {
-    "ecmwf_aifs025_single": 5.2,
-    "icon_seamless": 6.2,
+    "ecmwf_aifs025_single": 5.3,
+    "icon_seamless": 6.4,
     "ukmo_seamless": 5.6
    },
-   "move_pp": 2.0,
-   "mu": 6.1,
-   "sigma": 0.93
+   "move_pp": 2.5,
+   "mu": 6.2,
+   "sigma": 0.94
   },
-  "repriced_at": "2026-12-06T00:05:45.238278+00:00",
+  "repriced_at": "2026-12-06T06:01:55.599744+00:00",
   "resolved": false,
   "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
   "station": "klaipedos-ams"
@@ -18435,31 +18430,25 @@
    }
   },
   "model_target": {
-   "0206443c-64e5-43b6-904c-22e778f910b0": 82.84,
-   "0b12c19f-1fd1-4044-b017-cda2c5a39f71": 5.89,
-   "d3e79089-4f03-4e6a-badf-a4e5097d4f86": 10.29,
-   "e87f2a36-0f4c-4ecf-8caa-477df8a7549c": 0.99
-  },
-  "mt_v": 2,
-  "pending_target": {
    "0206443c-64e5-43b6-904c-22e778f910b0": 81.46,
    "0b12c19f-1fd1-4044-b017-cda2c5a39f71": 8.88,
    "d3e79089-4f03-4e6a-badf-a4e5097d4f86": 8.67,
    "e87f2a36-0f4c-4ecf-8caa-477df8a7549c": 0.99
   },
+  "mt_v": 2,
   "reprice": {
-   "floor": -0.1,
-   "lead": 0.33,
+   "floor": 0.1,
+   "lead": 0.21,
    "models": {
-    "ecmwf_aifs025_single": 1.4,
-    "icon_seamless": 1.9,
+    "ecmwf_aifs025_single": 1.3,
+    "icon_seamless": 1.6,
     "ukmo_seamless": 2.7
    },
-   "move_pp": 2.4,
-   "mu": 2.05,
-   "sigma": 0.71
+   "move_pp": 3.0,
+   "mu": 1.93,
+   "sigma": 0.75
   },
-  "repriced_at": "2026-12-06T03:01:15.993815+00:00",
+  "repriced_at": "2026-12-06T06:01:55.599744+00:00",
   "resolved": false,
   "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
   "station": "vilniaus-ams"
