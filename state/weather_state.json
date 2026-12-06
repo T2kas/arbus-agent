@@ -312,7 +312,7 @@
   "resolved_via": "sports"
  },
  "060b1ac2-3641-4bac-991a-87d5dbcb0693": {
-  "checksum": "fdad0923c6909c4e6ade72dce3ea3b7ad401f509d87c25ffad7f4b6c51e5d632",
+  "checksum": "1ef39451b7df547f325beec531210a8dac64edbe61d5b8359dbc7e2416b44691",
   "current_maximum": 6.1,
   "date": "2026-12-06",
   "eliminated": [
@@ -404,6 +404,12 @@
     "received_at": "2026-12-06T11:10:52.869105+00:00",
     "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
     "temp": 6.1
+   },
+   "2026-12-06 12:00:00": {
+    "checksum": "1ef39451b7df547f325beec531210a8dac64edbe61d5b8359dbc7e2416b44691",
+    "received_at": "2026-12-06T12:10:47.956349+00:00",
+    "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
+    "temp": 6.0
    }
   },
   "model_target": {
@@ -1712,7 +1718,7 @@
   "station": "kauno-ams"
  },
  "0edf69d1-66d0-4fb3-9962-3c2b96bf2a1e": {
-  "checksum": "287a69b493d834ce0bfe58ddb14c29d0fb215ed66979bf1b778c12be59c26b51",
+  "checksum": "72acb82d476e64910ee8f81a78552852f9f7802bcf27cd8a6c1c126bb24e1381",
   "current_maximum": null,
   "date": "2026-12-07",
   "measurements": {},
@@ -13963,7 +13969,7 @@
   "station": "klaipedos-ams"
  },
  "65b8d132-1090-4a17-aedc-0c4a83621ef7": {
-  "checksum": "fdad0923c6909c4e6ade72dce3ea3b7ad401f509d87c25ffad7f4b6c51e5d632",
+  "checksum": "1ef39451b7df547f325beec531210a8dac64edbe61d5b8359dbc7e2416b44691",
   "current_maximum": null,
   "date": "2026-12-07",
   "measurements": {},
@@ -18412,13 +18418,13 @@
   "resolved_source": "https://www.ena.lt/Naujiena/kdk-20260923/"
  },
  "87ef9ba7-5b5a-4742-840f-d47d77d3093d": {
-  "checksum": "287a69b493d834ce0bfe58ddb14c29d0fb215ed66979bf1b778c12be59c26b51",
-  "current_maximum": 1.3,
+  "checksum": "72acb82d476e64910ee8f81a78552852f9f7802bcf27cd8a6c1c126bb24e1381",
+  "current_maximum": 1.5,
   "date": "2026-12-06",
   "eliminated": [
    "0b12c19f-1fd1-4044-b017-cda2c5a39f71"
   ],
-  "max_received_at": "2026-12-06T11:10:52.869105+00:00",
+  "max_received_at": "2026-12-06T12:10:47.956349+00:00",
   "measurements": {
    "2026-12-05 22:00:00": {
     "checksum": "b9321b2d2b814e33b854718eef6bce86e49ef238348318ec4ee8bc8c48507a00",
@@ -18503,6 +18509,12 @@
     "received_at": "2026-12-06T11:10:52.869105+00:00",
     "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
     "temp": 1.3
+   },
+   "2026-12-06 12:00:00": {
+    "checksum": "72acb82d476e64910ee8f81a78552852f9f7802bcf27cd8a6c1c126bb24e1381",
+    "received_at": "2026-12-06T12:10:47.956349+00:00",
+    "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
+    "temp": 1.5
    }
   },
   "model_target": {
@@ -18530,13 +18542,13 @@
   "station": "vilniaus-ams"
  },
  "8817ad01-178d-402a-992c-d37db78bad5c": {
-  "checksum": "43c1335e4b8a2cdbd74545747faad87befade5e243a237b4241ca485c1a6c3f1",
-  "current_maximum": 2.5,
+  "checksum": "294b48aa68e47d7f18bdb281067488e93fd52970460ce4beaa67ea68c70eedc9",
+  "current_maximum": 2.7,
   "date": "2026-12-06",
   "eliminated": [
    "c3297c6d-615f-4d53-afb6-f8ffb2d5db71"
   ],
-  "max_received_at": "2026-12-06T01:10:54.208753+00:00",
+  "max_received_at": "2026-12-06T12:10:47.956349+00:00",
   "measurements": {
    "2026-12-05 22:00:00": {
     "checksum": "0a0c0971835c5504b203251ee95d43fcf2849e7e01c8a9f0c7f5d9b04d8fa5f5",
@@ -18621,6 +18633,12 @@
     "received_at": "2026-12-06T11:10:52.869105+00:00",
     "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
     "temp": 2.5
+   },
+   "2026-12-06 12:00:00": {
+    "checksum": "294b48aa68e47d7f18bdb281067488e93fd52970460ce4beaa67ea68c70eedc9",
+    "received_at": "2026-12-06T12:10:47.956349+00:00",
+    "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
+    "temp": 2.7
    }
   },
   "model_target": {
@@ -29555,7 +29573,7 @@
   "resolved_source": "https://www.ena.lt/Naujiena/kdk-20261012/"
  },
  "c2e3aca7-d09c-4796-820d-59298bb2d4f7": {
-  "checksum": "43c1335e4b8a2cdbd74545747faad87befade5e243a237b4241ca485c1a6c3f1",
+  "checksum": "294b48aa68e47d7f18bdb281067488e93fd52970460ce4beaa67ea68c70eedc9",
   "current_maximum": null,
   "date": "2026-12-07",
   "measurements": {},
