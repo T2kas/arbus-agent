@@ -4713,7 +4713,14 @@
   "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
   "station": "vilniaus-ams"
  },
- "1bfbca37-648f-4f9d-a3e7-a6ef9c79c488": {},
+ "1bfbca37-648f-4f9d-a3e7-a6ef9c79c488": {
+  "resolved": true,
+  "resolved_at": "2026-12-07T12:45:52.477101+00:00",
+  "resolved_label": "Nuo 1,645 iki 1,654 €/l",
+  "resolved_option_id": "d2e919d8-f91a-4de9-8336-a1b5874ca104",
+  "resolved_price": 1.649,
+  "resolved_source": "https://www.ena.lt/Naujiena/kdk-20261207/"
+ },
  "1cea83f5-bc5a-40e0-a932-8a073e540b88": {
   "checksum": "2d5397552eb5f1bb1affa31870f340f9d925091e4a7e6cc2bdd44f459ff0a572",
   "current_maximum": 0.8,
@@ -8242,14 +8249,24 @@
   "station": "klaipedos-ams"
  },
  "394988da-b89e-4a74-8d8e-732ff0dfd50c": {
-  "fuel_frozen": "2026-12-07T05:01:19.553101+00:00",
   "fuel_last_target": {
-   "435e5db7-565a-48b2-818d-4c8ee752ae9e": 2.4578838142241093,
-   "4993ec5d-7dbf-4683-a059-e874b3895d9b": 39.32423799369651,
-   "76b56df7-90a8-4d49-9782-738b0595c2a7": 38.52070400600172,
-   "835b5ceb-bd55-4668-85fe-7deb3d2b4798": 10.153815933003804,
-   "a6227239-f476-468d-b6be-88c13c52ba65": 9.543358253073855
+   "435e5db7-565a-48b2-818d-4c8ee752ae9e": 1.3027232314811896,
+   "4993ec5d-7dbf-4683-a059-e874b3895d9b": 58.38752671676278,
+   "76b56df7-90a8-4d49-9782-738b0595c2a7": 27.73023951856494,
+   "835b5ceb-bd55-4668-85fe-7deb3d2b4798": 2.8490895431412584,
+   "a6227239-f476-468d-b6be-88c13c52ba65": 9.730420990049828
   },
+  "fuel_rebase_detail": "ok",
+  "fuel_rebase_price": 2.1,
+  "fuel_rebase_to": {
+   "435e5db7-565a-48b2-818d-4c8ee752ae9e": 1.28,
+   "4993ec5d-7dbf-4683-a059-e874b3895d9b": 58.84,
+   "76b56df7-90a8-4d49-9782-738b0595c2a7": 27.44,
+   "835b5ceb-bd55-4668-85fe-7deb3d2b4798": 2.77,
+   "a6227239-f476-468d-b6be-88c13c52ba65": 9.66
+  },
+  "fuel_rebased": "2026-12-07",
+  "fuel_rebased_at": "2026-12-07T12:45:52.477101+00:00",
   "fuel_refresh_base": "2026-12-04",
   "fuel_refreshed_at": "2026-12-05T15:03:44.638403+00:00"
  },
@@ -11511,7 +11528,14 @@
   "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
   "station": "klaipedos-ams"
  },
- "50a6903a-d0f0-4175-ba6d-e7dab37a64dc": {},
+ "50a6903a-d0f0-4175-ba6d-e7dab37a64dc": {
+  "resolved": true,
+  "resolved_at": "2026-12-07T12:45:52.477101+00:00",
+  "resolved_label": "Nuo 2,095 iki 2,104 €/l",
+  "resolved_option_id": "b384d1de-30c2-425b-937c-20a02bb98db1",
+  "resolved_price": 2.1,
+  "resolved_source": "https://www.ena.lt/Naujiena/kdk-20261207/"
+ },
  "516d2053-d58d-4b64-825a-ffea4bd6a4cb": {
   "resolved": true,
   "resolved_at": "2026-10-15T08:31:11.198816+00:00",
@@ -14481,14 +14505,24 @@
   "station": "kauno-ams"
  },
  "6e0fbf83-077d-4bb5-8b91-4286d9c6a943": {
-  "fuel_frozen": "2026-12-07T05:01:19.553101+00:00",
   "fuel_last_target": {
-   "0e058a47-e2b1-4511-8262-ea3abb7844c4": 5.198188799679065,
-   "268de63f-614b-4010-aec5-b0d85d0f7874": 26.771274874727123,
-   "5c450907-bc71-439d-8ed9-3f83771351b8": 1.513548947166737,
-   "7007c3db-3dc7-460d-bac1-2b4b85c3e16f": 48.35828999732533,
-   "7bd86748-6481-4239-aec6-0a17f67734af": 18.15869738110175
+   "0e058a47-e2b1-4511-8262-ea3abb7844c4": 2.6443904075592006,
+   "268de63f-614b-4010-aec5-b0d85d0f7874": 27.41405817616626,
+   "5c450907-bc71-439d-8ed9-3f83771351b8": 0.5208804779813572,
+   "7007c3db-3dc7-460d-bac1-2b4b85c3e16f": 59.61694910170148,
+   "7bd86748-6481-4239-aec6-0a17f67734af": 9.803721836591697
   },
+  "fuel_rebase_detail": "ok",
+  "fuel_rebase_price": 1.649,
+  "fuel_rebase_to": {
+   "0e058a47-e2b1-4511-8262-ea3abb7844c4": 2.55,
+   "268de63f-614b-4010-aec5-b0d85d0f7874": 26.88,
+   "5c450907-bc71-439d-8ed9-3f83771351b8": 0.99,
+   "7007c3db-3dc7-460d-bac1-2b4b85c3e16f": 60.08,
+   "7bd86748-6481-4239-aec6-0a17f67734af": 9.5
+  },
+  "fuel_rebased": "2026-12-07",
+  "fuel_rebased_at": "2026-12-07T12:45:52.477101+00:00",
   "fuel_refresh_base": "2026-12-04",
   "fuel_refreshed_at": "2026-12-05T15:03:44.638403+00:00"
  },
@@ -22963,6 +22997,10 @@
   "2026-12-04": {
    "benzinas": 1.663,
    "dyzelinas": 2.11
+  },
+  "2026-12-07": {
+   "benzinas": 1.649,
+   "dyzelinas": 2.1
   }
  },
  "_lea_missing": {
