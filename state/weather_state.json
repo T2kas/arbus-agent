@@ -7508,30 +7508,24 @@
   "measurements": {},
   "model_target": {
    "0a8cbaa3-a251-49e7-8d9a-f60365ba38fb": 0.99,
-   "2ea6486e-a331-4191-a255-7deda4a03b85": 2.83,
-   "985f65da-3645-4274-a169-8630fb4c2d40": 64.92,
-   "e73860bc-50af-4343-a7b8-f8e2ce087271": 31.25
-  },
-  "mt_v": 2,
-  "pending_target": {
-   "0a8cbaa3-a251-49e7-8d9a-f60365ba38fb": 0.99,
    "2ea6486e-a331-4191-a255-7deda4a03b85": 2.5,
    "985f65da-3645-4274-a169-8630fb4c2d40": 67.02,
    "e73860bc-50af-4343-a7b8-f8e2ce087271": 29.49
   },
+  "mt_v": 2,
   "reprice": {
    "floor": null,
-   "lead": 1.46,
+   "lead": 1.31,
    "models": {
     "ecmwf_aifs025_single": 1.0,
     "icon_seamless": 1.3,
-    "ukmo_seamless": 2.3
+    "ukmo_seamless": 2.2
    },
-   "move_pp": 3.8,
-   "mu": 1.55,
-   "sigma": 0.84
+   "move_pp": 2.1,
+   "mu": 1.52,
+   "sigma": 0.8
   },
-  "repriced_at": "2026-12-07T00:01:24.986781+00:00",
+  "repriced_at": "2026-12-07T03:31:04.208593+00:00",
   "resolved": false,
   "station": "vilniaus-ams"
  },
@@ -29912,28 +29906,23 @@
   },
   "model_target": {
    "29d466d7-1763-44b3-b86b-bec4dd165e8a": 1.0,
-   "e034487e-2962-425e-8446-ac21f15e52a0": 12.56,
-   "eb6b47d3-d8e4-4ddd-8944-ae3a3e8970ca": 86.45
+   "e034487e-2962-425e-8446-ac21f15e52a0": 9.88,
+   "eb6b47d3-d8e4-4ddd-8944-ae3a3e8970ca": 89.12
   },
   "mt_v": 2,
-  "pending_target": {
-   "29d466d7-1763-44b3-b86b-bec4dd165e8a": 1.0,
-   "e034487e-2962-425e-8446-ac21f15e52a0": 9.91,
-   "eb6b47d3-d8e4-4ddd-8944-ae3a3e8970ca": 89.1
-  },
   "reprice": {
    "floor": 2.3,
-   "lead": 0.41,
+   "lead": 0.31,
    "models": {
     "ecmwf_aifs025_single": 3.2,
     "icon_seamless": 3.6,
-    "ukmo_seamless": 3.5
+    "ukmo_seamless": 3.8
    },
-   "move_pp": 2.0,
-   "mu": 3.56,
-   "sigma": 0.55
+   "move_pp": 2.7,
+   "mu": 3.63,
+   "sigma": 0.54
   },
-  "repriced_at": "2026-12-07T01:05:55.096609+00:00",
+  "repriced_at": "2026-12-07T03:31:04.208593+00:00",
   "resolved": false,
   "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
   "station": "kauno-ams"
