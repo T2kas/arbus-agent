@@ -5353,31 +5353,25 @@
   "date": "2026-12-08",
   "measurements": {},
   "model_target": {
-   "01c21d27-3fe6-43d6-bb43-d41cfaf897e2": 25.92,
-   "6e1e8ed6-94ae-4eca-9fb5-5890f83d4c06": 8.56,
-   "ab553c67-f236-4ad9-9763-1919a65e3cdf": 64.52,
+   "01c21d27-3fe6-43d6-bb43-d41cfaf897e2": 24.37,
+   "6e1e8ed6-94ae-4eca-9fb5-5890f83d4c06": 8.08,
+   "ab553c67-f236-4ad9-9763-1919a65e3cdf": 66.55,
    "c1007d17-7344-4fd9-bf82-0052ec6dea1d": 0.99
   },
   "mt_v": 2,
-  "pending_target": {
-   "01c21d27-3fe6-43d6-bb43-d41cfaf897e2": 24.38,
-   "6e1e8ed6-94ae-4eca-9fb5-5890f83d4c06": 8.09,
-   "ab553c67-f236-4ad9-9763-1919a65e3cdf": 66.54,
-   "c1007d17-7344-4fd9-bf82-0052ec6dea1d": 0.99
-  },
   "reprice": {
    "floor": null,
-   "lead": 1.22,
+   "lead": 1.07,
    "models": {
     "ecmwf_aifs025_single": 5.5,
-    "icon_seamless": 6.4,
+    "icon_seamless": 6.3,
     "ukmo_seamless": 5.7
    },
-   "move_pp": 4.4,
-   "mu": 6.32,
-   "sigma": 1.0
+   "move_pp": 2.0,
+   "mu": 6.29,
+   "sigma": 0.96
   },
-  "repriced_at": "2026-12-07T05:45:52.077106+00:00",
+  "repriced_at": "2026-12-07T09:15:54.829053+00:00",
   "resolved": false,
   "station": "klaipedos-ams"
  },
@@ -30021,29 +30015,24 @@
    }
   },
   "model_target": {
-   "29d466d7-1763-44b3-b86b-bec4dd165e8a": 1.0,
-   "e034487e-2962-425e-8446-ac21f15e52a0": 11.72,
-   "eb6b47d3-d8e4-4ddd-8944-ae3a3e8970ca": 87.28
-  },
-  "mt_v": 2,
-  "pending_target": {
    "29d466d7-1763-44b3-b86b-bec4dd165e8a": 1.61,
    "e034487e-2962-425e-8446-ac21f15e52a0": 6.78,
    "eb6b47d3-d8e4-4ddd-8944-ae3a3e8970ca": 91.61
   },
+  "mt_v": 2,
   "reprice": {
-   "floor": 2.3,
-   "lead": 0.22,
+   "floor": 2.7,
+   "lead": 0.07,
    "models": {
     "ecmwf_aifs025_single": 3.0,
-    "icon_seamless": 3.9,
+    "icon_seamless": 4.1,
     "ukmo_seamless": 3.8
    },
-   "move_pp": 3.9,
-   "mu": 3.6,
-   "sigma": 0.58
+   "move_pp": 4.9,
+   "mu": 3.65,
+   "sigma": 0.6
   },
-  "repriced_at": "2026-12-07T05:45:52.077106+00:00",
+  "repriced_at": "2026-12-07T09:15:54.829053+00:00",
   "resolved": false,
   "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
   "station": "kauno-ams"
