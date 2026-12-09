@@ -666,7 +666,7 @@
   "resolved_via": "sports"
  },
  "07098c38-e5e9-4a61-9935-69c09146ca0f": {
-  "checksum": "2a11775cdea67ca18bc10f74e6fb40a10daa3732b84ca6270d5dfbae15cfa18b",
+  "checksum": "c69b4b3dbbbf34f336305ff22567282e343053306e77d6788fec94dbf59f6bcb",
   "current_maximum": null,
   "date": "2026-12-10",
   "measurements": {},
@@ -1483,7 +1483,7 @@
   "resolved_source": "https://www.ena.lt/Naujiena/kdk-20261126/"
  },
  "0cf04682-9b2b-4bc5-88fe-e9c6a36472f3": {
-  "checksum": "68913dc073a1d2c719705e8467576ab776846d9f92c9e78e95659adc22445ecd",
+  "checksum": "0e71f52338117053cc8cefeed7f747658b1106dd309eeacccf516e78b8cb8b5e",
   "current_maximum": null,
   "date": "2026-12-11",
   "measurements": {},
@@ -8127,7 +8127,7 @@
   "station": "vilniaus-ams"
  },
  "34ba7e2d-0c9b-46ff-802d-ff37448a0b12": {
-  "checksum": "65b2003f66250d749064b0ce8c2f64a058aea68ed4aab47550fe0987df316cf2",
+  "checksum": "21a1ed7126a459c6ed22ef42ead8f63ffd6c261f5099ed739fffaa3a0d66de9e",
   "current_maximum": null,
   "date": "2026-12-10",
   "measurements": {},
@@ -8165,7 +8165,7 @@
  },
  "35673c42-e212-489d-9b0a-256985f46083": {},
  "35c106a4-f65b-42db-99a4-cabeb1e1d7d3": {
-  "checksum": "65b2003f66250d749064b0ce8c2f64a058aea68ed4aab47550fe0987df316cf2",
+  "checksum": "21a1ed7126a459c6ed22ef42ead8f63ffd6c261f5099ed739fffaa3a0d66de9e",
   "current_maximum": null,
   "date": "2026-12-11",
   "measurements": {},
@@ -21434,36 +21434,30 @@
   "station": "vilniaus-ams"
  },
  "90ae663c-3b67-497a-8925-ddd395d05649": {
-  "checksum": "68913dc073a1d2c719705e8467576ab776846d9f92c9e78e95659adc22445ecd",
+  "checksum": "0e71f52338117053cc8cefeed7f747658b1106dd309eeacccf516e78b8cb8b5e",
   "current_maximum": null,
   "date": "2026-12-10",
   "measurements": {},
   "model_target": {
-   "841f09b6-6743-4040-8a7a-cc66f7ede10e": 67.8,
-   "899cc141-ee19-42eb-86bc-1098cde34f1c": 28.3,
-   "d7f19df6-9ea5-4691-bb08-8f793a5c2b01": 0.99,
-   "f0108f88-0944-4fe6-b10c-46899a4f445a": 2.91
-  },
-  "mt_v": 2,
-  "pending_target": {
-   "841f09b6-6743-4040-8a7a-cc66f7ede10e": 65.47,
-   "899cc141-ee19-42eb-86bc-1098cde34f1c": 32.56,
+   "841f09b6-6743-4040-8a7a-cc66f7ede10e": 65.49,
+   "899cc141-ee19-42eb-86bc-1098cde34f1c": 32.54,
    "d7f19df6-9ea5-4691-bb08-8f793a5c2b01": 0.98,
    "f0108f88-0944-4fe6-b10c-46899a4f445a": 0.98
   },
+  "mt_v": 2,
   "reprice": {
    "floor": null,
-   "lead": 0.93,
+   "lead": 0.58,
    "models": {
     "ecmwf_aifs025_single": -0.2,
-    "icon_seamless": -0.1,
-    "ukmo_seamless": 1.3
+    "icon_seamless": -0.2,
+    "ukmo_seamless": 0.7
    },
-   "move_pp": 3.5,
-   "mu": 0.41,
-   "sigma": 0.82
+   "move_pp": 4.2,
+   "mu": 0.23,
+   "sigma": 0.65
   },
-  "repriced_at": "2026-12-09T12:45:54.447633+00:00",
+  "repriced_at": "2026-12-09T21:10:49.277443+00:00",
   "resolved": false,
   "station": "kauno-ams"
  },
@@ -21650,7 +21644,7 @@
   "resolved_via": "sports"
  },
  "94d708f8-eb66-4331-8f15-101b46cfe802": {
-  "checksum": "2a11775cdea67ca18bc10f74e6fb40a10daa3732b84ca6270d5dfbae15cfa18b",
+  "checksum": "c69b4b3dbbbf34f336305ff22567282e343053306e77d6788fec94dbf59f6bcb",
   "current_maximum": null,
   "date": "2026-12-11",
   "measurements": {},
