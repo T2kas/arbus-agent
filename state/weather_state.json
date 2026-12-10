@@ -1615,36 +1615,30 @@
   "resolved_source": "https://www.ena.lt/Naujiena/kdk-20261126/"
  },
  "0cf04682-9b2b-4bc5-88fe-e9c6a36472f3": {
-  "checksum": "f0784a34aad377584af303039bc1e12c84c486c9cf4d13f552fdbb72da5e4167",
+  "checksum": "c97816f1f41eab7eb627a48b8dd96a9ceb3f302f12f4d995f862ae0226096e8e",
   "current_maximum": null,
   "date": "2026-12-11",
   "measurements": {},
   "model_target": {
-   "39ff52c3-9e46-4933-90db-616a19996489": 14.43,
-   "b96ef627-d336-4f0b-8706-3aff2aafdb2c": 83.54,
-   "bcee575c-10f9-400a-9834-da6f6f47a6e0": 1.05,
+   "39ff52c3-9e46-4933-90db-616a19996489": 12.3,
+   "b96ef627-d336-4f0b-8706-3aff2aafdb2c": 85.5,
+   "bcee575c-10f9-400a-9834-da6f6f47a6e0": 1.21,
    "f71bce3f-12e8-44ee-9cc2-71743e77e45e": 0.99
   },
   "mt_v": 2,
-  "pending_target": {
-   "39ff52c3-9e46-4933-90db-616a19996489": 12.34,
-   "b96ef627-d336-4f0b-8706-3aff2aafdb2c": 85.45,
-   "bcee575c-10f9-400a-9834-da6f6f47a6e0": 1.22,
-   "f71bce3f-12e8-44ee-9cc2-71743e77e45e": 0.99
-  },
   "reprice": {
    "floor": null,
-   "lead": 0.66,
+   "lead": 0.58,
    "models": {
     "ecmwf_aifs025_single": 0.4,
-    "icon_seamless": 0.4,
-    "ukmo_seamless": 0.4
+    "icon_seamless": 0.3,
+    "ukmo_seamless": 0.7
    },
-   "move_pp": 2.5,
-   "mu": 0.58,
-   "sigma": 0.6
+   "move_pp": 2.1,
+   "mu": 0.63,
+   "sigma": 0.59
   },
-  "repriced_at": "2026-12-10T19:05:39.447470+00:00",
+  "repriced_at": "2026-12-10T21:11:04.821608+00:00",
   "resolved": false,
   "station": "kauno-ams"
  },
@@ -8456,7 +8450,7 @@
  },
  "35673c42-e212-489d-9b0a-256985f46083": {},
  "35c106a4-f65b-42db-99a4-cabeb1e1d7d3": {
-  "checksum": "aaee15286e8710c6c628532664561a1d42e195704c1e4afbf579718b42f6f133",
+  "checksum": "5e5f7f689cdf2e39372d79749c31a83bf603f68c0dc78d2d6061c8fd314f2fa4",
   "current_maximum": null,
   "date": "2026-12-11",
   "measurements": {},
@@ -10159,7 +10153,7 @@
   "resolved_source": "https://www.ena.lt/Naujiena/kdk-20261106/"
  },
  "409cc5f1-759c-49df-a302-f06064eb9bf8": {
-  "checksum": "f0784a34aad377584af303039bc1e12c84c486c9cf4d13f552fdbb72da5e4167",
+  "checksum": "c97816f1f41eab7eb627a48b8dd96a9ceb3f302f12f4d995f862ae0226096e8e",
   "current_maximum": null,
   "date": "2026-12-12",
   "measurements": {},
@@ -16822,36 +16816,30 @@
  },
  "76515420-51d6-4247-bc46-d8704bda84b1": {},
  "76791473-1eaa-406e-9358-7351c77be42a": {
-  "checksum": "b57ce5d9644dc7001237777497f0f681466293a4f37f644a7c754be9c4fcfc55",
+  "checksum": "964874ea0f79f6b1b6963e416d6b3dba8b9b891342195b5a39d594e37288c146",
   "current_maximum": null,
   "date": "2026-12-12",
   "measurements": {},
   "model_target": {
-   "07bedebe-e541-4b48-a22a-d8ec10cbc5e6": 25.94,
-   "47c4dd01-b313-4414-9b1d-d3bb84d5120f": 72.08,
+   "07bedebe-e541-4b48-a22a-d8ec10cbc5e6": 21.39,
+   "47c4dd01-b313-4414-9b1d-d3bb84d5120f": 76.63,
    "a3405bb2-05e2-44c0-b600-2737ff3b6919": 0.99,
    "b9a2a15f-4a0d-46f1-8942-f34a936488e6": 0.99
   },
   "mt_v": 2,
-  "pending_target": {
-   "07bedebe-e541-4b48-a22a-d8ec10cbc5e6": 21.4,
-   "47c4dd01-b313-4414-9b1d-d3bb84d5120f": 76.62,
-   "a3405bb2-05e2-44c0-b600-2737ff3b6919": 0.99,
-   "b9a2a15f-4a0d-46f1-8942-f34a936488e6": 0.99
-  },
   "reprice": {
    "floor": null,
-   "lead": 1.78,
+   "lead": 1.58,
    "models": {
     "ecmwf_aifs025_single": -0.8,
     "icon_seamless": -0.7,
-    "ukmo_seamless": -0.4
+    "ukmo_seamless": -0.7
    },
-   "move_pp": 25.1,
-   "mu": -0.48,
-   "sigma": 0.67
+   "move_pp": 4.6,
+   "mu": -0.55,
+   "sigma": 0.64
   },
-  "repriced_at": "2026-12-10T16:10:48.956965+00:00",
+  "repriced_at": "2026-12-10T21:11:04.821608+00:00",
   "resolved": false,
   "station": "vilniaus-ams"
  },
@@ -22134,7 +22122,7 @@
   "resolved_via": "sports"
  },
  "94d708f8-eb66-4331-8f15-101b46cfe802": {
-  "checksum": "b57ce5d9644dc7001237777497f0f681466293a4f37f644a7c754be9c4fcfc55",
+  "checksum": "964874ea0f79f6b1b6963e416d6b3dba8b9b891342195b5a39d594e37288c146",
   "current_maximum": null,
   "date": "2026-12-11",
   "measurements": {},
@@ -36262,7 +36250,7 @@
   "station": "klaipedos-ams"
  },
  "dccb0944-1dfd-4c51-b2e6-3cbc6606f761": {
-  "checksum": "aaee15286e8710c6c628532664561a1d42e195704c1e4afbf579718b42f6f133",
+  "checksum": "5e5f7f689cdf2e39372d79749c31a83bf603f68c0dc78d2d6061c8fd314f2fa4",
   "current_maximum": null,
   "date": "2026-12-12",
   "measurements": {},
