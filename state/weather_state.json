@@ -286,6 +286,7 @@
   "resolved_price": 1.934,
   "resolved_source": "https://www.ena.lt/Naujiena/kdk-20261005/"
  },
+ "03ad674e-254a-4e21-9ffc-8cf92c0fd741": {},
  "04b1ead0-3475-433f-b2e9-aca2da04f6ec": {},
  "055c3ea7-7120-43ac-a79c-c7240de603f8": {
   "resolved": true,
@@ -2918,14 +2919,24 @@
   "station": "klaipedos-ams"
  },
  "115a944e-dffe-402d-9177-c2eb99e30b56": {
-  "fuel_frozen": "2026-12-10T05:01:21.505496+00:00",
   "fuel_last_target": {
-   "2cecdc5e-5183-427d-8895-42c00568444c": 22.196944434603978,
-   "5286c950-7cbb-44c3-83b4-b9d3861f225f": 12.51321643595799,
-   "660c49ed-9430-49db-939f-1e2953fd3a2e": 25.154163651356303,
-   "c9c909aa-c287-4465-9c05-219d3d341561": 24.69326643895826,
-   "f90bceca-e5ee-4b88-a8a1-97ea8983fa06": 15.44240903912347
+   "2cecdc5e-5183-427d-8895-42c00568444c": 3.3383272405994213,
+   "5286c950-7cbb-44c3-83b4-b9d3861f225f": 29.042057887592716,
+   "660c49ed-9430-49db-939f-1e2953fd3a2e": 8.366704125741958,
+   "c9c909aa-c287-4465-9c05-219d3d341561": 23.774831705158004,
+   "f90bceca-e5ee-4b88-a8a1-97ea8983fa06": 35.4780790409079
   },
+  "fuel_rebase_detail": "ok",
+  "fuel_rebase_price": 1.683,
+  "fuel_rebase_to": {
+   "2cecdc5e-5183-427d-8895-42c00568444c": 2.69,
+   "5286c950-7cbb-44c3-83b4-b9d3861f225f": 31.61,
+   "660c49ed-9430-49db-939f-1e2953fd3a2e": 7.63,
+   "c9c909aa-c287-4465-9c05-219d3d341561": 23.04,
+   "f90bceca-e5ee-4b88-a8a1-97ea8983fa06": 35.03
+  },
+  "fuel_rebased": "2026-12-10",
+  "fuel_rebased_at": "2026-12-10T09:50:57.608302+00:00",
   "fuel_refresh_base": "2026-12-09",
   "fuel_refreshed_at": "2026-12-09T13:10:53.292427+00:00"
  },
@@ -3409,7 +3420,13 @@
    "e10ac2e3-2c1a-4ea6-8d91-977e0c2818d0": 30.48
   },
   "fuel_rebased": "2026-12-09",
-  "fuel_rebased_at": "2026-12-09T13:05:38.789113+00:00"
+  "fuel_rebased_at": "2026-12-09T13:05:38.789113+00:00",
+  "resolved": true,
+  "resolved_at": "2026-12-10T09:50:57.608302+00:00",
+  "resolved_label": "Nuo 2,105 iki 2,114 €/l",
+  "resolved_option_id": "e10ac2e3-2c1a-4ea6-8d91-977e0c2818d0",
+  "resolved_price": 2.107,
+  "resolved_source": "https://www.ena.lt/Naujiena/kdk-20261210/"
  },
  "159770bf-1661-4270-adb3-7a42a00eb6b4": {},
  "15eb1471-c2eb-415b-a51b-cf603954814a": {
@@ -11990,6 +12007,7 @@
   "resolved_price": 2.232,
   "resolved_source": "https://www.ena.lt/Naujiena/kdk-20261029/"
  },
+ "4d8c520b-3c35-4b97-a309-4b45cdc132ec": {},
  "4dc5de32-e283-4766-b7bb-a16dc9d9a185": {
   "checksum": "0c0cdce88eae2098e4063c43d6f5fad5ef18f77f9e9cf3756ee7e16ddb4a9d9c",
   "current_maximum": 19.1,
@@ -14376,7 +14394,13 @@
    "f2801183-7a04-47b5-9706-7321f7ddb307": 21.86
   },
   "fuel_rebased": "2026-12-09",
-  "fuel_rebased_at": "2026-12-09T13:05:38.789113+00:00"
+  "fuel_rebased_at": "2026-12-09T13:05:38.789113+00:00",
+  "resolved": true,
+  "resolved_at": "2026-12-10T09:50:57.608302+00:00",
+  "resolved_label": "Nuo 1,675 iki 1,684 €/l",
+  "resolved_option_id": "07003add-cab9-4463-b8ca-37c28cced956",
+  "resolved_price": 1.683,
+  "resolved_source": "https://www.ena.lt/Naujiena/kdk-20261210/"
  },
  "60faea33-c396-47e2-857f-0bbf38693a01": {
   "checksum": "04a272bc9b5dbd7a4acb99abaa24085f5da9d6b34d4b97e1c36447b04aa534a4",
@@ -15853,6 +15877,7 @@
   "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
   "station": "kauno-ams"
  },
+ "712d7871-7001-4bad-a34c-61d7fb213975": {},
  "71843439-cd24-4c62-8cae-ace5fcab3d11": {
   "checksum": "3bede4ff42d137b885c89eaf89997497764bce71abc1e147bdb6dc49f6d20010",
   "current_maximum": 0.0,
@@ -27393,6 +27418,7 @@
   "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
   "station": "klaipedos-ams"
  },
+ "afb11445-e6a9-47c2-a7ee-4f1e50f598d0": {},
  "afbe2d0b-a548-4762-b385-4570226b7ead": {
   "checksum": "2e63adeefbc49982bdab5350bde0d6c549bc522aad22a920aa7af5a5fd0aad68",
   "current_maximum": -1.9,
@@ -27552,14 +27578,24 @@
   "station": "kauno-ams"
  },
  "b03914dc-486d-45de-a308-99d5d341c92a": {
-  "fuel_frozen": "2026-12-10T05:01:21.505496+00:00",
   "fuel_last_target": {
-   "28049deb-c939-433a-a722-f7d542787ea5": 26.0,
-   "2b04b943-5132-45c1-a86a-d6f68d9771b4": 20.0,
-   "33b9811a-f8ce-48ed-a53f-a828872db7dc": 20.0,
-   "d3ed1dd2-a474-4170-963e-1cf0b927bf60": 17.0,
-   "dc8e5414-3f9e-486b-a208-5e0c65e21145": 17.0
-  }
+   "28049deb-c939-433a-a722-f7d542787ea5": 34.01179251504193,
+   "2b04b943-5132-45c1-a86a-d6f68d9771b4": 27.744281041228646,
+   "33b9811a-f8ce-48ed-a53f-a828872db7dc": 16.914414130281084,
+   "d3ed1dd2-a474-4170-963e-1cf0b927bf60": 14.817569665618093,
+   "dc8e5414-3f9e-486b-a208-5e0c65e21145": 6.511942647830245
+  },
+  "fuel_rebase_detail": "ok",
+  "fuel_rebase_price": 2.107,
+  "fuel_rebase_to": {
+   "28049deb-c939-433a-a722-f7d542787ea5": 33.25,
+   "2b04b943-5132-45c1-a86a-d6f68d9771b4": 27.15,
+   "33b9811a-f8ce-48ed-a53f-a828872db7dc": 16.32,
+   "d3ed1dd2-a474-4170-963e-1cf0b927bf60": 17.26,
+   "dc8e5414-3f9e-486b-a208-5e0c65e21145": 6.01
+  },
+  "fuel_rebased": "2026-12-10",
+  "fuel_rebased_at": "2026-12-10T09:50:57.608302+00:00"
  },
  "b0bc7e3d-0f39-46f4-b0f0-98017a9308d1": {},
  "b18421a6-e897-463f-a8ce-9ef0a6c5f0cd": {},
@@ -31509,6 +31545,7 @@
   "resolved_score": "Jonavos „Hipocredit“ 70:91 „Gargždai“",
   "resolved_via": "sports"
  },
+ "c3566b38-0068-4f86-9165-45e880b4ccea": {},
  "c36d241f-670e-4e86-bc91-8b46405922ef": {
   "resolved": true,
   "resolved_adm": 7894.0,
