@@ -10114,6 +10114,27 @@
   "resolved_price": 2.249,
   "resolved_source": "https://www.ena.lt/Naujiena/kdk-20261106/"
  },
+ "409cc5f1-759c-49df-a302-f06064eb9bf8": {
+  "checksum": "58504c4cef42fcf7d8cad8db977883fdf5944eec7b1f01263cea4a3973e9827b",
+  "current_maximum": null,
+  "date": "2026-12-12",
+  "measurements": {},
+  "model_target": {
+   "17927571-09e8-4e29-a28f-212144b00132": 50.0,
+   "2573713a-45d2-4dcc-8cf7-4e04e5bd8dde": 36.0,
+   "2cb00783-ef60-436e-8e93-61ce77f73486": 10.0,
+   "a7ee9d5b-6759-4a28-8234-8ffa3a256fed": 4.0
+  },
+  "mt_v": 2,
+  "pending_target": {
+   "17927571-09e8-4e29-a28f-212144b00132": 70.6,
+   "2573713a-45d2-4dcc-8cf7-4e04e5bd8dde": 22.94,
+   "2cb00783-ef60-436e-8e93-61ce77f73486": 5.48,
+   "a7ee9d5b-6759-4a28-8234-8ffa3a256fed": 0.99
+  },
+  "resolved": false,
+  "station": "kauno-ams"
+ },
  "40a604ff-5ce2-48ef-bf0b-e54666799d2a": {
   "checksum": "bc7bc6e8197b1f30ddb5183129f2491d01535282f1f43a4d06438cbc6d458303",
   "current_maximum": 18.7,
@@ -16749,6 +16770,27 @@
   "resolved_source": "https://www.ena.lt/Naujiena/kdk-20261209/"
  },
  "76515420-51d6-4247-bc46-d8704bda84b1": {},
+ "76791473-1eaa-406e-9358-7351c77be42a": {
+  "checksum": "9ebfc7b29370a5f5ef5302a5fcf6fce84fa886027dcd70336cfb23d9e962ed3c",
+  "current_maximum": null,
+  "date": "2026-12-12",
+  "measurements": {},
+  "model_target": {
+   "07bedebe-e541-4b48-a22a-d8ec10cbc5e6": 40.0,
+   "47c4dd01-b313-4414-9b1d-d3bb84d5120f": 47.0,
+   "a3405bb2-05e2-44c0-b600-2737ff3b6919": 8.0,
+   "b9a2a15f-4a0d-46f1-8942-f34a936488e6": 5.0
+  },
+  "mt_v": 2,
+  "pending_target": {
+   "07bedebe-e541-4b48-a22a-d8ec10cbc5e6": 25.95,
+   "47c4dd01-b313-4414-9b1d-d3bb84d5120f": 72.07,
+   "a3405bb2-05e2-44c0-b600-2737ff3b6919": 0.99,
+   "b9a2a15f-4a0d-46f1-8942-f34a936488e6": 0.99
+  },
+  "resolved": false,
+  "station": "vilniaus-ams"
+ },
  "771b8e6f-73c9-408d-acb1-d165d9a9f074": {
   "checksum": "35ce064690daa1e9506926cf5668eb0b552803d2980cfd80e4d69654a558a33b",
   "current_maximum": 1.2,
@@ -36130,6 +36172,21 @@
   "resolved_temp": 17.8,
   "resolved_via": "decline",
   "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
+  "station": "klaipedos-ams"
+ },
+ "dccb0944-1dfd-4c51-b2e6-3cbc6606f761": {
+  "checksum": "67332869acd94c2ccf6d9d83f2abd6612cd2f6b7c1bc9f80e27bce16955965ac",
+  "current_maximum": null,
+  "date": "2026-12-12",
+  "measurements": {},
+  "model_target": {
+   "108313a3-060d-4dcc-a6ae-907329607c57": 52.0,
+   "167aa8f9-b6c7-4411-af8d-30c382c6ddec": 41.0,
+   "4dbafced-feda-49c5-8862-9c34fc4f3ca3": 5.0,
+   "a8dc8c69-f0b0-4bf7-8221-3d2aba1f80f2": 2.0
+  },
+  "mt_v": 2,
+  "resolved": false,
   "station": "klaipedos-ams"
  },
  "dd03f9f3-f834-48d1-b06f-d1bb0d343c7a": {
