@@ -8618,27 +8618,23 @@
    }
   },
   "model_target": {
-   "486d4750-b144-4a6f-bffa-bd3dfc103c33": 13.52,
-   "c07911bf-1c3d-4fdc-9151-e0177a635ff4": 86.48
-  },
-  "mt_v": 2,
-  "pending_target": {
    "486d4750-b144-4a6f-bffa-bd3dfc103c33": 16.36,
    "c07911bf-1c3d-4fdc-9151-e0177a635ff4": 83.64
   },
+  "mt_v": 2,
   "reprice": {
    "floor": 3.8,
-   "lead": 0.16,
+   "lead": 0.05,
    "models": {
     "ecmwf_aifs025_single": 2.6,
-    "icon_seamless": 3.5,
-    "ukmo_seamless": 2.5
+    "icon_seamless": 3.7,
+    "ukmo_seamless": 2.9
    },
-   "move_pp": 4.7,
-   "mu": 3.34,
-   "sigma": 0.93
+   "move_pp": 2.8,
+   "mu": 3.49,
+   "sigma": 0.94
   },
-  "repriced_at": "2026-12-11T07:15:49.980276+00:00",
+  "repriced_at": "2026-12-11T09:45:48.910128+00:00",
   "resolved": false,
   "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
   "station": "klaipedos-ams"
@@ -16994,31 +16990,25 @@
   "date": "2026-12-12",
   "measurements": {},
   "model_target": {
-   "07bedebe-e541-4b48-a22a-d8ec10cbc5e6": 30.12,
-   "47c4dd01-b313-4414-9b1d-d3bb84d5120f": 67.92,
+   "07bedebe-e541-4b48-a22a-d8ec10cbc5e6": 27.16,
+   "47c4dd01-b313-4414-9b1d-d3bb84d5120f": 70.87,
    "a3405bb2-05e2-44c0-b600-2737ff3b6919": 0.98,
    "b9a2a15f-4a0d-46f1-8942-f34a936488e6": 0.98
   },
   "mt_v": 2,
-  "pending_target": {
-   "07bedebe-e541-4b48-a22a-d8ec10cbc5e6": 27.17,
-   "47c4dd01-b313-4414-9b1d-d3bb84d5120f": 70.86,
-   "a3405bb2-05e2-44c0-b600-2737ff3b6919": 0.98,
-   "b9a2a15f-4a0d-46f1-8942-f34a936488e6": 0.98
-  },
   "reprice": {
    "floor": null,
-   "lead": 1.07,
+   "lead": 1.05,
    "models": {
     "ecmwf_aifs025_single": -0.7,
-    "icon_seamless": -0.4,
+    "icon_seamless": -0.6,
     "ukmo_seamless": -0.5
    },
-   "move_pp": 5.9,
-   "mu": -0.36,
-   "sigma": 0.62
+   "move_pp": 3.0,
+   "mu": -0.42,
+   "sigma": 0.61
   },
-  "repriced_at": "2026-12-11T09:25:42.067454+00:00",
+  "repriced_at": "2026-12-11T09:45:48.910128+00:00",
   "resolved": false,
   "station": "vilniaus-ams"
  },
