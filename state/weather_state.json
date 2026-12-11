@@ -17132,31 +17132,25 @@
   "date": "2026-12-12",
   "measurements": {},
   "model_target": {
-   "07bedebe-e541-4b48-a22a-d8ec10cbc5e6": 24.67,
-   "47c4dd01-b313-4414-9b1d-d3bb84d5120f": 73.36,
-   "a3405bb2-05e2-44c0-b600-2737ff3b6919": 0.99,
-   "b9a2a15f-4a0d-46f1-8942-f34a936488e6": 0.99
-  },
-  "mt_v": 2,
-  "pending_target": {
-   "07bedebe-e541-4b48-a22a-d8ec10cbc5e6": 30.76,
-   "47c4dd01-b313-4414-9b1d-d3bb84d5120f": 67.28,
+   "07bedebe-e541-4b48-a22a-d8ec10cbc5e6": 30.7,
+   "47c4dd01-b313-4414-9b1d-d3bb84d5120f": 67.34,
    "a3405bb2-05e2-44c0-b600-2737ff3b6919": 0.98,
    "b9a2a15f-4a0d-46f1-8942-f34a936488e6": 0.98
   },
+  "mt_v": 2,
   "reprice": {
    "floor": null,
-   "lead": 0.97,
+   "lead": 0.55,
    "models": {
     "ecmwf_aifs025_single": -0.8,
-    "icon_seamless": -0.6,
-    "ukmo_seamless": -0.5
+    "icon_seamless": -0.5,
+    "ukmo_seamless": -0.1
    },
-   "move_pp": 2.5,
-   "mu": -0.47,
-   "sigma": 0.62
+   "move_pp": 6.0,
+   "mu": -0.34,
+   "sigma": 0.59
   },
-  "repriced_at": "2026-12-11T11:45:51.237652+00:00",
+  "repriced_at": "2026-12-11T21:45:51.123839+00:00",
   "resolved": false,
   "station": "vilniaus-ams"
  },
