@@ -17238,29 +17238,24 @@
    }
   },
   "model_target": {
-   "07bedebe-e541-4b48-a22a-d8ec10cbc5e6": 89.94,
-   "47c4dd01-b313-4414-9b1d-d3bb84d5120f": 9.07,
-   "b9a2a15f-4a0d-46f1-8942-f34a936488e6": 0.99
-  },
-  "mt_v": 2,
-  "pending_target": {
    "07bedebe-e541-4b48-a22a-d8ec10cbc5e6": 92.62,
    "47c4dd01-b313-4414-9b1d-d3bb84d5120f": 6.39,
    "b9a2a15f-4a0d-46f1-8942-f34a936488e6": 0.99
   },
+  "mt_v": 2,
   "reprice": {
    "floor": -0.1,
-   "lead": 0.41,
+   "lead": 0.21,
    "models": {
-    "ecmwf_aifs025_single": -0.9,
-    "icon_seamless": -0.4,
+    "ecmwf_aifs025_single": -0.1,
+    "icon_seamless": -0.3,
     "ukmo_seamless": -0.1
    },
-   "move_pp": 25.0,
-   "mu": -0.36,
-   "sigma": 0.59
+   "move_pp": 2.7,
+   "mu": 0.07,
+   "sigma": 0.46
   },
-  "repriced_at": "2026-12-12T01:15:47.444120+00:00",
+  "repriced_at": "2026-12-12T05:50:50.109602+00:00",
   "resolved": false,
   "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
   "station": "vilniaus-ams"
@@ -18938,31 +18933,25 @@
   "date": "2026-12-13",
   "measurements": {},
   "model_target": {
-   "247ee345-8e72-4b2a-994f-b8cd5c16b121": 61.83,
-   "960fbc95-55bd-4a6d-9357-9eae8942f7d1": 0.99,
-   "c2af8669-ea25-4cc5-8487-b1466e4ee21a": 0.99,
-   "fdbcaa40-5abe-4f12-bf2d-733b964d2a20": 36.19
-  },
-  "mt_v": 2,
-  "pending_target": {
    "247ee345-8e72-4b2a-994f-b8cd5c16b121": 55.46,
    "960fbc95-55bd-4a6d-9357-9eae8942f7d1": 0.98,
    "c2af8669-ea25-4cc5-8487-b1466e4ee21a": 0.98,
    "fdbcaa40-5abe-4f12-bf2d-733b964d2a20": 42.58
   },
+  "mt_v": 2,
   "reprice": {
    "floor": null,
-   "lead": 1.47,
+   "lead": 1.21,
    "models": {
-    "ecmwf_aifs025_single": -1.8,
+    "ecmwf_aifs025_single": -1.6,
     "icon_seamless": -1.2,
-    "ukmo_seamless": -1.2
+    "ukmo_seamless": -1.1
    },
-   "move_pp": 2.3,
-   "mu": -1.28,
-   "sigma": 0.69
+   "move_pp": 6.4,
+   "mu": -1.16,
+   "sigma": 0.65
   },
-  "repriced_at": "2026-12-11T23:45:48.325067+00:00",
+  "repriced_at": "2026-12-12T05:50:50.109602+00:00",
   "resolved": false,
   "station": "vilniaus-ams"
  },
