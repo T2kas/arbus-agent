@@ -16153,31 +16153,25 @@
   "date": "2026-12-13",
   "measurements": {},
   "model_target": {
-   "1d4d23db-1654-4150-99af-d227800cb875": 1.15,
-   "33995715-1a3a-4dd1-8ece-262f1d0d8176": 21.93,
-   "56c35f90-db24-4fd1-a958-ff4b94987a6f": 75.94,
-   "932ae162-c045-4c86-803d-576ee75800d4": 0.99
-  },
-  "mt_v": 2,
-  "pending_target": {
    "1d4d23db-1654-4150-99af-d227800cb875": 0.98,
-   "33995715-1a3a-4dd1-8ece-262f1d0d8176": 29.54,
-   "56c35f90-db24-4fd1-a958-ff4b94987a6f": 68.5,
+   "33995715-1a3a-4dd1-8ece-262f1d0d8176": 29.52,
+   "56c35f90-db24-4fd1-a958-ff4b94987a6f": 68.52,
    "932ae162-c045-4c86-803d-576ee75800d4": 0.98
   },
+  "mt_v": 2,
   "reprice": {
    "floor": null,
-   "lead": 0.74,
+   "lead": 0.7,
    "models": {
-    "ecmwf_aifs025_single": -1.1,
-    "icon_seamless": -0.3,
+    "ecmwf_aifs025_single": -0.8,
+    "icon_seamless": -0.2,
     "ukmo_seamless": -0.5
    },
-   "move_pp": 2.0,
-   "mu": -0.55,
-   "sigma": 0.66
+   "move_pp": 7.6,
+   "mu": -0.38,
+   "sigma": 0.63
   },
-  "repriced_at": "2026-12-12T17:15:51.974878+00:00",
+  "repriced_at": "2026-12-12T18:05:37.914754+00:00",
   "resolved": false,
   "station": "kauno-ams"
  },
@@ -17807,30 +17801,24 @@
   "measurements": {},
   "model_target": {
    "2f5c0707-a95d-4424-95f0-02022af08c22": 0.99,
-   "37f6831b-f723-4d84-a7a6-c2b3dc168989": 5.83,
-   "49184851-1150-4d9d-bf7b-7c1ee26c8ff8": 26.89,
-   "5434f00d-0299-4fc8-a54c-9c31645146b4": 66.29
+   "37f6831b-f723-4d84-a7a6-c2b3dc168989": 8.65,
+   "49184851-1150-4d9d-bf7b-7c1ee26c8ff8": 26.18,
+   "5434f00d-0299-4fc8-a54c-9c31645146b4": 64.17
   },
   "mt_v": 2,
-  "pending_target": {
-   "2f5c0707-a95d-4424-95f0-02022af08c22": 0.99,
-   "37f6831b-f723-4d84-a7a6-c2b3dc168989": 8.66,
-   "49184851-1150-4d9d-bf7b-7c1ee26c8ff8": 26.19,
-   "5434f00d-0299-4fc8-a54c-9c31645146b4": 64.16
-  },
   "reprice": {
    "floor": null,
-   "lead": 0.71,
+   "lead": 0.7,
    "models": {
     "ecmwf_aifs025_single": 0.8,
-    "icon_seamless": 1.4,
+    "icon_seamless": 1.7,
     "ukmo_seamless": 0.6
    },
-   "move_pp": 8.5,
-   "mu": 1.51,
-   "sigma": 0.92
+   "move_pp": 2.8,
+   "mu": 1.58,
+   "sigma": 1.01
   },
-  "repriced_at": "2026-12-12T17:50:49.381816+00:00",
+  "repriced_at": "2026-12-12T18:05:37.914754+00:00",
   "resolved": false,
   "station": "klaipedos-ams"
  },
