@@ -2531,6 +2531,14 @@
   "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
   "station": "kauno-ams"
  },
+ "101867d5-780f-4fb7-ba1f-5133c26d681a": {
+  "checksum": "d499b2c4095e3904faeee8378446864bafc1114c1d5e38940ee143786cc86897",
+  "current_maximum": null,
+  "date": "2026-12-14",
+  "measurements": {},
+  "resolved": false,
+  "station": "vilniaus-ams"
+ },
  "10bd3e86-f3ab-4804-9b53-c3eeadd4a630": {
   "checksum": "49dc18dd5dee1a0bfb53d82fb682c61a341d4a4dd588dac91df96fd38010c37c",
   "current_maximum": 9.4,
@@ -4225,6 +4233,21 @@
   "resolved_option_id": "14a2d866-8469-42cd-a579-f8e5abbd1b3b",
   "resolved_price": 1.877,
   "resolved_source": "https://www.ena.lt/Naujiena/kdk-20261105/"
+ },
+ "19147e9e-7abd-4353-99a4-45ec4d40d699": {
+  "checksum": "86c1308940206088fe5a2c57f6f0229e02b09bc2fa09e7c6e049568bcbdc654d",
+  "current_maximum": null,
+  "date": "2026-12-14",
+  "measurements": {},
+  "model_target": {
+   "542102c9-94ef-440f-8f04-0ec7b6583e03": 26.0,
+   "5ca4153e-ffbd-40d3-a32d-65837e6dc7fa": 16.0,
+   "cbfab9e3-10db-45da-b7ae-60b14862f986": 31.0,
+   "e7f8cb8d-0686-40fe-adac-aa1acedb889c": 27.0
+  },
+  "mt_v": 2,
+  "resolved": false,
+  "station": "klaipedos-ams"
  },
  "195e5a3a-8728-438d-bd71-4e125d1e91b7": {
   "resolved": true,
@@ -19059,6 +19082,12 @@
    "fdbcaa40-5abe-4f12-bf2d-733b964d2a20": 34.55
   },
   "mt_v": 2,
+  "pending_target": {
+   "247ee345-8e72-4b2a-994f-b8cd5c16b121": 58.55,
+   "960fbc95-55bd-4a6d-9357-9eae8942f7d1": 0.98,
+   "c2af8669-ea25-4cc5-8487-b1466e4ee21a": 0.98,
+   "fdbcaa40-5abe-4f12-bf2d-733b964d2a20": 39.48
+  },
   "reprice": {
    "floor": null,
    "lead": 0.84,
@@ -26561,6 +26590,27 @@
   "resolved_option_id": "52ddb4ae-687b-4e78-9141-2a2b821cf83a",
   "resolved_price": 2.185,
   "resolved_source": "https://www.ena.lt/Naujiena/kdk-20261112/"
+ },
+ "a338da12-5f92-4c23-ac27-f00a29e568ce": {
+  "checksum": "8cdcf523ca61dad24877f5b5aafffc3c9efada90c046abf57a63f22d1752abdd",
+  "current_maximum": null,
+  "date": "2026-12-14",
+  "measurements": {},
+  "model_target": {
+   "9f488ece-6975-4468-9445-274c2323ac03": 65.0,
+   "a3278feb-5d3e-4395-83dc-bcfbee516d63": 28.0,
+   "c2f3cef1-6010-4eb8-ac99-e1ec9b00da1b": 6.0,
+   "eaf3b555-a98c-4ced-8c6b-42e21c6a66fc": 1.0
+  },
+  "mt_v": 2,
+  "pending_target": {
+   "9f488ece-6975-4468-9445-274c2323ac03": 65.69,
+   "a3278feb-5d3e-4395-83dc-bcfbee516d63": 25.62,
+   "c2f3cef1-6010-4eb8-ac99-e1ec9b00da1b": 7.69,
+   "eaf3b555-a98c-4ced-8c6b-42e21c6a66fc": 0.99
+  },
+  "resolved": false,
+  "station": "kauno-ams"
  },
  "a44b5b66-8f11-4308-b164-22b5cd13397b": {
   "resolved": true,
