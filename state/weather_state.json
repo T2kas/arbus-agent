@@ -10519,27 +10519,23 @@
    }
   },
   "model_target": {
-   "17927571-09e8-4e29-a28f-212144b00132": 81.19,
-   "2cb00783-ef60-436e-8e93-61ce77f73486": 18.81
-  },
-  "mt_v": 2,
-  "pending_target": {
    "17927571-09e8-4e29-a28f-212144b00132": 78.58,
    "2cb00783-ef60-436e-8e93-61ce77f73486": 21.42
   },
+  "mt_v": 2,
   "reprice": {
    "floor": 0.3,
-   "lead": 0.45,
+   "lead": 0.06,
    "models": {
-    "ecmwf_aifs025_single": -0.6,
-    "icon_seamless": 0.2,
-    "ukmo_seamless": 0.2
+    "ecmwf_aifs025_single": -0.5,
+    "icon_seamless": 0.5,
+    "ukmo_seamless": 0.3
    },
-   "move_pp": 3.1,
-   "mu": -0.0,
-   "sigma": 0.61
+   "move_pp": 2.6,
+   "mu": 0.15,
+   "sigma": 0.59
   },
-  "repriced_at": "2026-12-12T00:15:57.297830+00:00",
+  "repriced_at": "2026-12-12T09:31:01.117062+00:00",
   "resolved": false,
   "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
   "station": "kauno-ams"
@@ -16035,31 +16031,25 @@
   "date": "2026-12-13",
   "measurements": {},
   "model_target": {
-   "1d4d23db-1654-4150-99af-d227800cb875": 2.96,
-   "33995715-1a3a-4dd1-8ece-262f1d0d8176": 23.22,
-   "56c35f90-db24-4fd1-a958-ff4b94987a6f": 72.82,
+   "1d4d23db-1654-4150-99af-d227800cb875": 2.57,
+   "33995715-1a3a-4dd1-8ece-262f1d0d8176": 21.14,
+   "56c35f90-db24-4fd1-a958-ff4b94987a6f": 75.3,
    "932ae162-c045-4c86-803d-576ee75800d4": 0.99
   },
   "mt_v": 2,
-  "pending_target": {
-   "1d4d23db-1654-4150-99af-d227800cb875": 2.59,
-   "33995715-1a3a-4dd1-8ece-262f1d0d8176": 21.16,
-   "56c35f90-db24-4fd1-a958-ff4b94987a6f": 75.26,
-   "932ae162-c045-4c86-803d-576ee75800d4": 0.99
-  },
   "reprice": {
    "floor": null,
-   "lead": 1.2,
+   "lead": 1.06,
    "models": {
     "ecmwf_aifs025_single": -1.2,
-    "icon_seamless": -0.3,
+    "icon_seamless": -0.4,
     "ukmo_seamless": -0.5
    },
-   "move_pp": 3.2,
-   "mu": -0.6,
-   "sigma": 0.77
+   "move_pp": 2.5,
+   "mu": -0.63,
+   "sigma": 0.73
   },
-  "repriced_at": "2026-12-12T06:05:38.298102+00:00",
+  "repriced_at": "2026-12-12T09:31:01.117062+00:00",
   "resolved": false,
   "station": "kauno-ams"
  },
@@ -17637,30 +17627,24 @@
   "measurements": {},
   "model_target": {
    "2f5c0707-a95d-4424-95f0-02022af08c22": 0.99,
-   "37f6831b-f723-4d84-a7a6-c2b3dc168989": 9.92,
-   "49184851-1150-4d9d-bf7b-7c1ee26c8ff8": 27.39,
-   "5434f00d-0299-4fc8-a54c-9c31645146b4": 61.7
+   "37f6831b-f723-4d84-a7a6-c2b3dc168989": 7.16,
+   "49184851-1150-4d9d-bf7b-7c1ee26c8ff8": 28.27,
+   "5434f00d-0299-4fc8-a54c-9c31645146b4": 63.58
   },
   "mt_v": 2,
-  "pending_target": {
-   "2f5c0707-a95d-4424-95f0-02022af08c22": 0.99,
-   "37f6831b-f723-4d84-a7a6-c2b3dc168989": 7.17,
-   "49184851-1150-4d9d-bf7b-7c1ee26c8ff8": 28.28,
-   "5434f00d-0299-4fc8-a54c-9c31645146b4": 63.56
-  },
   "reprice": {
    "floor": null,
-   "lead": 1.2,
+   "lead": 1.06,
    "models": {
     "ecmwf_aifs025_single": 0.5,
-    "icon_seamless": 1.7,
+    "icon_seamless": 1.4,
     "ukmo_seamless": 1.2
    },
-   "move_pp": 4.9,
-   "mu": 1.58,
-   "sigma": 1.07
+   "move_pp": 2.8,
+   "mu": 1.51,
+   "sigma": 0.99
   },
-  "repriced_at": "2026-12-12T06:05:38.298102+00:00",
+  "repriced_at": "2026-12-12T09:31:01.117062+00:00",
   "resolved": false,
   "station": "klaipedos-ams"
  },
