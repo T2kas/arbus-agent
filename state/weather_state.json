@@ -4273,31 +4273,25 @@
   "date": "2026-12-14",
   "measurements": {},
   "model_target": {
-   "542102c9-94ef-440f-8f04-0ec7b6583e03": 3.23,
-   "5ca4153e-ffbd-40d3-a32d-65837e6dc7fa": 11.75,
-   "cbfab9e3-10db-45da-b7ae-60b14862f986": 33.83,
-   "e7f8cb8d-0686-40fe-adac-aa1acedb889c": 51.18
-  },
-  "mt_v": 2,
-  "pending_target": {
    "542102c9-94ef-440f-8f04-0ec7b6583e03": 4.17,
    "5ca4153e-ffbd-40d3-a32d-65837e6dc7fa": 15.85,
    "cbfab9e3-10db-45da-b7ae-60b14862f986": 31.57,
-   "e7f8cb8d-0686-40fe-adac-aa1acedb889c": 48.41
+   "e7f8cb8d-0686-40fe-adac-aa1acedb889c": 48.42
   },
+  "mt_v": 2,
   "reprice": {
    "floor": null,
-   "lead": 1.47,
+   "lead": 1.36,
    "models": {
     "ecmwf_aifs025_single": -1.0,
     "icon_seamless": 0.0,
-    "ukmo_seamless": 0.9
+    "ukmo_seamless": 1.3
    },
-   "move_pp": 18.2,
-   "mu": 0.39,
-   "sigma": 1.32
+   "move_pp": 4.1,
+   "mu": 0.49,
+   "sigma": 1.46
   },
-  "repriced_at": "2026-12-12T23:45:48.550344+00:00",
+  "repriced_at": "2026-12-13T02:15:46.374784+00:00",
   "resolved": false,
   "station": "klaipedos-ams"
  },
@@ -26785,31 +26779,25 @@
   "date": "2026-12-14",
   "measurements": {},
   "model_target": {
-   "9f488ece-6975-4468-9445-274c2323ac03": 63.71,
-   "a3278feb-5d3e-4395-83dc-bcfbee516d63": 32.61,
-   "c2f3cef1-6010-4eb8-ac99-e1ec9b00da1b": 2.69,
+   "9f488ece-6975-4468-9445-274c2323ac03": 67.37,
+   "a3278feb-5d3e-4395-83dc-bcfbee516d63": 25.4,
+   "c2f3cef1-6010-4eb8-ac99-e1ec9b00da1b": 6.23,
    "eaf3b555-a98c-4ced-8c6b-42e21c6a66fc": 0.99
   },
   "mt_v": 2,
-  "pending_target": {
-   "9f488ece-6975-4468-9445-274c2323ac03": 67.34,
-   "a3278feb-5d3e-4395-83dc-bcfbee516d63": 25.42,
-   "c2f3cef1-6010-4eb8-ac99-e1ec9b00da1b": 6.25,
-   "eaf3b555-a98c-4ced-8c6b-42e21c6a66fc": 0.99
-  },
   "reprice": {
    "floor": null,
-   "lead": 1.47,
+   "lead": 1.36,
    "models": {
     "ecmwf_aifs025_single": -3.4,
     "icon_seamless": -2.3,
-    "ukmo_seamless": -2.5
+    "ukmo_seamless": -1.6
    },
-   "move_pp": 2.5,
-   "mu": -2.68,
-   "sigma": 0.85
+   "move_pp": 7.2,
+   "mu": -2.45,
+   "sigma": 0.92
   },
-  "repriced_at": "2026-12-12T23:45:48.550344+00:00",
+  "repriced_at": "2026-12-13T02:15:46.374784+00:00",
   "resolved": false,
   "station": "kauno-ams"
  },
