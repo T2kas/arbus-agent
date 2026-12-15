@@ -139,14 +139,24 @@
   "station": "vilniaus-ams"
  },
  "008dde7d-1b30-483d-9704-ce30366e6b10": {
-  "fuel_frozen": "2026-12-15T05:01:33.642259+00:00",
   "fuel_last_target": {
-   "044f4357-d9a4-450e-9647-4370f4cf37c8": 26.0,
-   "4ae3bc93-ca22-4996-8619-6a851bd110f3": 15.0,
-   "4c53a8b1-098e-43be-8248-ea5ae2b27517": 17.0,
-   "525ee3cb-c6ea-4be8-8151-700bd02cc5d5": 22.0,
-   "b3a105b0-829d-429c-aea7-9695d5dbde2b": 20.0
-  }
+   "044f4357-d9a4-450e-9647-4370f4cf37c8": 13.647503832538227,
+   "4ae3bc93-ca22-4996-8619-6a851bd110f3": 1.901411644720101,
+   "4c53a8b1-098e-43be-8248-ea5ae2b27517": 4.246447474730095,
+   "525ee3cb-c6ea-4be8-8151-700bd02cc5d5": 32.07866112595298,
+   "b3a105b0-829d-429c-aea7-9695d5dbde2b": 48.12597592205858
+  },
+  "fuel_rebase_detail": "ok",
+  "fuel_rebase_price": 2.102,
+  "fuel_rebase_to": {
+   "044f4357-d9a4-450e-9647-4370f4cf37c8": 13.98,
+   "4ae3bc93-ca22-4996-8619-6a851bd110f3": 1.83,
+   "4c53a8b1-098e-43be-8248-ea5ae2b27517": 4.17,
+   "525ee3cb-c6ea-4be8-8151-700bd02cc5d5": 31.98,
+   "b3a105b0-829d-429c-aea7-9695d5dbde2b": 48.03
+  },
+  "fuel_rebased": "2026-12-15",
+  "fuel_rebased_at": "2026-12-15T11:05:45.094136+00:00"
  },
  "0106635b-d538-4aed-b983-ff0754d75824": {
   "checksum": "9bd41b0714f4bf1fe3af729fcd33f8ee3a133004b1073427aef3e864ca6871fe",
@@ -10466,14 +10476,24 @@
   "resolved_winner": "Instruktorius"
  },
  "3c526c4f-9630-4158-ba2f-093ff62b8abc": {
-  "fuel_frozen": "2026-12-15T05:01:33.642259+00:00",
   "fuel_last_target": {
-   "37a5e7ff-e510-4bfe-b0a7-e4895218ef9f": 12.51321643595799,
-   "42b89bb6-767a-48e7-96b1-b9ecd28c0afd": 24.69326643895826,
-   "60feff41-44b2-4656-a94d-ad25c3e225aa": 22.196944434603978,
-   "a6834684-6044-420f-b19a-0447477498a1": 25.154163651356303,
-   "df37a23d-7c99-40f5-a5ca-97092100e23d": 15.44240903912347
+   "37a5e7ff-e510-4bfe-b0a7-e4895218ef9f": 72.44324815814602,
+   "42b89bb6-767a-48e7-96b1-b9ecd28c0afd": 5.865300020233005,
+   "60feff41-44b2-4656-a94d-ad25c3e225aa": 0.997353958884593,
+   "a6834684-6044-420f-b19a-0447477498a1": 1.8517355842566925,
+   "df37a23d-7c99-40f5-a5ca-97092100e23d": 18.8423622784797
   },
+  "fuel_rebase_detail": "ok",
+  "fuel_rebase_price": 1.699,
+  "fuel_rebase_to": {
+   "37a5e7ff-e510-4bfe-b0a7-e4895218ef9f": 72.36,
+   "42b89bb6-767a-48e7-96b1-b9ecd28c0afd": 6.08,
+   "60feff41-44b2-4656-a94d-ad25c3e225aa": 1.0,
+   "a6834684-6044-420f-b19a-0447477498a1": 1.79,
+   "df37a23d-7c99-40f5-a5ca-97092100e23d": 18.78
+  },
+  "fuel_rebased": "2026-12-15",
+  "fuel_rebased_at": "2026-12-15T11:05:45.094136+00:00",
   "fuel_refresh_base": "2026-12-14",
   "fuel_refreshed_at": "2026-12-14T10:05:42.467186+00:00"
  },
@@ -10691,7 +10711,13 @@
   "fuel_rebased": "2026-12-14",
   "fuel_rebased_at": "2026-12-14T09:15:52.784157+00:00",
   "fuel_refresh_base": "2026-12-14",
-  "fuel_refreshed_at": "2026-12-14T10:05:42.467186+00:00"
+  "fuel_refreshed_at": "2026-12-14T10:05:42.467186+00:00",
+  "resolved": true,
+  "resolved_at": "2026-12-15T11:05:45.094136+00:00",
+  "resolved_label": "1,695 €/l arba daugiau",
+  "resolved_option_id": "b10e700b-fae6-4605-a65f-f13bc70e43b4",
+  "resolved_price": 1.699,
+  "resolved_source": "https://www.ena.lt/Naujiena/kdk-20261215/"
  },
  "3d9865b6-0d3a-4769-af36-c87b205a6af3": {
   "checksum": "1c4b16eded52f270cbe3d9a504d6b8672faa57abc1f840d580d190787248ab28",
@@ -20507,7 +20533,13 @@
   "fuel_rebased": "2026-12-14",
   "fuel_rebased_at": "2026-12-14T09:15:52.784157+00:00",
   "fuel_refresh_base": "2026-12-14",
-  "fuel_refreshed_at": "2026-12-14T10:05:42.467186+00:00"
+  "fuel_refreshed_at": "2026-12-14T10:05:42.467186+00:00",
+  "resolved": true,
+  "resolved_at": "2026-12-15T11:05:45.094136+00:00",
+  "resolved_label": "Nuo 2,095 iki 2,104 €/l",
+  "resolved_option_id": "1631617e-911c-4f01-ba84-9aeefae349dc",
+  "resolved_price": 2.102,
+  "resolved_source": "https://www.ena.lt/Naujiena/kdk-20261215/"
  },
  "8473ca6d-de00-420a-a9e3-e390b0ede792": {
   "checksum": "1a2c89c970c322063778967b79753969255ca93c7e0034fc8b89b6cf521b3042",
@@ -26425,6 +26457,10 @@
   "2026-12-14": {
    "benzinas": 1.655,
    "dyzelinas": 2.071
+  },
+  "2026-12-15": {
+   "benzinas": 1.699,
+   "dyzelinas": 2.102
   }
  },
  "_lea_missing": {
