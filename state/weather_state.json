@@ -35376,31 +35376,25 @@
   "date": "2026-12-16",
   "measurements": {},
   "model_target": {
-   "32bf90bc-05c1-4cd6-a478-94a9eecdafab": 47.38,
-   "555b57f2-8388-4b45-881e-dd900028b459": 1.69,
-   "b3e7256e-9078-4917-bcfa-b3d3d00be327": 1.46,
-   "db55fbc9-c323-4deb-b111-70bbaba5c5ce": 49.46
-  },
-  "mt_v": 2,
-  "pending_target": {
    "32bf90bc-05c1-4cd6-a478-94a9eecdafab": 49.13,
    "555b57f2-8388-4b45-881e-dd900028b459": 1.63,
    "b3e7256e-9078-4917-bcfa-b3d3d00be327": 1.84,
    "db55fbc9-c323-4deb-b111-70bbaba5c5ce": 47.4
   },
+  "mt_v": 2,
   "reprice": {
    "floor": null,
-   "lead": 0.96,
+   "lead": 0.95,
    "models": {
     "ecmwf_aifs025_single": 7.0,
-    "icon_seamless": 7.5,
+    "icon_seamless": 7.7,
     "ukmo_seamless": 7.7
    },
-   "move_pp": 4.2,
-   "mu": 7.92,
-   "sigma": 0.93
+   "move_pp": 2.1,
+   "mu": 7.97,
+   "sigma": 0.95
   },
-  "repriced_at": "2026-12-15T11:50:55.379222+00:00",
+  "repriced_at": "2026-12-15T12:05:42.735755+00:00",
   "resolved": false,
   "station": "klaipedos-ams"
  },
