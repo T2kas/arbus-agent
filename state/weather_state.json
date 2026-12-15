@@ -4945,31 +4945,25 @@
   "date": "2026-12-16",
   "measurements": {},
   "model_target": {
-   "7c26c96d-591c-43d2-971c-57b72e8608e9": 27.04,
-   "9dc9abea-f7fa-41e4-ab69-c54743e00c47": 3.12,
+   "7c26c96d-591c-43d2-971c-57b72e8608e9": 23.56,
+   "9dc9abea-f7fa-41e4-ab69-c54743e00c47": 5.36,
    "b80feb1c-f54b-4c43-b30a-934862cd7bef": 0.99,
-   "f232d574-75aa-4d23-9133-547202ccf296": 68.85
+   "f232d574-75aa-4d23-9133-547202ccf296": 70.09
   },
   "mt_v": 2,
-  "pending_target": {
-   "7c26c96d-591c-43d2-971c-57b72e8608e9": 23.57,
-   "9dc9abea-f7fa-41e4-ab69-c54743e00c47": 5.37,
-   "b80feb1c-f54b-4c43-b30a-934862cd7bef": 0.99,
-   "f232d574-75aa-4d23-9133-547202ccf296": 70.07
-  },
   "reprice": {
    "floor": null,
-   "lead": 1.21,
+   "lead": 1.06,
    "models": {
     "ecmwf_aifs025_single": 4.7,
-    "icon_seamless": 3.4,
+    "icon_seamless": 2.9,
     "ukmo_seamless": 4.0
    },
-   "move_pp": 6.6,
-   "mu": 4.46,
-   "sigma": 0.81
+   "move_pp": 3.5,
+   "mu": 4.33,
+   "sigma": 0.86
   },
-  "repriced_at": "2026-12-15T05:50:51.257479+00:00",
+  "repriced_at": "2026-12-15T09:35:42.881593+00:00",
   "resolved": false,
   "station": "kauno-ams"
  },
@@ -19809,29 +19803,24 @@
    }
   },
   "model_target": {
-   "008391ef-0637-4273-ac2e-d084d113077e": 15.64,
-   "682a118c-ac33-42b2-bac2-d5f89f3b547e": 28.1,
-   "d4e77529-65b7-4ae2-b731-bb1aba613d0e": 56.26
-  },
-  "mt_v": 2,
-  "pending_target": {
    "008391ef-0637-4273-ac2e-d084d113077e": 22.51,
    "682a118c-ac33-42b2-bac2-d5f89f3b547e": 25.5,
    "d4e77529-65b7-4ae2-b731-bb1aba613d0e": 51.98
   },
+  "mt_v": 2,
   "reprice": {
    "floor": 2.7,
-   "lead": 0.2,
+   "lead": 0.06,
    "models": {
     "ecmwf_aifs025_single": 3.0,
-    "icon_seamless": 5.3,
+    "icon_seamless": 5.8,
     "ukmo_seamless": 4.1
    },
-   "move_pp": 13.2,
-   "mu": 4.47,
-   "sigma": 1.37
+   "move_pp": 6.9,
+   "mu": 4.6,
+   "sigma": 1.6
   },
-  "repriced_at": "2026-12-15T06:10:50.505433+00:00",
+  "repriced_at": "2026-12-15T09:35:42.881593+00:00",
   "resolved": false,
   "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
   "station": "klaipedos-ams"
