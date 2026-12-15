@@ -9647,6 +9647,27 @@
   },
   "max_priced_on": "2026-12-15"
  },
+ "369b718d-0e7a-41f4-b1bb-2bc66fe30ed8": {
+  "checksum": "0b7401c8bc3041bc38c50bc00d43c426d0918e781275f0c99c7e63684c2261af",
+  "current_maximum": null,
+  "date": "2026-12-17",
+  "measurements": {},
+  "model_target": {
+   "05c5f244-6e97-430f-bbc5-b7a16a12b4f9": 52.0,
+   "13555f0e-28c8-4446-89a7-2492b467654b": 3.0,
+   "3eb49edd-08c0-4390-9a90-8551b979863c": 12.0,
+   "699f11b8-e09d-446e-9255-cbc1510c9196": 33.0
+  },
+  "mt_v": 2,
+  "pending_target": {
+   "05c5f244-6e97-430f-bbc5-b7a16a12b4f9": 10.17,
+   "13555f0e-28c8-4446-89a7-2492b467654b": 32.85,
+   "3eb49edd-08c0-4390-9a90-8551b979863c": 0.99,
+   "699f11b8-e09d-446e-9255-cbc1510c9196": 55.99
+  },
+  "resolved": false,
+  "station": "kauno-ams"
+ },
  "37488e3e-37ed-4c13-88b2-d8ea3952c6e5": {
   "resolved": true,
   "resolved_at": "2026-10-30T09:45:43.723216+00:00",
@@ -17223,6 +17244,27 @@
   "resolved_via": "decline",
   "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
   "station": "kauno-ams"
+ },
+ "70577f92-bbaf-48b2-92ca-b80836c48708": {
+  "checksum": "480343f07201b0104f8fbfb1a7d2c0610fad30cfbadebedec68304ec1b30711e",
+  "current_maximum": null,
+  "date": "2026-12-17",
+  "measurements": {},
+  "model_target": {
+   "434f4286-0b8a-4576-bd18-498a169ab12c": 1.0,
+   "697a53d4-04af-4609-bce3-3cb2b961fe6a": 1.0,
+   "74816622-7adb-4ece-85a1-6444103286df": 51.0,
+   "e551b144-eb3b-4be0-9890-19af9fc80032": 47.0
+  },
+  "mt_v": 2,
+  "pending_target": {
+   "434f4286-0b8a-4576-bd18-498a169ab12c": 14.64,
+   "697a53d4-04af-4609-bce3-3cb2b961fe6a": 0.99,
+   "74816622-7adb-4ece-85a1-6444103286df": 68.56,
+   "e551b144-eb3b-4be0-9890-19af9fc80032": 15.81
+  },
+  "resolved": false,
+  "station": "klaipedos-ams"
  },
  "712d7871-7001-4bad-a34c-61d7fb213975": {
   "resolved": true,
@@ -37674,6 +37716,27 @@
   "resolved_option_id": "d4c1b6aa-f073-4d9e-bcc6-c5eac0fa3d0c",
   "resolved_price": 1.952,
   "resolved_source": "https://www.ena.lt/Naujiena/kdk-20261006/"
+ },
+ "d73a3926-4f64-4933-a201-5cdf1a2b157c": {
+  "checksum": "d9a9b3209cf082a611a5ae25d09c5109c267312de47b38fbdc9ced8c94f30bc3",
+  "current_maximum": null,
+  "date": "2026-12-17",
+  "measurements": {},
+  "model_target": {
+   "22671410-142b-4bb6-97ea-f4508e174508": 6.0,
+   "6ecbe353-6abf-468b-b013-b1807ecd1e34": 45.0,
+   "755e2f45-83dd-446c-8998-c7fdc4e52010": 43.0,
+   "9d65576e-cc42-4c12-9ee1-4e4332765d7a": 6.0
+  },
+  "mt_v": 2,
+  "pending_target": {
+   "22671410-142b-4bb6-97ea-f4508e174508": 0.99,
+   "6ecbe353-6abf-468b-b013-b1807ecd1e34": 70.41,
+   "755e2f45-83dd-446c-8998-c7fdc4e52010": 10.78,
+   "9d65576e-cc42-4c12-9ee1-4e4332765d7a": 17.83
+  },
+  "resolved": false,
+  "station": "vilniaus-ams"
  },
  "d7b5f284-3931-4611-918d-4f8527dfa115": {
   "checksum": "cd6a9a5732f4da5e4fa75aaadc327ab11716aaaa9044d7af991738bd9cbe05ff",
