@@ -2873,31 +2873,25 @@
   "date": "2026-12-16",
   "measurements": {},
   "model_target": {
-   "22aa25ec-2bb7-4e43-bfd2-68df59d8977a": 85.88,
+   "22aa25ec-2bb7-4e43-bfd2-68df59d8977a": 83.71,
    "5080eee2-eaf2-4ce6-98d6-7859d8c64d7c": 0.99,
-   "b58ccfd1-b3d7-4b15-82ba-d4074bb7532f": 9.87,
-   "f3327804-ff5b-4830-9669-17515d42a12b": 3.26
-  },
-  "mt_v": 2,
-  "pending_target": {
-   "22aa25ec-2bb7-4e43-bfd2-68df59d8977a": 83.7,
-   "5080eee2-eaf2-4ce6-98d6-7859d8c64d7c": 0.99,
-   "b58ccfd1-b3d7-4b15-82ba-d4074bb7532f": 11.67,
+   "b58ccfd1-b3d7-4b15-82ba-d4074bb7532f": 11.66,
    "f3327804-ff5b-4830-9669-17515d42a12b": 3.64
   },
+  "mt_v": 2,
   "reprice": {
    "floor": null,
-   "lead": 1.25,
+   "lead": 1.04,
    "models": {
-    "ecmwf_aifs025_single": 2.6,
-    "icon_seamless": 2.2,
-    "ukmo_seamless": 2.4
+    "ecmwf_aifs025_single": 2.7,
+    "icon_seamless": 2.0,
+    "ukmo_seamless": 2.3
    },
-   "move_pp": 2.7,
-   "mu": 2.77,
-   "sigma": 0.64
+   "move_pp": 2.2,
+   "mu": 2.75,
+   "sigma": 0.67
   },
-  "repriced_at": "2026-12-15T05:01:33.642259+00:00",
+  "repriced_at": "2026-12-15T10:01:30.707746+00:00",
   "resolved": false,
   "station": "vilniaus-ams"
  },
@@ -4951,31 +4945,25 @@
   "date": "2026-12-16",
   "measurements": {},
   "model_target": {
-   "7c26c96d-591c-43d2-971c-57b72e8608e9": 23.56,
-   "9dc9abea-f7fa-41e4-ab69-c54743e00c47": 5.36,
+   "7c26c96d-591c-43d2-971c-57b72e8608e9": 18.7,
+   "9dc9abea-f7fa-41e4-ab69-c54743e00c47": 7.63,
    "b80feb1c-f54b-4c43-b30a-934862cd7bef": 0.99,
-   "f232d574-75aa-4d23-9133-547202ccf296": 70.09
+   "f232d574-75aa-4d23-9133-547202ccf296": 72.68
   },
   "mt_v": 2,
-  "pending_target": {
-   "7c26c96d-591c-43d2-971c-57b72e8608e9": 18.72,
-   "9dc9abea-f7fa-41e4-ab69-c54743e00c47": 7.65,
-   "b80feb1c-f54b-4c43-b30a-934862cd7bef": 0.99,
-   "f232d574-75aa-4d23-9133-547202ccf296": 72.65
-  },
   "reprice": {
    "floor": null,
-   "lead": 1.06,
+   "lead": 1.04,
    "models": {
     "ecmwf_aifs025_single": 4.7,
     "icon_seamless": 2.9,
-    "ukmo_seamless": 4.0
+    "ukmo_seamless": 3.4
    },
-   "move_pp": 3.5,
-   "mu": 4.33,
-   "sigma": 0.86
+   "move_pp": 4.9,
+   "mu": 4.18,
+   "sigma": 0.87
   },
-  "repriced_at": "2026-12-15T09:35:42.881593+00:00",
+  "repriced_at": "2026-12-15T10:01:30.707746+00:00",
   "resolved": false,
   "station": "kauno-ams"
  },
@@ -26154,10 +26142,6 @@
   }
  },
  "_fuel_hist": {
-  "2026-09-07": {
-   "benzinas": 1.872,
-   "dyzelinas": 2.116
-  },
   "2026-09-08": {
    "benzinas": 1.952,
    "dyzelinas": 2.201
@@ -26497,7 +26481,8 @@
    "2026-12-08": 1.684,
    "2026-12-09": 1.658,
    "2026-12-10": 1.683,
-   "2026-12-11": 1.671
+   "2026-12-11": 1.671,
+   "2026-12-14": 1.655
   },
   "dyzelinas": {
    "2026-09-23": 2.297,
@@ -26556,7 +26541,8 @@
    "2026-12-08": 2.129,
    "2026-12-09": 2.092,
    "2026-12-10": 2.107,
-   "2026-12-11": 2.094
+   "2026-12-11": 2.094,
+   "2026-12-14": 2.071
   }
  },
  "_obs_max": {
@@ -35316,31 +35302,25 @@
   "date": "2026-12-16",
   "measurements": {},
   "model_target": {
-   "32bf90bc-05c1-4cd6-a478-94a9eecdafab": 53.79,
-   "555b57f2-8388-4b45-881e-dd900028b459": 1.37,
-   "b3e7256e-9078-4917-bcfa-b3d3d00be327": 3.18,
-   "db55fbc9-c323-4deb-b111-70bbaba5c5ce": 41.66
-  },
-  "mt_v": 2,
-  "pending_target": {
-   "32bf90bc-05c1-4cd6-a478-94a9eecdafab": 51.59,
-   "555b57f2-8388-4b45-881e-dd900028b459": 1.08,
+   "32bf90bc-05c1-4cd6-a478-94a9eecdafab": 51.6,
+   "555b57f2-8388-4b45-881e-dd900028b459": 1.07,
    "b3e7256e-9078-4917-bcfa-b3d3d00be327": 1.63,
    "db55fbc9-c323-4deb-b111-70bbaba5c5ce": 45.7
   },
+  "mt_v": 2,
   "reprice": {
    "floor": null,
-   "lead": 1.35,
+   "lead": 1.04,
    "models": {
     "ecmwf_aifs025_single": 7.2,
-    "icon_seamless": 7.6,
-    "ukmo_seamless": 8.0
+    "icon_seamless": 7.5,
+    "ukmo_seamless": 7.7
    },
-   "move_pp": 3.9,
-   "mu": 8.12,
-   "sigma": 0.99
+   "move_pp": 4.0,
+   "mu": 8.02,
+   "sigma": 0.9
   },
-  "repriced_at": "2026-12-15T02:31:10.712281+00:00",
+  "repriced_at": "2026-12-15T10:01:30.707746+00:00",
   "resolved": false,
   "station": "klaipedos-ams"
  },
