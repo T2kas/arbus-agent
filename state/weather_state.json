@@ -29215,6 +29215,21 @@
   "resolved_price": 2.213,
   "resolved_source": "https://www.ena.lt/Naujiena/kdk-20261019/"
  },
+ "aadb27c4-c1e3-4475-a8b7-61522212a3a4": {
+  "checksum": "047f38957a44355acfdd4e7ffb22dc8f330784e75b5315197dc3cdff6bce920a",
+  "current_maximum": null,
+  "date": "2026-12-18",
+  "measurements": {},
+  "model_target": {
+   "2df196cf-92e3-4771-b26e-21fbda754f56": 31.0,
+   "495d911d-0a1c-4295-a561-c11da0739f25": 2.0,
+   "704cac4d-bab2-4d5a-b79d-0ccdb2add22f": 61.0,
+   "d16a81ff-7863-4ac6-8b54-4c3691245619": 6.0
+  },
+  "mt_v": 2,
+  "resolved": false,
+  "station": "klaipedos-ams"
+ },
  "ab8d9e9c-9817-4008-a0fe-df07c1421d64": {
   "checksum": "6d52ad76f41112af0f203025273517673330a4ae2ac129e66da40bd1ccf3d006",
   "current_maximum": 20.9,
@@ -34924,6 +34939,21 @@
   "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
   "station": "kauno-ams"
  },
+ "c618c35e-ec51-425a-9e78-9a2bf5877b27": {
+  "checksum": "9de8d03640eeec359a40a2fc606c494243ccc0be8d2dcd6ed657885b79adc847",
+  "current_maximum": null,
+  "date": "2026-12-18",
+  "measurements": {},
+  "model_target": {
+   "172d0886-93de-4053-9fbd-f847217642e8": 2.0,
+   "5e0fc316-cf2c-487c-8a9a-812127bed75a": 1.0,
+   "5f9b7e09-674f-45b3-b0e9-970c033e7138": 38.0,
+   "66b6b5a0-1aff-4d67-9ded-a885d3521e0b": 59.0
+  },
+  "mt_v": 2,
+  "resolved": false,
+  "station": "kauno-ams"
+ },
  "c748d37a-63ee-4709-902d-8f04cb644971": {
   "checksum": "78ceb559938153387f5a096561927467b6b10bf72ef1654badefc8e847909443",
   "current_maximum": 2.3,
@@ -35090,6 +35120,27 @@
   "resolved_via": "sports"
  },
  "c88e481c-5cfc-4420-8071-57548a902f98": {},
+ "c8eafaa5-afff-4f00-b997-4d2c52186609": {
+  "checksum": "bcf08607989fb6eba1bfdba5315346cc74a86988bdc83973b48f19ecc5955b4e",
+  "current_maximum": null,
+  "date": "2026-12-18",
+  "measurements": {},
+  "model_target": {
+   "120e1133-a102-4a29-87fa-eb7d5b68b1b6": 12.0,
+   "cc43328b-f76d-4518-9906-66bf1aea394a": 33.0,
+   "cf5b89ae-038b-40ee-9e06-317b18c34176": 3.0,
+   "fcf81a97-845a-4244-b8ac-ab0e2f933bd4": 52.0
+  },
+  "mt_v": 2,
+  "pending_target": {
+   "120e1133-a102-4a29-87fa-eb7d5b68b1b6": 0.99,
+   "cc43328b-f76d-4518-9906-66bf1aea394a": 70.67,
+   "cf5b89ae-038b-40ee-9e06-317b18c34176": 3.74,
+   "fcf81a97-845a-4244-b8ac-ab0e2f933bd4": 24.59
+  },
+  "resolved": false,
+  "station": "vilniaus-ams"
+ },
  "c97a904d-7a0d-42ba-a79e-fd3f102470ad": {
   "resolved": true,
   "resolved_at": "2026-11-06T09:50:45.792786+00:00",
