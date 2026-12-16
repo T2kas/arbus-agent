@@ -2878,10 +2878,10 @@
   "station": "vilniaus-ams"
  },
  "10e9301f-a8b5-4f34-8d3b-1355feeced4b": {
-  "checksum": "aea744404bcc0e382ae44716b1461dc7d7fc3edfc5315e05ca79d4df8c074ae6",
-  "current_maximum": -0.9,
+  "checksum": "b80a792a9ae2f70d7f263e0bd34ed62c489d7e88ff04b93f90774095189d0820",
+  "current_maximum": -0.6,
   "date": "2026-12-16",
-  "max_received_at": "2026-12-16T01:10:55.010834+00:00",
+  "max_received_at": "2026-12-16T02:11:00.575364+00:00",
   "measurements": {
    "2026-12-15 22:00:00": {
     "checksum": "4b7a5f61cb50bad66bf6df32a973e32789705dbfdb8af97dd4f04236d9b9a4b3",
@@ -2906,6 +2906,12 @@
     "received_at": "2026-12-16T01:10:55.010834+00:00",
     "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
     "temp": -0.9
+   },
+   "2026-12-16 02:00:00": {
+    "checksum": "b80a792a9ae2f70d7f263e0bd34ed62c489d7e88ff04b93f90774095189d0820",
+    "received_at": "2026-12-16T02:11:00.575364+00:00",
+    "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
+    "temp": -0.6
    }
   },
   "model_target": {
@@ -4977,10 +4983,10 @@
   "station": "klaipedos-ams"
  },
  "1acaa3f9-8fd8-4246-85b3-844d166567f0": {
-  "checksum": "5b56fb92b3da30f972cecae2ce7da288734fba8980d66e9a7c853a354d787c9f",
-  "current_maximum": 0.4,
+  "checksum": "7074eada9c3504767900e7e5ecf25cbde8ac73ceaa3feee9d9439d0d7e2c036e",
+  "current_maximum": 0.7,
   "date": "2026-12-16",
-  "max_received_at": "2026-12-16T01:10:55.010834+00:00",
+  "max_received_at": "2026-12-16T02:11:00.575364+00:00",
   "measurements": {
    "2026-12-15 22:00:00": {
     "checksum": "ad697dba2718dde9c4a4fe9331e7d9e9c1571d357990435bf4ea2b2cbbc687f3",
@@ -5005,6 +5011,12 @@
     "received_at": "2026-12-16T01:10:55.010834+00:00",
     "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
     "temp": 0.4
+   },
+   "2026-12-16 02:00:00": {
+    "checksum": "7074eada9c3504767900e7e5ecf25cbde8ac73ceaa3feee9d9439d0d7e2c036e",
+    "received_at": "2026-12-16T02:11:00.575364+00:00",
+    "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
+    "temp": 0.7
    }
   },
   "model_target": {
@@ -9724,7 +9736,7 @@
   "max_priced_on": "2026-12-15"
  },
  "369b718d-0e7a-41f4-b1bb-2bc66fe30ed8": {
-  "checksum": "5b56fb92b3da30f972cecae2ce7da288734fba8980d66e9a7c853a354d787c9f",
+  "checksum": "7074eada9c3504767900e7e5ecf25cbde8ac73ceaa3feee9d9439d0d7e2c036e",
   "current_maximum": null,
   "date": "2026-12-17",
   "measurements": {},
@@ -17329,7 +17341,7 @@
   "station": "kauno-ams"
  },
  "70577f92-bbaf-48b2-92ca-b80836c48708": {
-  "checksum": "0fb7df39d4d9dd495e26db80f2234a40f068bdd4c18c1bf64493432943985f86",
+  "checksum": "4ae60b0f11523e89ef656111f78930ded8149b6cbfcf5b59939f037478a44a34",
   "current_maximum": null,
   "date": "2026-12-17",
   "measurements": {},
@@ -35574,7 +35586,7 @@
   "station": "vilniaus-ams"
  },
  "cc9d90bd-22d2-466b-9d24-8fc847e6ea69": {
-  "checksum": "0fb7df39d4d9dd495e26db80f2234a40f068bdd4c18c1bf64493432943985f86",
+  "checksum": "4ae60b0f11523e89ef656111f78930ded8149b6cbfcf5b59939f037478a44a34",
   "current_maximum": 5.7,
   "date": "2026-12-16",
   "max_received_at": "2026-12-16T01:10:55.010834+00:00",
@@ -35602,6 +35614,12 @@
     "received_at": "2026-12-16T01:10:55.010834+00:00",
     "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
     "temp": 5.7
+   },
+   "2026-12-16 02:00:00": {
+    "checksum": "4ae60b0f11523e89ef656111f78930ded8149b6cbfcf5b59939f037478a44a34",
+    "received_at": "2026-12-16T02:11:00.575364+00:00",
+    "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
+    "temp": 5.5
    }
   },
   "model_target": {
@@ -37858,7 +37876,7 @@
   "resolved_source": "https://www.ena.lt/Naujiena/kdk-20261006/"
  },
  "d73a3926-4f64-4933-a201-5cdf1a2b157c": {
-  "checksum": "aea744404bcc0e382ae44716b1461dc7d7fc3edfc5315e05ca79d4df8c074ae6",
+  "checksum": "b80a792a9ae2f70d7f263e0bd34ed62c489d7e88ff04b93f90774095189d0820",
   "current_maximum": null,
   "date": "2026-12-17",
   "measurements": {},
