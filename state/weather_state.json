@@ -1334,31 +1334,25 @@
   "date": "2026-12-19",
   "measurements": {},
   "model_target": {
-   "39b08f71-8eab-4908-a26b-b99da547ade5": 67.64,
-   "8a927afb-d70e-4ee2-8491-bb41a19ca6d8": 9.37,
-   "9e98f6a2-151a-4e5c-8071-344fa4b97be7": 0.99,
-   "fc5c472b-a80c-4abd-85d2-eb35a189023b": 22.0
-  },
-  "mt_v": 2,
-  "pending_target": {
    "39b08f71-8eab-4908-a26b-b99da547ade5": 60.3,
    "8a927afb-d70e-4ee2-8491-bb41a19ca6d8": 9.51,
    "9e98f6a2-151a-4e5c-8071-344fa4b97be7": 0.99,
-   "fc5c472b-a80c-4abd-85d2-eb35a189023b": 29.2
+   "fc5c472b-a80c-4abd-85d2-eb35a189023b": 29.19
   },
+  "mt_v": 2,
   "reprice": {
    "floor": null,
-   "lead": 1.78,
+   "lead": 1.57,
    "models": {
-    "ecmwf_aifs025_single": 2.6,
+    "ecmwf_aifs025_single": 2.7,
     "icon_seamless": 2.4,
-    "ukmo_seamless": 4.0
+    "ukmo_seamless": 4.4
    },
-   "move_pp": 23.6,
-   "mu": 3.21,
-   "sigma": 0.96
+   "move_pp": 7.3,
+   "mu": 3.36,
+   "sigma": 1.09
   },
-  "repriced_at": "2026-12-17T16:10:56.946369+00:00",
+  "repriced_at": "2026-12-17T21:15:59.227060+00:00",
   "resolved": false,
   "station": "vilniaus-ams"
  },
@@ -8749,17 +8743,24 @@
   "measurements": {},
   "model_target": {
    "138c2c86-c60f-412e-8b53-f2db642e1ce5": 1.0,
-   "2301e05a-b12f-4a8f-89c1-f45fa66d7a3b": 7.0,
-   "919ff22d-6b1f-4b0b-9422-df48139c46d8": 57.0,
-   "dfb24096-d5c1-484c-99f1-478122221747": 35.0
+   "2301e05a-b12f-4a8f-89c1-f45fa66d7a3b": 5.47,
+   "919ff22d-6b1f-4b0b-9422-df48139c46d8": 59.33,
+   "dfb24096-d5c1-484c-99f1-478122221747": 34.2
   },
   "mt_v": 2,
-  "pending_target": {
-   "138c2c86-c60f-412e-8b53-f2db642e1ce5": 1.0,
-   "2301e05a-b12f-4a8f-89c1-f45fa66d7a3b": 5.48,
-   "919ff22d-6b1f-4b0b-9422-df48139c46d8": 59.32,
-   "dfb24096-d5c1-484c-99f1-478122221747": 34.21
+  "reprice": {
+   "floor": null,
+   "lead": 1.57,
+   "models": {
+    "ecmwf_aifs025_single": 4.7,
+    "icon_seamless": 5.0,
+    "ukmo_seamless": 5.5
+   },
+   "move_pp": 2.3,
+   "mu": 5.56,
+   "sigma": 1.01
   },
+  "repriced_at": "2026-12-17T21:15:59.227060+00:00",
   "resolved": false,
   "station": "klaipedos-ams"
  },
