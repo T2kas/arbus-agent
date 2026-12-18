@@ -29648,29 +29648,23 @@
    }
   },
   "model_target": {
-   "2df196cf-92e3-4771-b26e-21fbda754f56": 7.89,
-   "495d911d-0a1c-4295-a561-c11da0739f25": 0.99,
-   "704cac4d-bab2-4d5a-b79d-0ccdb2add22f": 74.37,
-   "d16a81ff-7863-4ac6-8b54-4c3691245619": 16.75
+   "704cac4d-bab2-4d5a-b79d-0ccdb2add22f": 79.03,
+   "d16a81ff-7863-4ac6-8b54-4c3691245619": 20.97
   },
   "mt_v": 2,
-  "pending_target": {
-   "704cac4d-bab2-4d5a-b79d-0ccdb2add22f": 79.01,
-   "d16a81ff-7863-4ac6-8b54-4c3691245619": 20.99
-  },
   "reprice": {
-   "floor": null,
-   "lead": 0.7,
+   "floor": 6.0,
+   "lead": 0.46,
    "models": {
-    "ecmwf_aifs025_single": 6.6,
-    "icon_seamless": 6.7,
-    "ukmo_seamless": 6.3
+    "ecmwf_aifs025_single": 6.7,
+    "icon_seamless": 6.8,
+    "ukmo_seamless": 6.4
    },
-   "move_pp": 2.7,
-   "mu": 7.14,
-   "sigma": 0.85
+   "move_pp": 2.6,
+   "mu": 7.26,
+   "sigma": 0.81
   },
-  "repriced_at": "2026-12-17T18:05:42.946803+00:00",
+  "repriced_at": "2026-12-18T00:01:43.515668+00:00",
   "resolved": false,
   "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
   "station": "klaipedos-ams"
@@ -35409,27 +35403,23 @@
    }
   },
   "model_target": {
-   "172d0886-93de-4053-9fbd-f847217642e8": 7.4,
-   "66b6b5a0-1aff-4d67-9ded-a885d3521e0b": 92.6
+   "172d0886-93de-4053-9fbd-f847217642e8": 11.33,
+   "66b6b5a0-1aff-4d67-9ded-a885d3521e0b": 88.67
   },
   "mt_v": 2,
-  "pending_target": {
-   "172d0886-93de-4053-9fbd-f847217642e8": 11.38,
-   "66b6b5a0-1aff-4d67-9ded-a885d3521e0b": 88.62
-  },
   "reprice": {
    "floor": 3.9,
-   "lead": 0.53,
+   "lead": 0.46,
    "models": {
-    "ecmwf_aifs025_single": 3.9,
+    "ecmwf_aifs025_single": 4.2,
     "icon_seamless": 3.5,
     "ukmo_seamless": 3.6
    },
-   "move_pp": 3.1,
-   "mu": 3.93,
-   "sigma": 0.58
+   "move_pp": 3.9,
+   "mu": 4.08,
+   "sigma": 0.59
   },
-  "repriced_at": "2026-12-17T22:20:47.603496+00:00",
+  "repriced_at": "2026-12-18T00:01:43.515668+00:00",
   "resolved": false,
   "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
   "station": "kauno-ams"
