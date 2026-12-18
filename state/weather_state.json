@@ -1334,31 +1334,25 @@
   "date": "2026-12-19",
   "measurements": {},
   "model_target": {
-   "39b08f71-8eab-4908-a26b-b99da547ade5": 63.25,
-   "8a927afb-d70e-4ee2-8491-bb41a19ca6d8": 3.04,
-   "9e98f6a2-151a-4e5c-8071-344fa4b97be7": 0.99,
-   "fc5c472b-a80c-4abd-85d2-eb35a189023b": 32.72
-  },
-  "mt_v": 2,
-  "pending_target": {
    "39b08f71-8eab-4908-a26b-b99da547ade5": 66.17,
    "8a927afb-d70e-4ee2-8491-bb41a19ca6d8": 3.46,
    "9e98f6a2-151a-4e5c-8071-344fa4b97be7": 0.99,
    "fc5c472b-a80c-4abd-85d2-eb35a189023b": 29.38
   },
+  "mt_v": 2,
   "reprice": {
    "floor": null,
-   "lead": 1.06,
+   "lead": 0.96,
    "models": {
-    "ecmwf_aifs025_single": 3.2,
-    "icon_seamless": 2.6,
+    "ecmwf_aifs025_single": 3.0,
+    "icon_seamless": 2.7,
     "ukmo_seamless": 4.1
    },
-   "move_pp": 2.0,
-   "mu": 3.57,
-   "sigma": 0.87
+   "move_pp": 3.3,
+   "mu": 3.5,
+   "sigma": 0.85
   },
-  "repriced_at": "2026-12-18T09:35:48.450155+00:00",
+  "repriced_at": "2026-12-18T11:51:06.920805+00:00",
   "resolved": false,
   "station": "vilniaus-ams"
  },
@@ -8741,7 +8735,14 @@
   "resolved_score": "Vilniaus „Rytas“ 96:79 Jonavos „Hipocredit“",
   "resolved_via": "sports"
  },
- "31ceb157-cb0d-4a71-9532-01f670ecfb66": {},
+ "31ceb157-cb0d-4a71-9532-01f670ecfb66": {
+  "resolved": true,
+  "resolved_at": "2026-12-18T11:51:06.920805+00:00",
+  "resolved_label": "Last Christmas – „Wham!“",
+  "resolved_option_id": "ebac429c-93be-4a55-910b-a208c2e4c2d0",
+  "resolved_via": "music",
+  "resolved_winner": "Last Christmas – Wham!"
+ },
  "320b56c6-13c7-4752-8660-202bbbf4870c": {
   "checksum": "64008fc443a8f7ee553730f6da59d34b0f87e293ac4d64b212ce5295adedeb9a",
   "current_maximum": null,
@@ -24499,31 +24500,25 @@
   "date": "2026-12-19",
   "measurements": {},
   "model_target": {
-   "26c7181b-bd86-4c10-818a-69e780c80149": 21.89,
+   "26c7181b-bd86-4c10-818a-69e780c80149": 26.15,
    "31d0d769-e4be-4793-adf0-c370ef816b79": 0.99,
-   "8bc86353-d58a-419f-8dc6-63b63bec1216": 5.78,
-   "df9e91e8-b6be-4225-8e7d-4910dbab45da": 71.33
+   "8bc86353-d58a-419f-8dc6-63b63bec1216": 4.09,
+   "df9e91e8-b6be-4225-8e7d-4910dbab45da": 68.77
   },
   "mt_v": 2,
-  "pending_target": {
-   "26c7181b-bd86-4c10-818a-69e780c80149": 26.16,
-   "31d0d769-e4be-4793-adf0-c370ef816b79": 0.99,
-   "8bc86353-d58a-419f-8dc6-63b63bec1216": 4.1,
-   "df9e91e8-b6be-4225-8e7d-4910dbab45da": 68.74
-  },
   "reprice": {
    "floor": null,
-   "lead": 1.21,
+   "lead": 0.96,
    "models": {
-    "ecmwf_aifs025_single": 4.3,
+    "ecmwf_aifs025_single": 4.0,
     "icon_seamless": 3.7,
-    "ukmo_seamless": 5.3
+    "ukmo_seamless": 5.4
    },
-   "move_pp": 4.1,
-   "mu": 4.61,
-   "sigma": 0.86
+   "move_pp": 4.3,
+   "mu": 4.48,
+   "sigma": 0.85
   },
-  "repriced_at": "2026-12-18T06:01:24.015836+00:00",
+  "repriced_at": "2026-12-18T11:51:06.920805+00:00",
   "resolved": false,
   "station": "kauno-ams"
  },
