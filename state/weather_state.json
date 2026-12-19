@@ -1415,29 +1415,24 @@
    }
   },
   "model_target": {
-   "39b08f71-8eab-4908-a26b-b99da547ade5": 85.41,
-   "8a927afb-d70e-4ee2-8491-bb41a19ca6d8": 2.74,
-   "fc5c472b-a80c-4abd-85d2-eb35a189023b": 11.85
-  },
-  "mt_v": 2,
-  "pending_target": {
    "39b08f71-8eab-4908-a26b-b99da547ade5": 83.74,
    "8a927afb-d70e-4ee2-8491-bb41a19ca6d8": 1.45,
    "fc5c472b-a80c-4abd-85d2-eb35a189023b": 14.81
   },
+  "mt_v": 2,
   "reprice": {
-   "floor": 1.3,
-   "lead": 0.34,
+   "floor": 1.6,
+   "lead": 0.2,
    "models": {
-    "ecmwf_aifs025_single": 2.9,
+    "ecmwf_aifs025_single": 3.1,
     "icon_seamless": 2.4,
     "ukmo_seamless": 3.5
    },
-   "move_pp": 7.9,
-   "mu": 3.18,
-   "sigma": 0.65
+   "move_pp": 3.0,
+   "mu": 3.28,
+   "sigma": 0.64
   },
-  "repriced_at": "2026-12-19T02:55:57.574484+00:00",
+  "repriced_at": "2026-12-19T06:05:47.600303+00:00",
   "resolved": false,
   "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
   "station": "vilniaus-ams"
@@ -24750,30 +24745,24 @@
    }
   },
   "model_target": {
-   "26c7181b-bd86-4c10-818a-69e780c80149": 23.47,
-   "31d0d769-e4be-4793-adf0-c370ef816b79": 0.99,
-   "8bc86353-d58a-419f-8dc6-63b63bec1216": 0.99,
-   "df9e91e8-b6be-4225-8e7d-4910dbab45da": 74.56
-  },
-  "mt_v": 2,
-  "pending_target": {
    "26c7181b-bd86-4c10-818a-69e780c80149": 32.65,
    "8bc86353-d58a-419f-8dc6-63b63bec1216": 0.99,
    "df9e91e8-b6be-4225-8e7d-4910dbab45da": 66.36
   },
+  "mt_v": 2,
   "reprice": {
-   "floor": 1.9,
-   "lead": 0.34,
+   "floor": 2.8,
+   "lead": 0.2,
    "models": {
-    "ecmwf_aifs025_single": 4.5,
+    "ecmwf_aifs025_single": 4.1,
     "icon_seamless": 3.4,
     "ukmo_seamless": 4.4
    },
-   "move_pp": 3.3,
-   "mu": 4.4,
-   "sigma": 0.63
+   "move_pp": 8.9,
+   "mu": 4.2,
+   "sigma": 0.58
   },
-  "repriced_at": "2026-12-19T02:50:51.312693+00:00",
+  "repriced_at": "2026-12-19T06:05:47.600303+00:00",
   "resolved": false,
   "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
   "station": "kauno-ams"
