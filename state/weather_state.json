@@ -3878,6 +3878,27 @@
   "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
   "station": "klaipedos-ams"
  },
+ "14b30966-0d9a-424b-b3e1-178ef9613e79": {
+  "checksum": "a36e0f5338d01f049d20049040b9693e3c869adf7d13b4d57847ff2c71d2c6b2",
+  "current_maximum": null,
+  "date": "2026-12-21",
+  "measurements": {},
+  "model_target": {
+   "3757f17d-9fd9-4106-83b3-974a5c38176f": 2.0,
+   "78d6fa0b-1a71-4f36-86d4-cf079085f542": 1.0,
+   "8e209c02-33fd-4315-b821-d858008134f2": 69.0,
+   "8f572fcd-b8c6-48c5-8f96-f0fef677b136": 28.0
+  },
+  "mt_v": 2,
+  "pending_target": {
+   "3757f17d-9fd9-4106-83b3-974a5c38176f": 7.18,
+   "78d6fa0b-1a71-4f36-86d4-cf079085f542": 1.84,
+   "8e209c02-33fd-4315-b821-d858008134f2": 55.08,
+   "8f572fcd-b8c6-48c5-8f96-f0fef677b136": 35.89
+  },
+  "resolved": false,
+  "station": "klaipedos-ams"
+ },
  "14f47f7a-b53d-41ea-b0f7-b557d4da2abf": {
   "checksum": "fcf86fff370df54e37caee17ae342cbf2ead2ac597546823b6f6598262c6fd23",
   "current_maximum": 17.9,
@@ -8731,6 +8752,27 @@
   "resolved_option_id": "37ffc34d-eb3c-4612-b36f-db3e648ecb83",
   "resolved_price": 1.861,
   "resolved_source": "https://www.ena.lt/Naujiena/kdk-20261110/"
+ },
+ "2fa7557f-8100-4bb5-bedf-ef02550f30bc": {
+  "checksum": "0d26b4d591613e99bdae639a1a4a66fc171467250bc1c06b2a8345e67623c79e",
+  "current_maximum": null,
+  "date": "2026-12-21",
+  "measurements": {},
+  "model_target": {
+   "085a1973-b495-4e75-9e1a-d8f273d86a21": 47.0,
+   "1ff76304-e8cf-48db-aed4-997a7fcdcea9": 5.0,
+   "7e96e501-eedf-4198-85d6-ed06cf078c72": 8.0,
+   "dfabd273-1d42-43ec-8ded-663ceab9278d": 40.0
+  },
+  "mt_v": 2,
+  "pending_target": {
+   "085a1973-b495-4e75-9e1a-d8f273d86a21": 68.92,
+   "1ff76304-e8cf-48db-aed4-997a7fcdcea9": 0.99,
+   "7e96e501-eedf-4198-85d6-ed06cf078c72": 29.1,
+   "dfabd273-1d42-43ec-8ded-663ceab9278d": 0.99
+  },
+  "resolved": false,
+  "station": "vilniaus-ams"
  },
  "2fbcabfc-fe91-4cbe-aff5-bcb91e0018e1": {
   "fuel_frozen": "2026-12-16T05:01:22.205895+00:00",
@@ -42252,6 +42294,27 @@
   "resolved_option_id": "e6b1b12e-14d4-4c68-9cd3-32413492bbd4",
   "resolved_score": "Sūduva 1:0 Žalgiris",
   "resolved_via": "sports"
+ },
+ "e5927d36-a707-4cb6-9f0a-31eb7b44e889": {
+  "checksum": "f9ffc8f7f60395c9aa6d38da8389f4ff37dfc76cfe5fe8f7d67ac2ab60f335be",
+  "current_maximum": null,
+  "date": "2026-12-21",
+  "measurements": {},
+  "model_target": {
+   "4e8d8267-6865-4c4e-a788-9eee8a64886b": 4.0,
+   "7c7d0890-92d1-455e-865c-266c578e7fb7": 36.0,
+   "d4e686e3-2b70-44f7-8e16-14a03f914f37": 10.0,
+   "f7d14f90-ed97-4e7d-b9ed-475d58e346e9": 50.0
+  },
+  "mt_v": 2,
+  "pending_target": {
+   "4e8d8267-6865-4c4e-a788-9eee8a64886b": 0.99,
+   "7c7d0890-92d1-455e-865c-266c578e7fb7": 8.53,
+   "d4e686e3-2b70-44f7-8e16-14a03f914f37": 20.37,
+   "f7d14f90-ed97-4e7d-b9ed-475d58e346e9": 70.11
+  },
+  "resolved": false,
+  "station": "kauno-ams"
  },
  "e5e0bc75-d743-43f8-b170-9ca960e34d80": {
   "checksum": "6b705ea02048bcc30ac853b689a9cb7119882e770f56a0880df00271bc1779f0",
