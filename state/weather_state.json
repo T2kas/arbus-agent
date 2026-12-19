@@ -7585,31 +7585,25 @@
   "date": "2026-12-20",
   "measurements": {},
   "model_target": {
-   "19e947f6-1e44-4f80-9535-dc3641ba5b0d": 4.01,
+   "19e947f6-1e44-4f80-9535-dc3641ba5b0d": 3.01,
    "4543415b-65e4-49cb-b8e3-773ca15f6a07": 0.99,
-   "ae3e9912-5c4d-4ede-a12e-d19f8bf75c44": 28.97,
-   "bda859f9-b7b3-4c94-a6b0-310a0d18eee9": 66.03
+   "ae3e9912-5c4d-4ede-a12e-d19f8bf75c44": 23.68,
+   "bda859f9-b7b3-4c94-a6b0-310a0d18eee9": 72.33
   },
   "mt_v": 2,
-  "pending_target": {
-   "19e947f6-1e44-4f80-9535-dc3641ba5b0d": 3.02,
-   "4543415b-65e4-49cb-b8e3-773ca15f6a07": 0.99,
-   "ae3e9912-5c4d-4ede-a12e-d19f8bf75c44": 23.7,
-   "bda859f9-b7b3-4c94-a6b0-310a0d18eee9": 72.29
-  },
   "reprice": {
    "floor": null,
-   "lead": 1.46,
+   "lead": 1.21,
    "models": {
-    "ecmwf_aifs025_single": 5.0,
+    "ecmwf_aifs025_single": 5.3,
     "icon_seamless": 4.8,
-    "ukmo_seamless": 6.1
+    "ukmo_seamless": 5.8
    },
-   "move_pp": 5.5,
-   "mu": 5.42,
-   "sigma": 0.87
+   "move_pp": 6.3,
+   "mu": 5.5,
+   "sigma": 0.77
   },
-  "repriced_at": "2026-12-18T23:50:55.499664+00:00",
+  "repriced_at": "2026-12-19T06:01:21.777825+00:00",
   "resolved": false,
   "station": "kauno-ams"
  },
@@ -15191,31 +15185,25 @@
   "date": "2026-12-20",
   "measurements": {},
   "model_target": {
-   "6a931b89-c5cb-4dad-939d-e05e50b4122a": 71.47,
-   "9f6c66d8-c1de-4baf-92ae-80bfa6306b78": 25.56,
-   "bf291d3b-5a42-4ef2-a642-a45083587d5e": 1.99,
+   "6a931b89-c5cb-4dad-939d-e05e50b4122a": 79.7,
+   "9f6c66d8-c1de-4baf-92ae-80bfa6306b78": 15.43,
+   "bf291d3b-5a42-4ef2-a642-a45083587d5e": 3.88,
    "eabec74e-e32c-439d-84c4-d36762612256": 0.99
   },
   "mt_v": 2,
-  "pending_target": {
-   "6a931b89-c5cb-4dad-939d-e05e50b4122a": 79.69,
-   "9f6c66d8-c1de-4baf-92ae-80bfa6306b78": 15.43,
-   "bf291d3b-5a42-4ef2-a642-a45083587d5e": 3.89,
-   "eabec74e-e32c-439d-84c4-d36762612256": 0.99
-  },
   "reprice": {
    "floor": null,
-   "lead": 1.28,
+   "lead": 1.21,
    "models": {
-    "ecmwf_aifs025_single": 4.0,
+    "ecmwf_aifs025_single": 4.5,
     "icon_seamless": 3.9,
     "ukmo_seamless": 4.8
    },
-   "move_pp": 4.0,
-   "mu": 4.43,
-   "sigma": 0.74
+   "move_pp": 10.1,
+   "mu": 4.68,
+   "sigma": 0.72
   },
-  "repriced_at": "2026-12-19T04:10:55.782153+00:00",
+  "repriced_at": "2026-12-19T06:01:21.777825+00:00",
   "resolved": false,
   "station": "vilniaus-ams"
  },
