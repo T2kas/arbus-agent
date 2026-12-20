@@ -363,29 +363,24 @@
    }
   },
   "model_target": {
-   "260f0556-bcba-47e2-98a2-ca3381447565": 1.0,
-   "a0863d55-df5b-4eac-8fdd-77cb35ee3e07": 39.04,
-   "cbda13b2-6305-44a6-89e6-78183b47b028": 59.96
-  },
-  "mt_v": 2,
-  "pending_target": {
    "260f0556-bcba-47e2-98a2-ca3381447565": 1.37,
    "a0863d55-df5b-4eac-8fdd-77cb35ee3e07": 34.76,
    "cbda13b2-6305-44a6-89e6-78183b47b028": 63.87
   },
+  "mt_v": 2,
   "reprice": {
    "floor": 4.9,
-   "lead": 0.28,
+   "lead": 0.19,
    "models": {
-    "ecmwf_aifs025_single": 5.6,
+    "ecmwf_aifs025_single": 5.8,
     "icon_seamless": 5.5,
     "ukmo_seamless": 5.3
    },
-   "move_pp": 3.3,
-   "mu": 6.09,
-   "sigma": 0.77
+   "move_pp": 4.3,
+   "mu": 6.19,
+   "sigma": 0.79
   },
-  "repriced_at": "2026-12-20T04:20:53.210413+00:00",
+  "repriced_at": "2026-12-20T06:31:10.725069+00:00",
   "resolved": false,
   "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
   "station": "klaipedos-ams"
@@ -7809,29 +7804,23 @@
   },
   "model_target": {
    "19e947f6-1e44-4f80-9535-dc3641ba5b0d": 0.99,
-   "4543415b-65e4-49cb-b8e3-773ca15f6a07": 0.99,
-   "ae3e9912-5c4d-4ede-a12e-d19f8bf75c44": 15.57,
-   "bda859f9-b7b3-4c94-a6b0-310a0d18eee9": 82.46
-  },
-  "mt_v": 2,
-  "pending_target": {
-   "19e947f6-1e44-4f80-9535-dc3641ba5b0d": 0.99,
    "ae3e9912-5c4d-4ede-a12e-d19f8bf75c44": 12.99,
    "bda859f9-b7b3-4c94-a6b0-310a0d18eee9": 86.02
   },
+  "mt_v": 2,
   "reprice": {
-   "floor": 2.3,
-   "lead": 0.45,
+   "floor": 3.2,
+   "lead": 0.19,
    "models": {
-    "ecmwf_aifs025_single": 5.5,
-    "icon_seamless": 5.0,
-    "ukmo_seamless": 5.3
+    "ecmwf_aifs025_single": 5.6,
+    "icon_seamless": 5.1,
+    "ukmo_seamless": 5.1
    },
-   "move_pp": 2.4,
-   "mu": 5.52,
-   "sigma": 0.57
+   "move_pp": 2.7,
+   "mu": 5.54,
+   "sigma": 0.53
   },
-  "repriced_at": "2026-12-20T00:10:55.151560+00:00",
+  "repriced_at": "2026-12-20T06:31:10.725069+00:00",
   "resolved": false,
   "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
   "station": "kauno-ams"
@@ -42590,6 +42579,12 @@
    "f7d14f90-ed97-4e7d-b9ed-475d58e346e9": 78.37
   },
   "mt_v": 2,
+  "pending_target": {
+   "4e8d8267-6865-4c4e-a788-9eee8a64886b": 0.99,
+   "7c7d0890-92d1-455e-865c-266c578e7fb7": 4.17,
+   "d4e686e3-2b70-44f7-8e16-14a03f914f37": 14.45,
+   "f7d14f90-ed97-4e7d-b9ed-475d58e346e9": 80.4
+  },
   "reprice": {
    "floor": null,
    "lead": 1.32,
