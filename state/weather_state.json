@@ -15620,29 +15620,24 @@
    }
   },
   "model_target": {
-   "6a931b89-c5cb-4dad-939d-e05e50b4122a": 82.57,
-   "9f6c66d8-c1de-4baf-92ae-80bfa6306b78": 16.44,
-   "bf291d3b-5a42-4ef2-a642-a45083587d5e": 0.99
-  },
-  "mt_v": 2,
-  "pending_target": {
    "6a931b89-c5cb-4dad-939d-e05e50b4122a": 77.72,
    "9f6c66d8-c1de-4baf-92ae-80bfa6306b78": 21.29,
    "bf291d3b-5a42-4ef2-a642-a45083587d5e": 0.99
   },
+  "mt_v": 2,
   "reprice": {
-   "floor": 2.2,
-   "lead": 0.19,
+   "floor": 2.8,
+   "lead": 0.04,
    "models": {
     "ecmwf_aifs025_single": 4.5,
-    "icon_seamless": 3.9,
-    "ukmo_seamless": 4.0
+    "icon_seamless": 3.6,
+    "ukmo_seamless": 4.1
    },
-   "move_pp": 6.6,
-   "mu": 4.46,
-   "sigma": 0.52
+   "move_pp": 4.8,
+   "mu": 4.41,
+   "sigma": 0.58
   },
-  "repriced_at": "2026-12-20T06:25:46.145388+00:00",
+  "repriced_at": "2026-12-20T10:01:23.621869+00:00",
   "resolved": false,
   "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
   "station": "vilniaus-ams"
@@ -28049,11 +28044,16 @@
    "benzinas": 1.699,
    "dyzelinas": 2.102
   },
-  "2026-12-16": {}
+  "2026-12-16": {},
+  "2026-12-17": {}
  },
  "_lea_missing": {
-  "benzinas": [],
-  "dyzelinas": []
+  "benzinas": [
+   "2026-12-16"
+  ],
+  "dyzelinas": [
+   "2026-12-16"
+  ]
  },
  "_lea_prices": {
   "benzinas": {
