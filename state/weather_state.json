@@ -3989,31 +3989,25 @@
   "date": "2026-12-21",
   "measurements": {},
   "model_target": {
-   "3757f17d-9fd9-4106-83b3-974a5c38176f": 2.69,
-   "78d6fa0b-1a71-4f36-86d4-cf079085f542": 4.67,
-   "8e209c02-33fd-4315-b821-d858008134f2": 42.32,
-   "8f572fcd-b8c6-48c5-8f96-f0fef677b136": 50.32
+   "3757f17d-9fd9-4106-83b3-974a5c38176f": 3.73,
+   "78d6fa0b-1a71-4f36-86d4-cf079085f542": 4.32,
+   "8e209c02-33fd-4315-b821-d858008134f2": 44.91,
+   "8f572fcd-b8c6-48c5-8f96-f0fef677b136": 47.04
   },
   "mt_v": 2,
-  "pending_target": {
-   "3757f17d-9fd9-4106-83b3-974a5c38176f": 3.73,
-   "78d6fa0b-1a71-4f36-86d4-cf079085f542": 4.33,
-   "8e209c02-33fd-4315-b821-d858008134f2": 44.91,
-   "8f572fcd-b8c6-48c5-8f96-f0fef677b136": 47.03
-  },
   "reprice": {
    "floor": null,
-   "lead": 1.04,
+   "lead": 0.96,
    "models": {
-    "ecmwf_aifs025_single": 7.2,
+    "ecmwf_aifs025_single": 7.0,
     "icon_seamless": 7.2,
     "ukmo_seamless": 8.4
    },
-   "move_pp": 4.6,
-   "mu": 8.09,
-   "sigma": 1.11
+   "move_pp": 3.3,
+   "mu": 7.99,
+   "sigma": 1.14
   },
-  "repriced_at": "2026-12-20T09:55:45.996437+00:00",
+  "repriced_at": "2026-12-20T11:50:47.765059+00:00",
   "resolved": false,
   "station": "klaipedos-ams"
  },
@@ -42675,30 +42669,24 @@
   "measurements": {},
   "model_target": {
    "4e8d8267-6865-4c4e-a788-9eee8a64886b": 0.99,
-   "7c7d0890-92d1-455e-865c-266c578e7fb7": 4.15,
-   "d4e686e3-2b70-44f7-8e16-14a03f914f37": 14.42,
-   "f7d14f90-ed97-4e7d-b9ed-475d58e346e9": 80.43
+   "7c7d0890-92d1-455e-865c-266c578e7fb7": 4.71,
+   "d4e686e3-2b70-44f7-8e16-14a03f914f37": 11.57,
+   "f7d14f90-ed97-4e7d-b9ed-475d58e346e9": 82.73
   },
   "mt_v": 2,
-  "pending_target": {
-   "4e8d8267-6865-4c4e-a788-9eee8a64886b": 0.99,
-   "7c7d0890-92d1-455e-865c-266c578e7fb7": 4.73,
-   "d4e686e3-2b70-44f7-8e16-14a03f914f37": 11.59,
-   "f7d14f90-ed97-4e7d-b9ed-475d58e346e9": 82.69
-  },
   "reprice": {
    "floor": null,
-   "lead": 1.18,
+   "lead": 0.96,
    "models": {
-    "ecmwf_aifs025_single": 7.9,
-    "icon_seamless": 8.0,
-    "ukmo_seamless": 8.2
+    "ecmwf_aifs025_single": 7.6,
+    "icon_seamless": 8.2,
+    "ukmo_seamless": 8.3
    },
-   "move_pp": 2.1,
-   "mu": 8.19,
-   "sigma": 0.72
+   "move_pp": 2.9,
+   "mu": 8.12,
+   "sigma": 0.7
   },
-  "repriced_at": "2026-12-20T06:35:53.290362+00:00",
+  "repriced_at": "2026-12-20T11:50:47.765059+00:00",
   "resolved": false,
   "station": "kauno-ams"
  },
