@@ -29755,6 +29755,21 @@
   "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
   "station": "kauno-ams"
  },
+ "a4fbcec3-a09b-4bd2-a1d8-7f01ab5e8658": {
+  "checksum": "20ebbe802f05b0ef2408b2a8f51e2aecd5b7d75fa19761146b6482ad1337e865",
+  "current_maximum": null,
+  "date": "2026-12-22",
+  "measurements": {},
+  "model_target": {
+   "434ec004-22a3-4b79-9918-208c8ceb6bde": 3.0,
+   "a1c65820-9e05-4d07-8990-f38ca81a4931": 1.0,
+   "b57c4a8f-0170-4bdb-a8af-b670a326585b": 59.0,
+   "dd5df7fe-c375-4f2c-989c-9440704af3e3": 37.0
+  },
+  "mt_v": 2,
+  "resolved": false,
+  "station": "vilniaus-ams"
+ },
  "a5c63419-560f-4535-a06a-f3d03e7e8121": {
   "checksum": "5d18873846cfe687416c07e00aff4faab51af51075e9bdf9742ee8b24c1b5716",
   "current_maximum": 19.9,
@@ -32428,6 +32443,21 @@
   "resolved_via": "decline",
   "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
   "station": "klaipedos-ams"
+ },
+ "b50908f2-bb0d-4b27-b661-a40b61709566": {
+  "checksum": "501229a4830017926236b8ee08ab898a864a27379ba584af7e9c84f09c947bbf",
+  "current_maximum": null,
+  "date": "2026-12-22",
+  "measurements": {},
+  "model_target": {
+   "1527c98f-4597-412e-a45b-e4e76d5d5f48": 63.0,
+   "561d82e3-81ac-4ab8-bd0b-81adb751e098": 1.0,
+   "8c7064ea-2834-4745-ac13-16b25c55994b": 33.0,
+   "91fd824c-c41b-4298-b54f-9e7eb4888ad2": 3.0
+  },
+  "mt_v": 2,
+  "resolved": false,
+  "station": "kauno-ams"
  },
  "b612cae0-d508-4033-b022-0309e7fb3258": {
   "resolved": true,
@@ -39923,6 +39953,21 @@
   "resolved_temp": 7.1,
   "resolved_via": "decline",
   "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
+  "station": "klaipedos-ams"
+ },
+ "d55e90ef-08cb-4149-8b7a-466b0957e5fb": {
+  "checksum": "231114a304a34a464031cd1a96c41813a2e3390dd69d07bf6547597ac01578d3",
+  "current_maximum": null,
+  "date": "2026-12-22",
+  "measurements": {},
+  "model_target": {
+   "1d825090-4cf8-431b-8b2b-959994cab542": 48.0,
+   "63569ad5-fa3d-4020-9805-a7254b22ac8b": 2.0,
+   "83ae9030-e124-4588-b56e-341039979904": 2.0,
+   "c5960580-f9e6-4143-a305-c6419b1b1aa7": 48.0
+  },
+  "mt_v": 2,
+  "resolved": false,
   "station": "klaipedos-ams"
  },
  "d5ba064d-74f0-47ab-8b3a-d36b78c95ba9": {
