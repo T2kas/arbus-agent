@@ -7636,6 +7636,21 @@
   "resolved_price": 1.945,
   "resolved_source": "https://www.ena.lt/Naujiena/kdk-20261023/"
  },
+ "231b2ed1-0cea-4c08-9913-bfd7f471ca06": {
+  "checksum": "28cc8becabb9d882b7e6a6c569ff4023a57071636334ff7f210c90258c3f22ed",
+  "current_maximum": null,
+  "date": "2026-12-23",
+  "measurements": {},
+  "model_target": {
+   "2c282e30-9b8d-4a76-b6e7-42c34affcf1c": 27.0,
+   "58a821d0-1ca8-4bfe-89b8-2dd228a4ba57": 1.0,
+   "ab335584-2f8d-4e88-bf82-91b5c635bca7": 70.0,
+   "e0de061b-540a-47a0-b5e7-e1ca9d58dc2a": 2.0
+  },
+  "mt_v": 2,
+  "resolved": false,
+  "station": "vilniaus-ams"
+ },
  "236fb3d7-c9b2-479e-9108-6f29b6316eb7": {
   "checksum": "4bd2ed34c10eb0e39cfd609cebc80c62d50555b7a755dae1fd559cd60656c6a3",
   "current_maximum": 12.1,
@@ -41108,6 +41123,21 @@
   "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
   "station": "vilniaus-ams"
  },
+ "db2e5a64-5eb7-4fb8-9f0e-1efab2522c20": {
+  "checksum": "f7b910eaafd8ece149ef1ca52dfc408cb378e9dc7ea59b1cf061406d5b7cbd32",
+  "current_maximum": null,
+  "date": "2026-12-23",
+  "measurements": {},
+  "model_target": {
+   "0d813237-bd48-42b7-8396-92f5dd0e14c5": 42.0,
+   "4d717925-941c-4a77-adef-3716709e9c0a": 2.0,
+   "703db44e-be5a-4503-a654-c32d86f8df72": 1.0,
+   "bffa8d15-c6d1-4be9-b0cb-60128ca51dc2": 55.0
+  },
+  "mt_v": 2,
+  "resolved": false,
+  "station": "kauno-ams"
+ },
  "dbaf9489-c5a2-4a7b-bfa8-031abc90a44c": {
   "fuel_alerted": true
  },
@@ -46701,6 +46731,21 @@
   "resolved_via": "decline",
   "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
   "station": "kauno-ams"
+ },
+ "f9504d29-6ed2-4181-8517-430dfa0d4d6d": {
+  "checksum": "0f8feeb34b75b1fbc79734b6af5657771858cebcaba08887caf137cbc37984e4",
+  "current_maximum": null,
+  "date": "2026-12-23",
+  "measurements": {},
+  "model_target": {
+   "1045d00c-0cc9-46fd-a9a2-961484f40305": 2.0,
+   "323013a6-401d-48bb-8b3a-945aae0a6a62": 51.0,
+   "49306c0d-4cba-487c-8c8a-ba30a7f3ac06": 45.0,
+   "92292c32-2a19-4317-baf0-76fac575ca82": 2.0
+  },
+  "mt_v": 2,
+  "resolved": false,
+  "station": "klaipedos-ams"
  },
  "f989f116-3d10-4e69-afe7-aa0d08be5106": {
   "checksum": "d3dba337fd9daeca47e4cef81b1532a08881fc3f75f05aa2a76951e9fb92856c",
