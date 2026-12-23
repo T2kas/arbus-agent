@@ -7811,36 +7811,30 @@
   "station": "vilniaus-ams"
  },
  "23504b42-41c9-4c4a-9a5d-2fcb304f9d43": {
-  "checksum": "900c2a1a641351dbd64eca3691913ad91087701e61ce1643f3ec1048aeed8468",
+  "checksum": "3f69ef90938ace2a9684a322ba34b6c90ab1aa6731b8860d1d5194bec7b71fa8",
   "current_maximum": null,
   "date": "2026-12-25",
   "measurements": {},
   "model_target": {
-   "36893e0b-5f8e-4fab-b53b-711d573c45b6": 3.31,
-   "58154cb3-95f3-442c-af77-1cdb95eb01ff": 29.56,
+   "36893e0b-5f8e-4fab-b53b-711d573c45b6": 4.69,
+   "58154cb3-95f3-442c-af77-1cdb95eb01ff": 24.91,
    "d147196f-a292-41e8-88a2-3f167c1e9696": 0.99,
-   "f8536e61-c0ff-4824-93e8-eb8f920a29bb": 66.13
+   "f8536e61-c0ff-4824-93e8-eb8f920a29bb": 69.4
   },
   "mt_v": 2,
-  "pending_target": {
-   "36893e0b-5f8e-4fab-b53b-711d573c45b6": 4.71,
-   "58154cb3-95f3-442c-af77-1cdb95eb01ff": 24.93,
-   "d147196f-a292-41e8-88a2-3f167c1e9696": 0.99,
-   "f8536e61-c0ff-4824-93e8-eb8f920a29bb": 69.37
-  },
   "reprice": {
    "floor": null,
-   "lead": 1.78,
+   "lead": 1.74,
    "models": {
     "ecmwf_aifs025_single": 4.3,
-    "icon_seamless": 4.2,
+    "icon_seamless": 4.7,
     "ukmo_seamless": 4.1
    },
-   "move_pp": 26.1,
-   "mu": 4.39,
-   "sigma": 0.85
+   "move_pp": 4.7,
+   "mu": 4.52,
+   "sigma": 0.86
   },
-  "repriced_at": "2026-12-23T16:10:57.869264+00:00",
+  "repriced_at": "2026-12-23T17:11:00.622385+00:00",
   "resolved": false,
   "station": "kauno-ams"
  },
@@ -10319,36 +10313,30 @@
   "station": "klaipedos-ams"
  },
  "340d3a9d-b5c7-479a-a5dc-cbd0bb67e679": {
-  "checksum": "1247c15e9567f0ff845accbe37e040b131f3d509d78f9435600344aea64aafc6",
+  "checksum": "94d4e80a487b2833006f767cee4422e63d86df750dbe48dba3dc39c6e72ff55e",
   "current_maximum": null,
   "date": "2026-12-25",
   "measurements": {},
   "model_target": {
-   "2b316452-93b0-4fbb-a4bd-7b63b6c380ac": 3.94,
-   "9851af02-684c-49d4-b9f8-8943b565751c": 81.02,
-   "d0873577-c2be-4012-b4d2-9c5d1f42ffea": 0.99,
-   "f8d4bfac-9795-4f27-8101-9f47df82be23": 14.05
-  },
-  "mt_v": 2,
-  "pending_target": {
    "2b316452-93b0-4fbb-a4bd-7b63b6c380ac": 3.97,
-   "9851af02-684c-49d4-b9f8-8943b565751c": 75.74,
+   "9851af02-684c-49d4-b9f8-8943b565751c": 75.75,
    "d0873577-c2be-4012-b4d2-9c5d1f42ffea": 0.99,
    "f8d4bfac-9795-4f27-8101-9f47df82be23": 19.3
   },
+  "mt_v": 2,
   "reprice": {
    "floor": null,
-   "lead": 1.78,
+   "lead": 1.74,
    "models": {
     "ecmwf_aifs025_single": 4.2,
-    "icon_seamless": 4.2,
+    "icon_seamless": 4.6,
     "ukmo_seamless": 3.6
    },
-   "move_pp": 34.1,
-   "mu": 4.19,
-   "sigma": 0.71
+   "move_pp": 5.3,
+   "mu": 4.29,
+   "sigma": 0.77
   },
-  "repriced_at": "2026-12-23T16:10:57.869264+00:00",
+  "repriced_at": "2026-12-23T17:11:00.622385+00:00",
   "resolved": false,
   "station": "vilniaus-ams"
  },
@@ -13184,36 +13172,30 @@
   "resolved_source": "https://www.ena.lt/Naujiena/kdk-20260925/"
  },
  "42a954db-a8cf-4023-8264-dc3dc2d4d93f": {
-  "checksum": "900c2a1a641351dbd64eca3691913ad91087701e61ce1643f3ec1048aeed8468",
+  "checksum": "3f69ef90938ace2a9684a322ba34b6c90ab1aa6731b8860d1d5194bec7b71fa8",
   "current_maximum": null,
   "date": "2026-12-24",
   "measurements": {},
   "model_target": {
-   "1c992ed6-6280-4452-9172-03c8179390e5": 19.52,
-   "4e58f4b6-9fc6-4556-abc7-6634204344fd": 1.31,
+   "1c992ed6-6280-4452-9172-03c8179390e5": 17.3,
+   "4e58f4b6-9fc6-4556-abc7-6634204344fd": 1.09,
    "b1fb7ed3-704c-4288-8bfa-690e9bdb89df": 0.99,
-   "db176039-09a5-4818-80fd-81769018d41a": 78.18
+   "db176039-09a5-4818-80fd-81769018d41a": 80.62
   },
   "mt_v": 2,
-  "pending_target": {
-   "1c992ed6-6280-4452-9172-03c8179390e5": 17.33,
-   "4e58f4b6-9fc6-4556-abc7-6634204344fd": 1.1,
-   "b1fb7ed3-704c-4288-8bfa-690e9bdb89df": 0.99,
-   "db176039-09a5-4818-80fd-81769018d41a": 80.58
-  },
   "reprice": {
    "floor": null,
-   "lead": 0.89,
+   "lead": 0.74,
    "models": {
     "ecmwf_aifs025_single": 4.3,
-    "icon_seamless": 4.2,
-    "ukmo_seamless": 4.1
+    "icon_seamless": 4.0,
+    "ukmo_seamless": 4.2
    },
-   "move_pp": 2.1,
-   "mu": 4.39,
-   "sigma": 0.65
+   "move_pp": 2.4,
+   "mu": 4.37,
+   "sigma": 0.62
   },
-  "repriced_at": "2026-12-23T13:31:16.247858+00:00",
+  "repriced_at": "2026-12-23T17:11:00.622385+00:00",
   "resolved": false,
   "station": "kauno-ams"
  },
@@ -16766,7 +16748,7 @@
   "resolved_source": "https://www.ena.lt/Naujiena/kdk-20260924/"
  },
  "584c7155-d3d6-450c-a114-93b780c7b46d": {
-  "checksum": "9060ce4c4885e0fa8cf4fe11129af7ac18f300458e1eba939da7eda8acfed444",
+  "checksum": "60c91c7b50a8de4998f5f2c89077c03443eadb278337654a02e8f0c37531d18a",
   "current_maximum": null,
   "date": "2026-12-24",
   "measurements": {},
@@ -18758,7 +18740,7 @@
  },
  "688030ca-f9d6-4389-ad91-a9bf265059b5": {},
  "695beb91-d818-4bd0-a8c1-0ca997c51e74": {
-  "checksum": "1247c15e9567f0ff845accbe37e040b131f3d509d78f9435600344aea64aafc6",
+  "checksum": "94d4e80a487b2833006f767cee4422e63d86df750dbe48dba3dc39c6e72ff55e",
   "current_maximum": null,
   "date": "2026-12-24",
   "measurements": {},
@@ -23129,23 +23111,30 @@
   "station": "klaipedos-ams"
  },
  "85cd2aca-2b74-409c-b7b3-63a30d0c3b2f": {
-  "checksum": "9060ce4c4885e0fa8cf4fe11129af7ac18f300458e1eba939da7eda8acfed444",
+  "checksum": "60c91c7b50a8de4998f5f2c89077c03443eadb278337654a02e8f0c37531d18a",
   "current_maximum": null,
   "date": "2026-12-25",
   "measurements": {},
   "model_target": {
-   "13091939-e620-485c-bcc0-798f472da952": 3.0,
-   "8530a3a2-4b30-496f-8ea6-1dbbc161a20b": 3.0,
-   "98c41f77-e1b7-4b7c-b9f0-c79d4315e0ec": 47.0,
-   "db061682-c874-4cc7-98a5-38f1eb7abb6b": 47.0
-  },
-  "mt_v": 2,
-  "pending_target": {
-   "13091939-e620-485c-bcc0-798f472da952": 2.61,
+   "13091939-e620-485c-bcc0-798f472da952": 2.6,
    "8530a3a2-4b30-496f-8ea6-1dbbc161a20b": 1.83,
-   "98c41f77-e1b7-4b7c-b9f0-c79d4315e0ec": 45.23,
+   "98c41f77-e1b7-4b7c-b9f0-c79d4315e0ec": 45.24,
    "db061682-c874-4cc7-98a5-38f1eb7abb6b": 50.33
   },
+  "mt_v": 2,
+  "reprice": {
+   "floor": null,
+   "lead": 1.74,
+   "models": {
+    "ecmwf_aifs025_single": 4.7,
+    "icon_seamless": 4.1,
+    "ukmo_seamless": 4.5
+   },
+   "move_pp": 3.3,
+   "mu": 5.02,
+   "sigma": 0.99
+  },
+  "repriced_at": "2026-12-23T17:11:00.622385+00:00",
   "resolved": false,
   "station": "klaipedos-ams"
  },
@@ -41862,13 +41851,13 @@
   "station": "vilniaus-ams"
  },
  "db2e5a64-5eb7-4fb8-9f0e-1efab2522c20": {
-  "checksum": "900c2a1a641351dbd64eca3691913ad91087701e61ce1643f3ec1048aeed8468",
-  "current_maximum": 4.3,
+  "checksum": "3f69ef90938ace2a9684a322ba34b6c90ab1aa6731b8860d1d5194bec7b71fa8",
+  "current_maximum": 4.6,
   "date": "2026-12-23",
   "eliminated": [
    "703db44e-be5a-4503-a654-c32d86f8df72"
   ],
-  "max_received_at": "2026-12-23T16:10:57.869264+00:00",
+  "max_received_at": "2026-12-23T17:11:00.622385+00:00",
   "measurements": {
    "2026-12-22 22:00:00": {
     "checksum": "0c7301cd9b0066c4a0954f9b09e613caab497c0cc04f971e1aa3daebe8de5c7e",
@@ -41983,6 +41972,12 @@
     "received_at": "2026-12-23T16:10:57.869264+00:00",
     "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
     "temp": 4.3
+   },
+   "2026-12-23 17:00:00": {
+    "checksum": "3f69ef90938ace2a9684a322ba34b6c90ab1aa6731b8860d1d5194bec7b71fa8",
+    "received_at": "2026-12-23T17:11:00.622385+00:00",
+    "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
+    "temp": 4.6
    }
   },
   "model_target": {
@@ -47643,7 +47638,7 @@
   "station": "kauno-ams"
  },
  "f9504d29-6ed2-4181-8517-430dfa0d4d6d": {
-  "checksum": "9060ce4c4885e0fa8cf4fe11129af7ac18f300458e1eba939da7eda8acfed444",
+  "checksum": "60c91c7b50a8de4998f5f2c89077c03443eadb278337654a02e8f0c37531d18a",
   "current_maximum": 5.6,
   "date": "2026-12-23",
   "eliminated": [
@@ -47764,6 +47759,12 @@
     "received_at": "2026-12-23T16:10:57.869264+00:00",
     "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
     "temp": 5.1
+   },
+   "2026-12-23 17:00:00": {
+    "checksum": "60c91c7b50a8de4998f5f2c89077c03443eadb278337654a02e8f0c37531d18a",
+    "received_at": "2026-12-23T17:11:00.622385+00:00",
+    "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
+    "temp": 4.7
    }
   },
   "model_target": {
@@ -47785,7 +47786,17 @@
    "sigma": 0.79
   },
   "repriced_at": "2026-12-23T05:46:13.081560+00:00",
-  "resolved": false,
+  "resolved": true,
+  "resolved_at": "2026-12-23T17:11:00.622385+00:00",
+  "resolved_label": "4,0 iki 5,9 °C",
+  "resolved_option_id": "49306c0d-4cba-487c-8c8a-ba30a7f3ac06",
+  "resolved_peak_lt": "2026-12-23T14:00:00+02:00",
+  "resolved_sources": [
+   "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/2026-12-22",
+   "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/2026-12-23"
+  ],
+  "resolved_temp": 5.6,
+  "resolved_via": "decline",
   "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
   "station": "klaipedos-ams"
  },
