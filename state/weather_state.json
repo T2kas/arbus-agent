@@ -7811,7 +7811,7 @@
   "station": "vilniaus-ams"
  },
  "23504b42-41c9-4c4a-9a5d-2fcb304f9d43": {
-  "checksum": "1b21c79dfc7dece89cd85f6a4f9a8a12a07ed243af8224755a9f8ec759f54421",
+  "checksum": "4bb6f85f7e0d3147cfe63dfe48529aadd3f70a661fd03ed7e0f4c601f80f9e0f",
   "current_maximum": null,
   "date": "2026-12-25",
   "measurements": {},
@@ -10313,7 +10313,7 @@
   "station": "klaipedos-ams"
  },
  "340d3a9d-b5c7-479a-a5dc-cbd0bb67e679": {
-  "checksum": "673e8e814c229157ba5c598a3a5080945eb519d251d3238093895ab8b2f5532c",
+  "checksum": "53a59bff967a8c9338829cb8206609778a3bd96fb79e77a2f08a874202a0f8d9",
   "current_maximum": null,
   "date": "2026-12-25",
   "measurements": {},
@@ -10670,7 +10670,14 @@
   "resolved_price": 2.265,
   "resolved_source": "https://www.ena.lt/Naujiena/kdk-20261027/"
  },
- "354471c7-0db1-4620-a5ab-29840d4c4669": {},
+ "354471c7-0db1-4620-a5ab-29840d4c4669": {
+  "resolved": true,
+  "resolved_at": "2026-12-23T20:10:55.167096+00:00",
+  "resolved_label": "Valensijos „Valencia“",
+  "resolved_option_id": "00ff064c-ae4a-450d-a926-4e83a942c2d1",
+  "resolved_score": "Zalgiris Kaunas 89:96 Valencia Basket",
+  "resolved_via": "sports"
+ },
  "35673c42-e212-489d-9b0a-256985f46083": {},
  "35c106a4-f65b-42db-99a4-cabeb1e1d7d3": {
   "checksum": "7f83034406e1e5d6dd3e52c8690b08a72d9b90376fe69607becef736bc990847",
@@ -13172,7 +13179,7 @@
   "resolved_source": "https://www.ena.lt/Naujiena/kdk-20260925/"
  },
  "42a954db-a8cf-4023-8264-dc3dc2d4d93f": {
-  "checksum": "1b21c79dfc7dece89cd85f6a4f9a8a12a07ed243af8224755a9f8ec759f54421",
+  "checksum": "4bb6f85f7e0d3147cfe63dfe48529aadd3f70a661fd03ed7e0f4c601f80f9e0f",
   "current_maximum": null,
   "date": "2026-12-24",
   "measurements": {},
@@ -16748,7 +16755,7 @@
   "resolved_source": "https://www.ena.lt/Naujiena/kdk-20260924/"
  },
  "584c7155-d3d6-450c-a114-93b780c7b46d": {
-  "checksum": "971b4ad293cae583858fc7acdb2e29319336f76af33781552c24ba0f41e48989",
+  "checksum": "a96bace8ec54d063c6ef12a2951f162352500399f945fa71b2ebdb759c78f6da",
   "current_maximum": null,
   "date": "2026-12-24",
   "measurements": {},
@@ -18740,7 +18747,7 @@
  },
  "688030ca-f9d6-4389-ad91-a9bf265059b5": {},
  "695beb91-d818-4bd0-a8c1-0ca997c51e74": {
-  "checksum": "673e8e814c229157ba5c598a3a5080945eb519d251d3238093895ab8b2f5532c",
+  "checksum": "53a59bff967a8c9338829cb8206609778a3bd96fb79e77a2f08a874202a0f8d9",
   "current_maximum": null,
   "date": "2026-12-24",
   "measurements": {},
@@ -23111,7 +23118,7 @@
   "station": "klaipedos-ams"
  },
  "85cd2aca-2b74-409c-b7b3-63a30d0c3b2f": {
-  "checksum": "971b4ad293cae583858fc7acdb2e29319336f76af33781552c24ba0f41e48989",
+  "checksum": "a96bace8ec54d063c6ef12a2951f162352500399f945fa71b2ebdb759c78f6da",
   "current_maximum": null,
   "date": "2026-12-25",
   "measurements": {},
@@ -41851,7 +41858,7 @@
   "station": "vilniaus-ams"
  },
  "db2e5a64-5eb7-4fb8-9f0e-1efab2522c20": {
-  "checksum": "1b21c79dfc7dece89cd85f6a4f9a8a12a07ed243af8224755a9f8ec759f54421",
+  "checksum": "4bb6f85f7e0d3147cfe63dfe48529aadd3f70a661fd03ed7e0f4c601f80f9e0f",
   "current_maximum": 4.6,
   "date": "2026-12-23",
   "eliminated": [
@@ -41988,6 +41995,12 @@
    "2026-12-23 19:00:00": {
     "checksum": "1b21c79dfc7dece89cd85f6a4f9a8a12a07ed243af8224755a9f8ec759f54421",
     "received_at": "2026-12-23T19:10:57.515083+00:00",
+    "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
+    "temp": 4.6
+   },
+   "2026-12-23 20:00:00": {
+    "checksum": "4bb6f85f7e0d3147cfe63dfe48529aadd3f70a661fd03ed7e0f4c601f80f9e0f",
+    "received_at": "2026-12-23T20:10:55.167096+00:00",
     "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
     "temp": 4.6
    }
