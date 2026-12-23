@@ -7794,6 +7794,27 @@
   "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
   "station": "vilniaus-ams"
  },
+ "23504b42-41c9-4c4a-9a5d-2fcb304f9d43": {
+  "checksum": "483f6846e87e1f08ef2b80e83730eb7dbc06b0dcebb5d5d31262f51dceb6312c",
+  "current_maximum": null,
+  "date": "2026-12-25",
+  "measurements": {},
+  "model_target": {
+   "36893e0b-5f8e-4fab-b53b-711d573c45b6": 5.0,
+   "58154cb3-95f3-442c-af77-1cdb95eb01ff": 47.0,
+   "d147196f-a292-41e8-88a2-3f167c1e9696": 8.0,
+   "f8536e61-c0ff-4824-93e8-eb8f920a29bb": 40.0
+  },
+  "mt_v": 2,
+  "pending_target": {
+   "36893e0b-5f8e-4fab-b53b-711d573c45b6": 3.33,
+   "58154cb3-95f3-442c-af77-1cdb95eb01ff": 29.58,
+   "d147196f-a292-41e8-88a2-3f167c1e9696": 0.99,
+   "f8536e61-c0ff-4824-93e8-eb8f920a29bb": 66.1
+  },
+  "resolved": false,
+  "station": "kauno-ams"
+ },
  "236fb3d7-c9b2-479e-9108-6f29b6316eb7": {
   "checksum": "4bd2ed34c10eb0e39cfd609cebc80c62d50555b7a755dae1fd559cd60656c6a3",
   "current_maximum": 12.1,
@@ -10267,6 +10288,27 @@
   "resolved_via": "decline",
   "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
   "station": "klaipedos-ams"
+ },
+ "340d3a9d-b5c7-479a-a5dc-cbd0bb67e679": {
+  "checksum": "a0a4924f9c5e75de55aaab90f89611ab4f87508373edb1abaacc19a5b48af09f",
+  "current_maximum": null,
+  "date": "2026-12-25",
+  "measurements": {},
+  "model_target": {
+   "2b316452-93b0-4fbb-a4bd-7b63b6c380ac": 38.0,
+   "9851af02-684c-49d4-b9f8-8943b565751c": 49.0,
+   "d0873577-c2be-4012-b4d2-9c5d1f42ffea": 4.0,
+   "f8d4bfac-9795-4f27-8101-9f47df82be23": 9.0
+  },
+  "mt_v": 2,
+  "pending_target": {
+   "2b316452-93b0-4fbb-a4bd-7b63b6c380ac": 3.95,
+   "9851af02-684c-49d4-b9f8-8943b565751c": 81.01,
+   "d0873577-c2be-4012-b4d2-9c5d1f42ffea": 0.99,
+   "f8d4bfac-9795-4f27-8101-9f47df82be23": 14.05
+  },
+  "resolved": false,
+  "station": "vilniaus-ams"
  },
  "347e9dc4-4efe-43f6-8eb4-6f7a49b4d8cc": {
   "checksum": "8151430096c9b95b8b1b0e53f6f6b63c773bed762c63469ab7e9d9307eb6d124",
@@ -23036,6 +23078,21 @@
   "resolved_temp": 10.5,
   "resolved_via": "decline",
   "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
+  "station": "klaipedos-ams"
+ },
+ "85cd2aca-2b74-409c-b7b3-63a30d0c3b2f": {
+  "checksum": "ff47b2c156b175648075c2aa2a22fec8fc53a3ce924b6091f0fe7ccbb893e59b",
+  "current_maximum": null,
+  "date": "2026-12-25",
+  "measurements": {},
+  "model_target": {
+   "13091939-e620-485c-bcc0-798f472da952": 3.0,
+   "8530a3a2-4b30-496f-8ea6-1dbbc161a20b": 3.0,
+   "98c41f77-e1b7-4b7c-b9f0-c79d4315e0ec": 47.0,
+   "db061682-c874-4cc7-98a5-38f1eb7abb6b": 47.0
+  },
+  "mt_v": 2,
+  "resolved": false,
   "station": "klaipedos-ams"
  },
  "85e48ceb-9886-43c0-bcd3-80d806673cac": {
