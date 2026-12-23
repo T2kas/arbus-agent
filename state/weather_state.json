@@ -7653,7 +7653,7 @@
   "resolved_source": "https://www.ena.lt/Naujiena/kdk-20261023/"
  },
  "231b2ed1-0cea-4c08-9913-bfd7f471ca06": {
-  "checksum": "cada25bdd92a0c2518d16203cc0be17542d5ef205062df1f5fceb368932858e8",
+  "checksum": "dfa754bd5f2868c36022df6f8157ab9c767150812b5ce33c34db38967f74e72a",
   "current_maximum": 3.6,
   "date": "2026-12-23",
   "max_received_at": "2026-12-23T07:10:56.340768+00:00",
@@ -7715,6 +7715,12 @@
    "2026-12-23 07:00:00": {
     "checksum": "cada25bdd92a0c2518d16203cc0be17542d5ef205062df1f5fceb368932858e8",
     "received_at": "2026-12-23T07:10:56.340768+00:00",
+    "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
+    "temp": 3.6
+   },
+   "2026-12-23 08:00:00": {
+    "checksum": "dfa754bd5f2868c36022df6f8157ab9c767150812b5ce33c34db38967f74e72a",
+    "received_at": "2026-12-23T08:10:53.205010+00:00",
     "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
     "temp": 3.6
    }
@@ -13049,7 +13055,7 @@
   "resolved_source": "https://www.ena.lt/Naujiena/kdk-20260925/"
  },
  "42a954db-a8cf-4023-8264-dc3dc2d4d93f": {
-  "checksum": "63497154818cd589556ef9a9dd58f653b4d4843cf1abce9283ce735d4705856a",
+  "checksum": "8731f7ff511f76bd3072600ec8d4ec9481268a6acfe08152040363b27a56a854",
   "current_maximum": null,
   "date": "2026-12-24",
   "measurements": {},
@@ -16625,7 +16631,7 @@
   "resolved_source": "https://www.ena.lt/Naujiena/kdk-20260924/"
  },
  "584c7155-d3d6-450c-a114-93b780c7b46d": {
-  "checksum": "5367956bc92381a27df6ba7ddcaa8ed5aa6a3b92454e534bee1637ecddb346dd",
+  "checksum": "db64c4041ccae85b1f7adc35efd75e5cc0510fdf79cc68c16f25b9191986de16",
   "current_maximum": null,
   "date": "2026-12-24",
   "measurements": {},
@@ -18617,7 +18623,7 @@
  },
  "688030ca-f9d6-4389-ad91-a9bf265059b5": {},
  "695beb91-d818-4bd0-a8c1-0ca997c51e74": {
-  "checksum": "cada25bdd92a0c2518d16203cc0be17542d5ef205062df1f5fceb368932858e8",
+  "checksum": "dfa754bd5f2868c36022df6f8157ab9c767150812b5ce33c34db38967f74e72a",
   "current_maximum": null,
   "date": "2026-12-24",
   "measurements": {},
@@ -41704,13 +41710,13 @@
   "station": "vilniaus-ams"
  },
  "db2e5a64-5eb7-4fb8-9f0e-1efab2522c20": {
-  "checksum": "63497154818cd589556ef9a9dd58f653b4d4843cf1abce9283ce735d4705856a",
-  "current_maximum": 3.4,
+  "checksum": "8731f7ff511f76bd3072600ec8d4ec9481268a6acfe08152040363b27a56a854",
+  "current_maximum": 3.5,
   "date": "2026-12-23",
   "eliminated": [
    "703db44e-be5a-4503-a654-c32d86f8df72"
   ],
-  "max_received_at": "2026-12-22T22:10:51.111875+00:00",
+  "max_received_at": "2026-12-23T08:10:53.205010+00:00",
   "measurements": {
    "2026-12-22 22:00:00": {
     "checksum": "0c7301cd9b0066c4a0954f9b09e613caab497c0cc04f971e1aa3daebe8de5c7e",
@@ -41771,6 +41777,12 @@
     "received_at": "2026-12-23T07:10:56.340768+00:00",
     "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
     "temp": 3.3
+   },
+   "2026-12-23 08:00:00": {
+    "checksum": "8731f7ff511f76bd3072600ec8d4ec9481268a6acfe08152040363b27a56a854",
+    "received_at": "2026-12-23T08:10:53.205010+00:00",
+    "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
+    "temp": 3.5
    }
   },
   "model_target": {
@@ -47431,7 +47443,7 @@
   "station": "kauno-ams"
  },
  "f9504d29-6ed2-4181-8517-430dfa0d4d6d": {
-  "checksum": "5367956bc92381a27df6ba7ddcaa8ed5aa6a3b92454e534bee1637ecddb346dd",
+  "checksum": "db64c4041ccae85b1f7adc35efd75e5cc0510fdf79cc68c16f25b9191986de16",
   "current_maximum": 5.4,
   "date": "2026-12-23",
   "eliminated": [
@@ -47498,6 +47510,12 @@
     "received_at": "2026-12-23T07:10:56.340768+00:00",
     "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
     "temp": 4.9
+   },
+   "2026-12-23 08:00:00": {
+    "checksum": "db64c4041ccae85b1f7adc35efd75e5cc0510fdf79cc68c16f25b9191986de16",
+    "received_at": "2026-12-23T08:10:53.205010+00:00",
+    "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
+    "temp": 5.1
    }
   },
   "model_target": {
