@@ -15953,30 +15953,24 @@
    }
   },
   "model_target": {
-   "355aaf12-064d-47e7-820b-1473c7d706af": 25.84,
-   "bc251ef5-a383-4dc1-a5b6-a16a50bcb9d8": 3.4,
-   "f21b0042-5048-47e2-9933-ef6dc32b4a0a": 69.77,
+   "355aaf12-064d-47e7-820b-1473c7d706af": 37.26,
+   "f21b0042-5048-47e2-9933-ef6dc32b4a0a": 61.75,
    "f3d90d77-5683-4836-8163-8ad7d18325bb": 0.99
   },
   "mt_v": 2,
-  "pending_target": {
-   "355aaf12-064d-47e7-820b-1473c7d706af": 37.28,
-   "f21b0042-5048-47e2-9933-ef6dc32b4a0a": 61.73,
-   "f3d90d77-5683-4836-8163-8ad7d18325bb": 0.99
-  },
   "reprice": {
-   "floor": null,
-   "lead": 0.62,
+   "floor": 5.0,
+   "lead": 0.53,
    "models": {
     "ecmwf_aifs025_single": 4.9,
-    "icon_seamless": 5.1,
+    "icon_seamless": 5.2,
     "ukmo_seamless": 5.0
    },
-   "move_pp": 2.5,
-   "mu": 5.43,
+   "move_pp": 10.5,
+   "mu": 5.45,
    "sigma": 0.81
   },
-  "repriced_at": "2026-12-25T20:05:44.975162+00:00",
+  "repriced_at": "2026-12-25T22:20:49.865478+00:00",
   "resolved": false,
   "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
   "station": "klaipedos-ams"
