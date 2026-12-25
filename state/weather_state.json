@@ -10474,27 +10474,23 @@
    }
   },
   "model_target": {
-   "9851af02-684c-49d4-b9f8-8943b565751c": 66.2,
-   "f8d4bfac-9795-4f27-8101-9f47df82be23": 33.8
-  },
-  "mt_v": 2,
-  "pending_target": {
    "9851af02-684c-49d4-b9f8-8943b565751c": 50.52,
    "f8d4bfac-9795-4f27-8101-9f47df82be23": 49.48
   },
+  "mt_v": 2,
   "reprice": {
-   "floor": 4.3,
-   "lead": 0.11,
+   "floor": 4.6,
+   "lead": 0.07,
    "models": {
     "ecmwf_aifs025_single": 4.2,
     "icon_seamless": 4.9,
     "ukmo_seamless": 4.4
    },
-   "move_pp": 3.9,
+   "move_pp": 15.7,
    "mu": 4.55,
    "sigma": 0.54
   },
-  "repriced_at": "2026-12-25T08:21:03.228983+00:00",
+  "repriced_at": "2026-12-25T09:15:52.913257+00:00",
   "resolved": false,
   "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
   "station": "vilniaus-ams"
@@ -23833,29 +23829,24 @@
    }
   },
   "model_target": {
-   "13091939-e620-485c-bcc0-798f472da952": 3.19,
-   "98c41f77-e1b7-4b7c-b9f0-c79d4315e0ec": 17.26,
-   "db061682-c874-4cc7-98a5-38f1eb7abb6b": 79.54
-  },
-  "mt_v": 2,
-  "pending_target": {
    "13091939-e620-485c-bcc0-798f472da952": 3.29,
    "98c41f77-e1b7-4b7c-b9f0-c79d4315e0ec": 14.63,
    "db061682-c874-4cc7-98a5-38f1eb7abb6b": 82.08
   },
+  "mt_v": 2,
   "reprice": {
-   "floor": 4.5,
-   "lead": 0.11,
+   "floor": 4.6,
+   "lead": 0.07,
    "models": {
     "ecmwf_aifs025_single": 5.2,
     "icon_seamless": 4.8,
     "ukmo_seamless": 4.7
    },
-   "move_pp": 3.5,
+   "move_pp": 2.6,
    "mu": 5.43,
    "sigma": 0.8
   },
-  "repriced_at": "2026-12-25T08:15:55.267610+00:00",
+  "repriced_at": "2026-12-25T09:15:52.913257+00:00",
   "resolved": false,
   "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
   "station": "klaipedos-ams"
