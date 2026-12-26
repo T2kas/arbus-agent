@@ -15267,29 +15267,23 @@
   "model_target": {
    "342532aa-bb99-4f24-8377-ec33c9cd2d54": 0.98,
    "41b9f405-2061-43cb-850a-be3553aada51": 0.98,
-   "e0d671fc-c321-450f-a193-e39af22eefdb": 31.24,
-   "f6a05c08-a97a-4ed1-b969-468e035231b8": 66.79
-  },
-  "mt_v": 2,
-  "pending_target": {
-   "342532aa-bb99-4f24-8377-ec33c9cd2d54": 0.98,
-   "41b9f405-2061-43cb-850a-be3553aada51": 0.98,
-   "e0d671fc-c321-450f-a193-e39af22eefdb": 33.63,
+   "e0d671fc-c321-450f-a193-e39af22eefdb": 33.62,
    "f6a05c08-a97a-4ed1-b969-468e035231b8": 64.41
   },
+  "mt_v": 2,
   "reprice": {
    "floor": null,
-   "lead": 1.41,
+   "lead": 1.05,
    "models": {
     "ecmwf_aifs025_single": 1.4,
-    "icon_seamless": 1.5,
+    "icon_seamless": 1.7,
     "ukmo_seamless": 1.7
    },
-   "move_pp": 4.2,
-   "mu": 1.65,
-   "sigma": 0.64
+   "move_pp": 2.4,
+   "mu": 1.7,
+   "sigma": 0.62
   },
-  "repriced_at": "2026-12-26T01:16:01.863542+00:00",
+  "repriced_at": "2026-12-26T09:40:51.963500+00:00",
   "resolved": false,
   "station": "vilniaus-ams"
  },
@@ -16927,29 +16921,24 @@
    }
   },
   "model_target": {
-   "a732aded-0771-4348-9406-4890f14dc63b": 74.61,
-   "ca897db3-2746-4c82-8d6d-fee0455d2799": 0.99,
-   "e8e9fe35-3e09-460f-8d85-301231c77faa": 24.4
-  },
-  "mt_v": 2,
-  "pending_target": {
    "a732aded-0771-4348-9406-4890f14dc63b": 76.76,
    "ca897db3-2746-4c82-8d6d-fee0455d2799": 0.99,
    "e8e9fe35-3e09-460f-8d85-301231c77faa": 22.25
   },
+  "mt_v": 2,
   "reprice": {
    "floor": 3.6,
-   "lead": 0.07,
+   "lead": 0.05,
    "models": {
     "ecmwf_aifs025_single": 3.8,
-    "icon_seamless": 3.9,
+    "icon_seamless": 4.1,
     "ukmo_seamless": 4.3
    },
-   "move_pp": 7.7,
-   "mu": 4.13,
+   "move_pp": 2.2,
+   "mu": 4.18,
    "sigma": 0.52
   },
-  "repriced_at": "2026-12-26T09:15:58.595734+00:00",
+  "repriced_at": "2026-12-26T09:40:51.963500+00:00",
   "resolved": false,
   "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
   "station": "kauno-ams"
