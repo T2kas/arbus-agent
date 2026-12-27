@@ -482,7 +482,7 @@
   "resolved_via": "sports"
  },
  "0582898a-768f-47e7-afb2-0bbca9852bcb": {
-  "checksum": "7b9cc33311a43b85ba21629d9975959904cd6136501595da9b8e7dea8f43121b",
+  "checksum": "b0df36984ccb5486e161a3e3ffa521944fb26711da68ba3ec70102495882b6cd",
   "current_maximum": null,
   "date": "2026-12-28",
   "measurements": {},
@@ -14656,36 +14656,30 @@
   "station": "kauno-ams"
  },
  "475467dd-89e5-4098-9f53-3f553ebffcd4": {
-  "checksum": "12a69f0df33bfab918f242d35d0d4678a14bac03708cd90c83b69da9a9a0c17a",
+  "checksum": "0a167f49a252f03c1e9563bc33522fd05cb4d1e38edb49927150c16fd0621d0e",
   "current_maximum": null,
   "date": "2026-12-28",
   "measurements": {},
   "model_target": {
-   "1771f2df-e017-4a95-9396-64c22edd7a49": 50.0,
-   "32829a53-8e3e-4963-867a-7e71d54e85ab": 47.92,
-   "860645cf-9e94-470e-b498-8e13d1980294": 1.0,
-   "a64dac46-c0a1-4354-86b6-9c746697a4ed": 1.08
-  },
-  "mt_v": 2,
-  "pending_target": {
    "1771f2df-e017-4a95-9396-64c22edd7a49": 47.83,
    "32829a53-8e3e-4963-867a-7e71d54e85ab": 50.17,
    "860645cf-9e94-470e-b498-8e13d1980294": 1.0,
    "a64dac46-c0a1-4354-86b6-9c746697a4ed": 1.0
   },
+  "mt_v": 2,
   "reprice": {
    "floor": null,
-   "lead": 0.7,
+   "lead": 0.62,
    "models": {
     "ecmwf_aifs025_single": 5.3,
     "icon_seamless": 5.7,
-    "ukmo_seamless": 5.8
+    "ukmo_seamless": 5.6
    },
-   "move_pp": 3.3,
-   "mu": 5.97,
-   "sigma": 0.86
+   "move_pp": 2.2,
+   "mu": 5.92,
+   "sigma": 0.83
   },
-  "repriced_at": "2026-12-27T18:16:13.856725+00:00",
+  "repriced_at": "2026-12-27T20:10:50.377751+00:00",
   "resolved": false,
   "station": "klaipedos-ams"
  },
@@ -18003,7 +17997,7 @@
   "station": "kauno-ams"
  },
  "5c721d18-4574-400e-93e9-93aedac9c8cd": {
-  "checksum": "a72e8a9bf30a808d1f78fe3dce2e174b413a937a335db532160ec937c8b19a55",
+  "checksum": "33eb997c3e83d546ac2eaf161f18398ad6ae9182fe0d7e745638d7a3e91710c3",
   "current_maximum": null,
   "date": "2026-12-28",
   "measurements": {},
@@ -21812,7 +21806,7 @@
   "station": "vilniaus-ams"
  },
  "79a96622-12a1-41e7-a899-9dba581a9611": {
-  "checksum": "7b9cc33311a43b85ba21629d9975959904cd6136501595da9b8e7dea8f43121b",
+  "checksum": "b0df36984ccb5486e161a3e3ffa521944fb26711da68ba3ec70102495882b6cd",
   "current_maximum": null,
   "date": "2026-12-29",
   "measurements": {},
@@ -34266,7 +34260,7 @@
   "station": "kauno-ams"
  },
  "b00f7329-b701-4a07-bbc9-78953f8457f9": {
-  "checksum": "12a69f0df33bfab918f242d35d0d4678a14bac03708cd90c83b69da9a9a0c17a",
+  "checksum": "0a167f49a252f03c1e9563bc33522fd05cb4d1e38edb49927150c16fd0621d0e",
   "current_maximum": null,
   "date": "2026-12-29",
   "measurements": {},
@@ -40892,7 +40886,7 @@
  },
  "cf6e9a3b-df73-448b-a107-0ac27b507289": {},
  "cfb8243e-6a95-4784-9339-db381a609c36": {
-  "checksum": "a72e8a9bf30a808d1f78fe3dce2e174b413a937a335db532160ec937c8b19a55",
+  "checksum": "33eb997c3e83d546ac2eaf161f18398ad6ae9182fe0d7e745638d7a3e91710c3",
   "current_maximum": null,
   "date": "2026-12-29",
   "measurements": {},
