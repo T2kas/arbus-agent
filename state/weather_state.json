@@ -482,7 +482,7 @@
   "resolved_via": "sports"
  },
  "0582898a-768f-47e7-afb2-0bbca9852bcb": {
-  "checksum": "5964c16e740b9275396d925dc6f944bb6ca65a5d80979ca0ac4df4566a1eb6e7",
+  "checksum": "7b9cc33311a43b85ba21629d9975959904cd6136501595da9b8e7dea8f43121b",
   "current_maximum": null,
   "date": "2026-12-28",
   "measurements": {},
@@ -14650,7 +14650,7 @@
   "station": "kauno-ams"
  },
  "475467dd-89e5-4098-9f53-3f553ebffcd4": {
-  "checksum": "fda41495b31c3771a1ef693053f5eaea44492c5f661f19abddd6f75a8763b8c9",
+  "checksum": "12a69f0df33bfab918f242d35d0d4678a14bac03708cd90c83b69da9a9a0c17a",
   "current_maximum": null,
   "date": "2026-12-28",
   "measurements": {},
@@ -17991,7 +17991,7 @@
   "station": "kauno-ams"
  },
  "5c721d18-4574-400e-93e9-93aedac9c8cd": {
-  "checksum": "cf667a163de5d408991b4d8d02f709dc0529ddfe84719b67b6ac165356cb524e",
+  "checksum": "a72e8a9bf30a808d1f78fe3dce2e174b413a937a335db532160ec937c8b19a55",
   "current_maximum": null,
   "date": "2026-12-28",
   "measurements": {},
@@ -21800,7 +21800,7 @@
   "station": "vilniaus-ams"
  },
  "79a96622-12a1-41e7-a899-9dba581a9611": {
-  "checksum": "5964c16e740b9275396d925dc6f944bb6ca65a5d80979ca0ac4df4566a1eb6e7",
+  "checksum": "7b9cc33311a43b85ba21629d9975959904cd6136501595da9b8e7dea8f43121b",
   "current_maximum": null,
   "date": "2026-12-29",
   "measurements": {},
@@ -34247,7 +34247,7 @@
   "station": "kauno-ams"
  },
  "b00f7329-b701-4a07-bbc9-78953f8457f9": {
-  "checksum": "fda41495b31c3771a1ef693053f5eaea44492c5f661f19abddd6f75a8763b8c9",
+  "checksum": "12a69f0df33bfab918f242d35d0d4678a14bac03708cd90c83b69da9a9a0c17a",
   "current_maximum": null,
   "date": "2026-12-29",
   "measurements": {},
@@ -40873,7 +40873,7 @@
  },
  "cf6e9a3b-df73-448b-a107-0ac27b507289": {},
  "cfb8243e-6a95-4784-9339-db381a609c36": {
-  "checksum": "cf667a163de5d408991b4d8d02f709dc0529ddfe84719b67b6ac165356cb524e",
+  "checksum": "a72e8a9bf30a808d1f78fe3dce2e174b413a937a335db532160ec937c8b19a55",
   "current_maximum": null,
   "date": "2026-12-29",
   "measurements": {},
@@ -44852,7 +44852,7 @@
   "resolved_price": 1.913
  },
  "df8ad7b7-0d45-465b-b498-3b31e93335fa": {
-  "checksum": "fda41495b31c3771a1ef693053f5eaea44492c5f661f19abddd6f75a8763b8c9",
+  "checksum": "12a69f0df33bfab918f242d35d0d4678a14bac03708cd90c83b69da9a9a0c17a",
   "current_maximum": 6.2,
   "date": "2026-12-27",
   "eliminated": [
@@ -44985,6 +44985,12 @@
     "received_at": "2026-12-27T18:10:49.981167+00:00",
     "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
     "temp": 6.1
+   },
+   "2026-12-27 19:00:00": {
+    "checksum": "12a69f0df33bfab918f242d35d0d4678a14bac03708cd90c83b69da9a9a0c17a",
+    "received_at": "2026-12-27T19:10:49.198287+00:00",
+    "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
+    "temp": 5.9
    }
   },
   "model_target": {
@@ -45007,7 +45013,17 @@
    "sigma": 0.85
   },
   "repriced_at": "2026-12-27T04:45:54.016887+00:00",
-  "resolved": false,
+  "resolved": true,
+  "resolved_at": "2026-12-27T19:10:49.198287+00:00",
+  "resolved_label": "5,0 iki 6,9 °C",
+  "resolved_option_id": "cbc638f8-a8eb-4b8b-82b0-a773238e5996",
+  "resolved_peak_lt": "2026-12-27T19:00:00+02:00",
+  "resolved_sources": [
+   "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/2026-12-26",
+   "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/2026-12-27"
+  ],
+  "resolved_temp": 6.2,
+  "resolved_via": "decline",
   "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
   "station": "klaipedos-ams"
  },
