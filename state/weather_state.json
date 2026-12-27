@@ -40871,18 +40871,25 @@
   "date": "2026-12-29",
   "measurements": {},
   "model_target": {
-   "258ee4bc-013b-4d46-b86d-7248bc0f8eff": 36.0,
-   "87b2c535-72b3-4522-a629-f844ec975bce": 10.0,
-   "979bfeec-f0c7-4edb-b4d0-1398c684de1d": 4.0,
-   "aa613e30-a227-4f70-9511-55ae25569265": 50.0
-  },
-  "mt_v": 2,
-  "pending_target": {
    "258ee4bc-013b-4d46-b86d-7248bc0f8eff": 45.67,
    "87b2c535-72b3-4522-a629-f844ec975bce": 0.98,
    "979bfeec-f0c7-4edb-b4d0-1398c684de1d": 0.98,
    "aa613e30-a227-4f70-9511-55ae25569265": 52.36
   },
+  "mt_v": 2,
+  "reprice": {
+   "floor": null,
+   "lead": 1.78,
+   "models": {
+    "ecmwf_aifs025_single": 3.7,
+    "icon_seamless": 4.0,
+    "ukmo_seamless": 4.1
+   },
+   "move_pp": 9.7,
+   "mu": 4.01,
+   "sigma": 0.67
+  },
+  "repriced_at": "2026-12-27T16:15:53.633624+00:00",
   "resolved": false,
   "station": "vilniaus-ams"
  },
