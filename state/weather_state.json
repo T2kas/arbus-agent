@@ -2107,31 +2107,25 @@
   "date": "2026-12-30",
   "measurements": {},
   "model_target": {
-   "2841fc3a-e1b4-4419-9242-feb514423901": 1.0,
-   "50492cdf-9ab1-4789-9939-aa35fa5d732d": 11.17,
-   "961c6eac-31be-4279-9c10-b64684961bd0": 61.22,
-   "fc2659c1-f2e4-4b7f-8ce5-3ac269bc8967": 26.61
-  },
-  "mt_v": 2,
-  "pending_target": {
    "2841fc3a-e1b4-4419-9242-feb514423901": 0.99,
-   "50492cdf-9ab1-4789-9939-aa35fa5d732d": 6.23,
-   "961c6eac-31be-4279-9c10-b64684961bd0": 64.58,
+   "50492cdf-9ab1-4789-9939-aa35fa5d732d": 6.22,
+   "961c6eac-31be-4279-9c10-b64684961bd0": 64.59,
    "fc2659c1-f2e4-4b7f-8ce5-3ac269bc8967": 28.21
   },
+  "mt_v": 2,
   "reprice": {
    "floor": null,
-   "lead": 1.22,
+   "lead": 1.04,
    "models": {
     "ecmwf_aifs025_single": 6.3,
-    "icon_seamless": 5.0,
+    "icon_seamless": 5.5,
     "ukmo_seamless": 5.8
    },
-   "move_pp": 3.3,
-   "mu": 6.29,
-   "sigma": 1.1
+   "move_pp": 5.0,
+   "mu": 6.42,
+   "sigma": 0.96
   },
-  "repriced_at": "2026-12-29T05:45:58.541235+00:00",
+  "repriced_at": "2026-12-29T10:01:30.960025+00:00",
   "resolved": false,
   "station": "klaipedos-ams"
  },
@@ -27305,31 +27299,25 @@
   "date": "2026-12-30",
   "measurements": {},
   "model_target": {
-   "17dfb140-b023-43a7-9ab9-70857eecad69": 24.67,
-   "ce2572b7-4f1f-41d8-afe3-abfbf696ab57": 0.99,
-   "db99b50c-16db-4e21-86de-96e58b298ee7": 73.36,
-   "f93540c8-0129-47b3-90db-092807c2247e": 0.99
-  },
-  "mt_v": 2,
-  "pending_target": {
-   "17dfb140-b023-43a7-9ab9-70857eecad69": 20.13,
+   "17dfb140-b023-43a7-9ab9-70857eecad69": 20.12,
    "ce2572b7-4f1f-41d8-afe3-abfbf696ab57": 0.99,
    "db99b50c-16db-4e21-86de-96e58b298ee7": 77.89,
    "f93540c8-0129-47b3-90db-092807c2247e": 0.99
   },
+  "mt_v": 2,
   "reprice": {
    "floor": null,
-   "lead": 1.27,
+   "lead": 1.04,
    "models": {
     "ecmwf_aifs025_single": 4.4,
-    "icon_seamless": 4.0,
+    "icon_seamless": 4.3,
     "ukmo_seamless": 4.2
    },
-   "move_pp": 8.2,
-   "mu": 4.38,
-   "sigma": 0.64
+   "move_pp": 4.5,
+   "mu": 4.46,
+   "sigma": 0.61
   },
-  "repriced_at": "2026-12-29T04:35:57.196254+00:00",
+  "repriced_at": "2026-12-29T10:01:30.960025+00:00",
   "resolved": false,
   "station": "vilniaus-ams"
  },
@@ -30671,10 +30659,6 @@
   }
  },
  "_fuel_hist": {
-  "2026-09-21": {
-   "benzinas": 1.931,
-   "dyzelinas": 2.241
-  },
   "2026-09-22": {
    "benzinas": 2.021,
    "dyzelinas": 2.324
@@ -30924,6 +30908,10 @@
   "2026-12-28": {
    "benzinas": 1.641,
    "dyzelinas": 2.035
+  },
+  "2026-12-29": {
+   "benzinas": 1.685,
+   "dyzelinas": 2.08
   }
  },
  "_lea_missing": {
@@ -31004,7 +30992,8 @@
    "2026-12-10": 1.683,
    "2026-12-11": 1.671,
    "2026-12-14": 1.655,
-   "2026-12-15": 1.699
+   "2026-12-15": 1.699,
+   "2026-12-28": 1.641
   },
   "dyzelinas": {
    "2026-09-23": 2.297,
@@ -31065,7 +31054,8 @@
    "2026-12-10": 2.107,
    "2026-12-11": 2.094,
    "2026-12-14": 2.071,
-   "2026-12-15": 2.102
+   "2026-12-15": 2.102,
+   "2026-12-28": 2.035
   }
  },
  "_obs_max": {
@@ -32857,30 +32847,24 @@
   "measurements": {},
   "model_target": {
    "4c228320-17e6-4b8d-99e9-be12adb66d42": 0.99,
-   "76316e0f-5763-4af2-b746-83d838254ccc": 3.12,
-   "8584c511-6bf4-4d0d-9e9c-71ee92331b6e": 78.55,
-   "b997b93b-cf5c-44fb-b9eb-eaa390c2c40c": 17.34
+   "76316e0f-5763-4af2-b746-83d838254ccc": 2.18,
+   "8584c511-6bf4-4d0d-9e9c-71ee92331b6e": 77.28,
+   "b997b93b-cf5c-44fb-b9eb-eaa390c2c40c": 19.55
   },
   "mt_v": 2,
-  "pending_target": {
-   "4c228320-17e6-4b8d-99e9-be12adb66d42": 0.99,
-   "76316e0f-5763-4af2-b746-83d838254ccc": 2.19,
-   "8584c511-6bf4-4d0d-9e9c-71ee92331b6e": 77.24,
-   "b997b93b-cf5c-44fb-b9eb-eaa390c2c40c": 19.58
-  },
   "reprice": {
    "floor": null,
-   "lead": 1.06,
+   "lead": 1.04,
    "models": {
     "ecmwf_aifs025_single": 5.4,
-    "icon_seamless": 4.7,
+    "icon_seamless": 5.0,
     "ukmo_seamless": 4.9
    },
-   "move_pp": 2.1,
-   "mu": 5.28,
-   "sigma": 0.72
+   "move_pp": 2.2,
+   "mu": 5.36,
+   "sigma": 0.7
   },
-  "repriced_at": "2026-12-29T09:35:58.377830+00:00",
+  "repriced_at": "2026-12-29T10:01:30.960025+00:00",
   "resolved": false,
   "station": "kauno-ams"
  },
