@@ -2102,7 +2102,7 @@
   "resolved_via": "sports"
  },
  "0c325033-9dda-461d-88d1-6c80a2278556": {
-  "checksum": "d95116d89580f2901bfc6feb7ca76bd8571f1d8abbe9aa49e0b6a4293911d3ed",
+  "checksum": "dbd80e8294b268613cd7a78ff10636ea5258d8a3e3e0ac88a7eadc363c760fa4",
   "current_maximum": null,
   "date": "2026-12-30",
   "measurements": {},
@@ -22245,7 +22245,7 @@
   "station": "vilniaus-ams"
  },
  "79a96622-12a1-41e7-a899-9dba581a9611": {
-  "checksum": "451a0a226421d8f608bd57414122977d86817dc97565a0c184360ff07ad8d0be",
+  "checksum": "bad3defcf2c516a1fc0963446f2abc134c5d27568ec3a5836203fb4d35d20dfe",
   "current_maximum": 4.4,
   "date": "2026-12-29",
   "eliminated": [
@@ -22295,6 +22295,12 @@
     "received_at": "2026-12-29T04:10:52.846433+00:00",
     "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
     "temp": 3.6
+   },
+   "2026-12-29 05:00:00": {
+    "checksum": "bad3defcf2c516a1fc0963446f2abc134c5d27568ec3a5836203fb4d35d20dfe",
+    "received_at": "2026-12-29T05:10:54.944180+00:00",
+    "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
+    "temp": 3.7
    }
   },
   "model_target": {
@@ -27246,7 +27252,7 @@
   "station": "klaipedos-ams"
  },
  "8ad3efcb-8828-4bfe-8a99-6cc4ba77cc0b": {
-  "checksum": "2c2ebbed4f7f27cda2a7c37b9f30873d8a18e60bc0f8b385c46c6cb642b7750f",
+  "checksum": "64bf8b1c4207926236a6572f60d16059eb89b12c9299745db24fb98b3364cd03",
   "current_maximum": null,
   "date": "2026-12-30",
   "measurements": {},
@@ -32791,7 +32797,7 @@
   "station": "vilniaus-ams"
  },
  "a599dd5b-5830-4e86-9f4b-9de3b005a1e4": {
-  "checksum": "451a0a226421d8f608bd57414122977d86817dc97565a0c184360ff07ad8d0be",
+  "checksum": "bad3defcf2c516a1fc0963446f2abc134c5d27568ec3a5836203fb4d35d20dfe",
   "current_maximum": null,
   "date": "2026-12-30",
   "measurements": {},
@@ -34817,7 +34823,7 @@
   "station": "kauno-ams"
  },
  "b00f7329-b701-4a07-bbc9-78953f8457f9": {
-  "checksum": "d95116d89580f2901bfc6feb7ca76bd8571f1d8abbe9aa49e0b6a4293911d3ed",
+  "checksum": "dbd80e8294b268613cd7a78ff10636ea5258d8a3e3e0ac88a7eadc363c760fa4",
   "current_maximum": 6.6,
   "date": "2026-12-29",
   "eliminated": [
@@ -34867,6 +34873,12 @@
     "received_at": "2026-12-29T04:10:52.846433+00:00",
     "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
     "temp": 6.5
+   },
+   "2026-12-29 05:00:00": {
+    "checksum": "dbd80e8294b268613cd7a78ff10636ea5258d8a3e3e0ac88a7eadc363c760fa4",
+    "received_at": "2026-12-29T05:10:54.944180+00:00",
+    "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
+    "temp": 6.4
    }
   },
   "model_target": {
@@ -41490,13 +41502,13 @@
  },
  "cf6e9a3b-df73-448b-a107-0ac27b507289": {},
  "cfb8243e-6a95-4784-9339-db381a609c36": {
-  "checksum": "2c2ebbed4f7f27cda2a7c37b9f30873d8a18e60bc0f8b385c46c6cb642b7750f",
-  "current_maximum": 3.1,
+  "checksum": "64bf8b1c4207926236a6572f60d16059eb89b12c9299745db24fb98b3364cd03",
+  "current_maximum": 3.2,
   "date": "2026-12-29",
   "eliminated": [
    "979bfeec-f0c7-4edb-b4d0-1398c684de1d"
   ],
-  "max_received_at": "2026-12-29T04:10:52.846433+00:00",
+  "max_received_at": "2026-12-29T05:10:54.944180+00:00",
   "measurements": {
    "2026-12-28 22:00:00": {
     "checksum": "550bfed7e219ea7009a5cc3dfa610b3542afefcba4706ed6be2c5039fd351dab",
@@ -41539,6 +41551,12 @@
     "received_at": "2026-12-29T04:10:52.846433+00:00",
     "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
     "temp": 3.1
+   },
+   "2026-12-29 05:00:00": {
+    "checksum": "64bf8b1c4207926236a6572f60d16059eb89b12c9299745db24fb98b3364cd03",
+    "received_at": "2026-12-29T05:10:54.944180+00:00",
+    "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
+    "temp": 3.2
    }
   },
   "model_target": {
@@ -41547,6 +41565,11 @@
    "aa613e30-a227-4f70-9511-55ae25569265": 65.72
   },
   "mt_v": 2,
+  "pending_target": {
+   "258ee4bc-013b-4d46-b86d-7248bc0f8eff": 30.91,
+   "87b2c535-72b3-4522-a629-f844ec975bce": 0.99,
+   "aa613e30-a227-4f70-9511-55ae25569265": 68.1
+  },
   "reprice": {
    "floor": 2.0,
    "lead": 0.4,
