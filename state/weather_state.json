@@ -2102,7 +2102,7 @@
   "resolved_via": "sports"
  },
  "0c325033-9dda-461d-88d1-6c80a2278556": {
-  "checksum": "9807a7bcf204edfd9cef0e60fdd5723d2c36f63c33ac57550af674ed0897a0d8",
+  "checksum": "acc4e0c244af8d3d0b660557a28633fd6443887fe625b887b1bf031a5ceeae75",
   "current_maximum": null,
   "date": "2026-12-30",
   "measurements": {},
@@ -8306,44 +8306,58 @@
   "station": "vilniaus-ams"
  },
  "2381a7ab-0140-4952-b84b-7767a9e7b1c3": {
-  "checksum": "01fb3befd0605c787838a13e443f330016f95baac14fd65d826368a0e73f41f4",
+  "checksum": "d6e51d9c1198acf24a5310eab329a597eb9720f8c3f0792d1861e38c954649ee",
   "current_maximum": null,
   "date": "2026-12-31",
   "measurements": {},
   "model_target": {
-   "2219225f-9407-4ac9-af4b-524ee6ccd984": 8.0,
-   "491a7098-5aff-41a9-82e5-27f576f02ba4": 40.0,
-   "789e5ecb-3e9b-4ea1-b8e0-90a597a3ed95": 5.0,
-   "ee095579-9819-4f24-a9c0-6d51d1c315d0": 47.0
+   "2219225f-9407-4ac9-af4b-524ee6ccd984": 0.99,
+   "491a7098-5aff-41a9-82e5-27f576f02ba4": 74.99,
+   "789e5ecb-3e9b-4ea1-b8e0-90a597a3ed95": 11.0,
+   "ee095579-9819-4f24-a9c0-6d51d1c315d0": 13.02
   },
   "mt_v": 2,
-  "pending_target": {
-   "2219225f-9407-4ac9-af4b-524ee6ccd984": 0.99,
-   "491a7098-5aff-41a9-82e5-27f576f02ba4": 74.95,
-   "789e5ecb-3e9b-4ea1-b8e0-90a597a3ed95": 11.02,
-   "ee095579-9819-4f24-a9c0-6d51d1c315d0": 13.04
+  "reprice": {
+   "floor": null,
+   "lead": 1.78,
+   "models": {
+    "ecmwf_aifs025_single": 5.9,
+    "icon_seamless": 5.6,
+    "ukmo_seamless": 5.5
+   },
+   "move_pp": 35.0,
+   "mu": 5.91,
+   "sigma": 0.85
   },
+  "repriced_at": "2026-12-29T16:10:56.139669+00:00",
   "resolved": false,
   "station": "kauno-ams"
  },
  "23b9649c-7691-4742-985d-7f26231a3022": {
-  "checksum": "9807a7bcf204edfd9cef0e60fdd5723d2c36f63c33ac57550af674ed0897a0d8",
+  "checksum": "acc4e0c244af8d3d0b660557a28633fd6443887fe625b887b1bf031a5ceeae75",
   "current_maximum": null,
   "date": "2026-12-31",
   "measurements": {},
   "model_target": {
-   "29ac0362-2c6e-487b-a45b-32f251ae7052": 65.0,
-   "6dfac8e7-8b30-4917-91c5-005713143c9c": 1.0,
-   "7e37709f-5922-4e3e-aea6-6e53c2d6bcf1": 2.0,
-   "f8a79ea3-9f98-4733-97d9-54e1600c3206": 32.0
-  },
-  "mt_v": 2,
-  "pending_target": {
-   "29ac0362-2c6e-487b-a45b-32f251ae7052": 46.57,
+   "29ac0362-2c6e-487b-a45b-32f251ae7052": 46.58,
    "6dfac8e7-8b30-4917-91c5-005713143c9c": 3.05,
    "7e37709f-5922-4e3e-aea6-6e53c2d6bcf1": 2.86,
-   "f8a79ea3-9f98-4733-97d9-54e1600c3206": 47.51
+   "f8a79ea3-9f98-4733-97d9-54e1600c3206": 47.52
   },
+  "mt_v": 2,
+  "reprice": {
+   "floor": null,
+   "lead": 1.78,
+   "models": {
+    "ecmwf_aifs025_single": 6.8,
+    "icon_seamless": 5.9,
+    "ukmo_seamless": 6.6
+   },
+   "move_pp": 18.4,
+   "mu": 6.97,
+   "sigma": 1.06
+  },
+  "repriced_at": "2026-12-29T16:10:56.139669+00:00",
   "resolved": false,
   "station": "klaipedos-ams"
  },
@@ -22314,7 +22328,7 @@
   "station": "vilniaus-ams"
  },
  "79a96622-12a1-41e7-a899-9dba581a9611": {
-  "checksum": "01fb3befd0605c787838a13e443f330016f95baac14fd65d826368a0e73f41f4",
+  "checksum": "d6e51d9c1198acf24a5310eab329a597eb9720f8c3f0792d1861e38c954649ee",
   "current_maximum": 4.6,
   "date": "2026-12-29",
   "eliminated": [
@@ -22430,6 +22444,12 @@
     "received_at": "2026-12-29T15:10:59.188568+00:00",
     "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
     "temp": 4.5
+   },
+   "2026-12-29 16:00:00": {
+    "checksum": "d6e51d9c1198acf24a5310eab329a597eb9720f8c3f0792d1861e38c954649ee",
+    "received_at": "2026-12-29T16:10:56.139669+00:00",
+    "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
+    "temp": 4.3
    }
   },
   "model_target": {
@@ -27381,7 +27401,7 @@
   "station": "klaipedos-ams"
  },
  "8ad3efcb-8828-4bfe-8a99-6cc4ba77cc0b": {
-  "checksum": "9cb7b50eb1fc070a6b6f76676ffbce9b2c963bf02a3c5fbfa8f84ab81be9b28a",
+  "checksum": "3d7767528b9514108a5671e3f624837aea6ea57540a64a6976c005199a71545a",
   "current_maximum": null,
   "date": "2026-12-30",
   "measurements": {},
@@ -28091,23 +28111,30 @@
   "station": "kauno-ams"
  },
  "90ed5e1b-dd76-4fc1-aaa5-8815cf9b84a2": {
-  "checksum": "9cb7b50eb1fc070a6b6f76676ffbce9b2c963bf02a3c5fbfa8f84ab81be9b28a",
+  "checksum": "3d7767528b9514108a5671e3f624837aea6ea57540a64a6976c005199a71545a",
   "current_maximum": null,
   "date": "2026-12-31",
   "measurements": {},
   "model_target": {
-   "2524ec09-a749-4bf5-bf78-ee962be1d920": 3.0,
-   "7d4b4116-a7f2-4fd3-b8f7-b8e2cda2b67b": 52.0,
-   "933ab390-2277-4a46-bf5c-da135549c487": 12.0,
-   "c42a3831-ab71-4196-9f68-4ec8c51fde47": 33.0
+   "2524ec09-a749-4bf5-bf78-ee962be1d920": 0.99,
+   "7d4b4116-a7f2-4fd3-b8f7-b8e2cda2b67b": 85.15,
+   "933ab390-2277-4a46-bf5c-da135549c487": 9.5,
+   "c42a3831-ab71-4196-9f68-4ec8c51fde47": 4.36
   },
   "mt_v": 2,
-  "pending_target": {
-   "2524ec09-a749-4bf5-bf78-ee962be1d920": 0.99,
-   "7d4b4116-a7f2-4fd3-b8f7-b8e2cda2b67b": 85.14,
-   "933ab390-2277-4a46-bf5c-da135549c487": 9.51,
-   "c42a3831-ab71-4196-9f68-4ec8c51fde47": 4.37
+  "reprice": {
+   "floor": null,
+   "lead": 1.78,
+   "models": {
+    "ecmwf_aifs025_single": 5.1,
+    "icon_seamless": 4.8,
+    "ukmo_seamless": 4.8
+   },
+   "move_pp": 33.2,
+   "mu": 5.08,
+   "sigma": 0.66
   },
+  "repriced_at": "2026-12-29T16:10:56.139669+00:00",
   "resolved": false,
   "station": "vilniaus-ams"
  },
@@ -32949,7 +32976,7 @@
   "station": "vilniaus-ams"
  },
  "a599dd5b-5830-4e86-9f4b-9de3b005a1e4": {
-  "checksum": "01fb3befd0605c787838a13e443f330016f95baac14fd65d826368a0e73f41f4",
+  "checksum": "d6e51d9c1198acf24a5310eab329a597eb9720f8c3f0792d1861e38c954649ee",
   "current_maximum": null,
   "date": "2026-12-30",
   "measurements": {},
@@ -34987,7 +35014,7 @@
   "station": "kauno-ams"
  },
  "b00f7329-b701-4a07-bbc9-78953f8457f9": {
-  "checksum": "9807a7bcf204edfd9cef0e60fdd5723d2c36f63c33ac57550af674ed0897a0d8",
+  "checksum": "acc4e0c244af8d3d0b660557a28633fd6443887fe625b887b1bf031a5ceeae75",
   "current_maximum": 6.6,
   "date": "2026-12-29",
   "eliminated": [
@@ -35103,6 +35130,12 @@
     "received_at": "2026-12-29T15:10:59.188568+00:00",
     "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
     "temp": 6.2
+   },
+   "2026-12-29 16:00:00": {
+    "checksum": "acc4e0c244af8d3d0b660557a28633fd6443887fe625b887b1bf031a5ceeae75",
+    "received_at": "2026-12-29T16:10:56.139669+00:00",
+    "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
+    "temp": 5.3
    }
   },
   "model_target": {
@@ -35123,7 +35156,17 @@
    "sigma": 0.86
   },
   "repriced_at": "2026-12-29T02:15:54.646585+00:00",
-  "resolved": false,
+  "resolved": true,
+  "resolved_at": "2026-12-29T16:10:56.139669+00:00",
+  "resolved_label": "6,0 iki 7,9 °C",
+  "resolved_option_id": "6c4b4717-6f94-4e9e-bf43-ac0a6d37c06c",
+  "resolved_peak_lt": "2026-12-29T05:00:00+02:00",
+  "resolved_sources": [
+   "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/2026-12-28",
+   "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/2026-12-29"
+  ],
+  "resolved_temp": 6.6,
+  "resolved_via": "decline",
   "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
   "station": "klaipedos-ams"
  },
@@ -41726,7 +41769,7 @@
  },
  "cf6e9a3b-df73-448b-a107-0ac27b507289": {},
  "cfb8243e-6a95-4784-9339-db381a609c36": {
-  "checksum": "9cb7b50eb1fc070a6b6f76676ffbce9b2c963bf02a3c5fbfa8f84ab81be9b28a",
+  "checksum": "3d7767528b9514108a5671e3f624837aea6ea57540a64a6976c005199a71545a",
   "current_maximum": 3.7,
   "date": "2026-12-29",
   "eliminated": [
@@ -41841,6 +41884,12 @@
     "received_at": "2026-12-29T15:10:59.188568+00:00",
     "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
     "temp": 3.1
+   },
+   "2026-12-29 16:00:00": {
+    "checksum": "3d7767528b9514108a5671e3f624837aea6ea57540a64a6976c005199a71545a",
+    "received_at": "2026-12-29T16:10:56.139669+00:00",
+    "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
+    "temp": 2.9
    }
   },
   "model_target": {
@@ -41862,7 +41911,17 @@
    "sigma": 0.47
   },
   "repriced_at": "2026-12-29T06:05:47.447395+00:00",
-  "resolved": false,
+  "resolved": true,
+  "resolved_at": "2026-12-29T16:10:56.139669+00:00",
+  "resolved_label": "2,0 iki 3,9 °C",
+  "resolved_option_id": "258ee4bc-013b-4d46-b86d-7248bc0f8eff",
+  "resolved_peak_lt": "2026-12-29T14:00:00+02:00",
+  "resolved_sources": [
+   "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/2026-12-28",
+   "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/2026-12-29"
+  ],
+  "resolved_temp": 3.7,
+  "resolved_via": "decline",
   "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
   "station": "vilniaus-ams"
  },
