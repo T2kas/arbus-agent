@@ -19322,7 +19322,13 @@
    "a4bce96d-e829-4ae1-988c-f83c3b08d2d9": 19.0,
    "b9297f06-8e74-4bbe-badf-8fa0bd0e4e37": 14.0,
    "c924e1f0-1ee8-41ef-bf8b-13b58e90c5d6": 22.0
-  }
+  },
+  "resolved": true,
+  "resolved_at": "2026-12-29T09:35:58.377830+00:00",
+  "resolved_label": "Nuo 1,669 iki 1,689 €/l",
+  "resolved_option_id": "a42004fa-7095-4720-89c9-3c3b612ad298",
+  "resolved_price": 1.685,
+  "resolved_source": "https://www.ena.lt/Naujiena/kdk-20261229/"
  },
  "63354551-a59b-4b37-beb8-1eb116336122": {
   "checksum": "4c26c89dee9169740b4663571d0bf982e4ede8e5224bb80d641fbfb5e11bc6a6",
@@ -21422,14 +21428,24 @@
   "station": "kauno-ams"
  },
  "73788bf5-8068-4a9e-98db-c75ec0f1502a": {
-  "fuel_frozen": "2026-12-29T05:01:26.985634+00:00",
   "fuel_last_target": {
-   "4b42ced7-c74a-40bb-bcf8-4a0e0a28033d": 13.0,
-   "4b6dc20f-8bf2-4dbf-9a4e-3342c2356316": 21.0,
-   "6a9706ba-1980-4182-b2f9-de5b1be301a5": 31.0,
-   "8e9f74e2-13fc-4b7f-a082-997f5d92c536": 21.0,
-   "dc458c4e-3010-4e08-93fe-598c7d56ae3b": 14.0
-  }
+   "4b42ced7-c74a-40bb-bcf8-4a0e0a28033d": 13.445506528948275,
+   "4b6dc20f-8bf2-4dbf-9a4e-3342c2356316": 38.99798095504865,
+   "6a9706ba-1980-4182-b2f9-de5b1be301a5": 35.42273404418489,
+   "8e9f74e2-13fc-4b7f-a082-997f5d92c536": 9.354817324042255,
+   "dc458c4e-3010-4e08-93fe-598c7d56ae3b": 2.778961147775933
+  },
+  "fuel_rebase_detail": "ok",
+  "fuel_rebase_price": 2.08,
+  "fuel_rebase_to": {
+   "4b42ced7-c74a-40bb-bcf8-4a0e0a28033d": 16.35,
+   "4b6dc20f-8bf2-4dbf-9a4e-3342c2356316": 41.29,
+   "6a9706ba-1980-4182-b2f9-de5b1be301a5": 33.7,
+   "8e9f74e2-13fc-4b7f-a082-997f5d92c536": 7.27,
+   "dc458c4e-3010-4e08-93fe-598c7d56ae3b": 1.39
+  },
+  "fuel_rebased": "2026-12-29",
+  "fuel_rebased_at": "2026-12-29T09:35:58.377830+00:00"
  },
  "7409076a-ff90-4718-874d-6472d2a29cdc": {
   "checksum": "1a6a22811c31f02c628dbd2c279808b71c93dae818d6e2605258f1081ad5f1b3",
@@ -32827,30 +32843,24 @@
   "measurements": {},
   "model_target": {
    "4c228320-17e6-4b8d-99e9-be12adb66d42": 0.99,
-   "76316e0f-5763-4af2-b746-83d838254ccc": 4.93,
-   "8584c511-6bf4-4d0d-9e9c-71ee92331b6e": 76.49,
-   "b997b93b-cf5c-44fb-b9eb-eaa390c2c40c": 17.59
+   "76316e0f-5763-4af2-b746-83d838254ccc": 3.12,
+   "8584c511-6bf4-4d0d-9e9c-71ee92331b6e": 78.55,
+   "b997b93b-cf5c-44fb-b9eb-eaa390c2c40c": 17.34
   },
   "mt_v": 2,
-  "pending_target": {
-   "4c228320-17e6-4b8d-99e9-be12adb66d42": 0.99,
-   "76316e0f-5763-4af2-b746-83d838254ccc": 3.14,
-   "8584c511-6bf4-4d0d-9e9c-71ee92331b6e": 78.51,
-   "b997b93b-cf5c-44fb-b9eb-eaa390c2c40c": 17.36
-  },
   "reprice": {
    "floor": null,
-   "lead": 1.27,
+   "lead": 1.06,
    "models": {
     "ecmwf_aifs025_single": 5.4,
-    "icon_seamless": 4.5,
+    "icon_seamless": 4.7,
     "ukmo_seamless": 4.9
    },
    "move_pp": 2.1,
-   "mu": 5.23,
-   "sigma": 0.78
+   "mu": 5.28,
+   "sigma": 0.72
   },
-  "repriced_at": "2026-12-29T04:25:48.090623+00:00",
+  "repriced_at": "2026-12-29T09:35:58.377830+00:00",
   "resolved": false,
   "station": "kauno-ams"
  },
@@ -33473,14 +33483,24 @@
   "station": "kauno-ams"
  },
  "a85db6a4-13f8-4f30-a08a-49d924aaf3aa": {
-  "fuel_frozen": "2026-12-29T05:01:26.985634+00:00",
   "fuel_last_target": {
-   "54be885b-a9c4-4374-a46c-c1092c750851": 20.0,
-   "72cb8f15-cdb8-408b-bcf7-ba7a46e0680c": 30.0,
-   "c025d137-4a3a-412c-a2ab-05ef6e5871f8": 23.0,
-   "d1f91085-99d7-4ea4-9b06-357d078c3ee1": 12.0,
-   "f8f71d0e-5afa-4790-9bda-67e92429da6c": 15.0
-  }
+   "54be885b-a9c4-4374-a46c-c1092c750851": 7.160371906910912,
+   "72cb8f15-cdb8-408b-bcf7-ba7a46e0680c": 30.18929187928011,
+   "c025d137-4a3a-412c-a2ab-05ef6e5871f8": 43.08480376400097,
+   "d1f91085-99d7-4ea4-9b06-357d078c3ee1": 2.2252288611164674,
+   "f8f71d0e-5afa-4790-9bda-67e92429da6c": 17.340303588691544
+  },
+  "fuel_rebase_detail": "ok",
+  "fuel_rebase_price": 1.685,
+  "fuel_rebase_to": {
+   "54be885b-a9c4-4374-a46c-c1092c750851": 5.73,
+   "72cb8f15-cdb8-408b-bcf7-ba7a46e0680c": 28.05,
+   "c025d137-4a3a-412c-a2ab-05ef6e5871f8": 48.59,
+   "d1f91085-99d7-4ea4-9b06-357d078c3ee1": 1.37,
+   "f8f71d0e-5afa-4790-9bda-67e92429da6c": 16.26
+  },
+  "fuel_rebased": "2026-12-29",
+  "fuel_rebased_at": "2026-12-29T09:35:58.377830+00:00"
  },
  "a873e8a5-29cb-4b91-b45d-12b352a8b214": {
   "checksum": "ce52ae9753b2bac76862342bbb587983263bde07633abc94d975f0c0d806a1ac",
@@ -45613,7 +45633,13 @@
    "9e60a642-6e66-4009-b961-051554914058": 21.0,
    "a3a4c672-0d30-4a85-b62a-13d05383df3a": 27.0,
    "f8e84db3-5b17-4061-9404-6becd6941ca8": 18.0
-  }
+  },
+  "resolved": true,
+  "resolved_at": "2026-12-29T09:35:58.377830+00:00",
+  "resolved_label": "Nuo 2,069 iki 2,089 €/l",
+  "resolved_option_id": "9e60a642-6e66-4009-b961-051554914058",
+  "resolved_price": 2.08,
+  "resolved_source": "https://www.ena.lt/Naujiena/kdk-20261229/"
  },
  "df673038-4c88-4471-a669-245ea65b7062": {
   "resolved": true,
