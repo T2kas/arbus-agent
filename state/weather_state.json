@@ -18625,6 +18625,15 @@
   "resolved_price": 2.22,
   "resolved_source": "https://www.ena.lt/Naujiena/kdk-20261007/"
  },
+ "5e8e5ba4-e8da-4148-82d7-9e6d0a72e5e3": {
+  "fuel_last_target": {
+   "0e3bb7da-c2ef-48bb-9ab1-20c25a572678": 22.0,
+   "79fc4a29-e51a-418f-a8f0-5718bf262898": 18.0,
+   "7ea6cf87-6d2a-45c4-b35c-ca82285a6e78": 14.0,
+   "b9c1fef4-c60a-4419-be61-601340f6e45c": 28.0,
+   "bdf56898-7abc-445b-8aa7-8685680e35ef": 18.0
+  }
+ },
  "5ede0c49-6a11-4471-ace1-48543975e05c": {
   "checksum": "4ab01e6d61ae56678be83712be88d5be56dda194fdf06388d462752d2be32cb3",
   "current_maximum": 17.3,
@@ -21429,11 +21438,11 @@
  },
  "73788bf5-8068-4a9e-98db-c75ec0f1502a": {
   "fuel_last_target": {
-   "4b42ced7-c74a-40bb-bcf8-4a0e0a28033d": 12.787714350042664,
-   "4b6dc20f-8bf2-4dbf-9a4e-3342c2356316": 20.976620787786118,
-   "6a9706ba-1980-4182-b2f9-de5b1be301a5": 30.576023606311097,
-   "8e9f74e2-13fc-4b7f-a082-997f5d92c536": 21.531345737925566,
-   "dc458c4e-3010-4e08-93fe-598c7d56ae3b": 14.128295517934543
+   "4b42ced7-c74a-40bb-bcf8-4a0e0a28033d": 13.445506528948275,
+   "4b6dc20f-8bf2-4dbf-9a4e-3342c2356316": 38.99798095504865,
+   "6a9706ba-1980-4182-b2f9-de5b1be301a5": 35.42273404418489,
+   "8e9f74e2-13fc-4b7f-a082-997f5d92c536": 9.354817324042255,
+   "dc458c4e-3010-4e08-93fe-598c7d56ae3b": 2.778961147775933
   },
   "fuel_rebase_detail": "ok",
   "fuel_rebase_price": 2.08,
@@ -21446,8 +21455,8 @@
   },
   "fuel_rebased": "2026-12-29",
   "fuel_rebased_at": "2026-12-29T09:35:58.377830+00:00",
-  "fuel_refresh_base": "2026-12-28",
-  "fuel_refreshed_at": "2026-12-29T09:40:59.781921+00:00"
+  "fuel_refresh_base": "2026-12-29",
+  "fuel_refreshed_at": "2026-12-29T10:05:50.560333+00:00"
  },
  "7409076a-ff90-4718-874d-6472d2a29cdc": {
   "checksum": "1a6a22811c31f02c628dbd2c279808b71c93dae818d6e2605258f1081ad5f1b3",
@@ -33488,11 +33497,11 @@
  },
  "a85db6a4-13f8-4f30-a08a-49d924aaf3aa": {
   "fuel_last_target": {
-   "54be885b-a9c4-4374-a46c-c1092c750851": 19.55655937970141,
-   "72cb8f15-cdb8-408b-bcf7-ba7a46e0680c": 30.468165800249004,
-   "c025d137-4a3a-412c-a2ab-05ef6e5871f8": 23.00204026109476,
-   "d1f91085-99d7-4ea4-9b06-357d078c3ee1": 12.36892188254732,
-   "f8f71d0e-5afa-4790-9bda-67e92429da6c": 14.604312676407513
+   "54be885b-a9c4-4374-a46c-c1092c750851": 7.160371906910912,
+   "72cb8f15-cdb8-408b-bcf7-ba7a46e0680c": 30.18929187928011,
+   "c025d137-4a3a-412c-a2ab-05ef6e5871f8": 43.08480376400097,
+   "d1f91085-99d7-4ea4-9b06-357d078c3ee1": 2.2252288611164674,
+   "f8f71d0e-5afa-4790-9bda-67e92429da6c": 17.340303588691544
   },
   "fuel_rebase_detail": "ok",
   "fuel_rebase_price": 1.685,
@@ -33505,8 +33514,8 @@
   },
   "fuel_rebased": "2026-12-29",
   "fuel_rebased_at": "2026-12-29T09:35:58.377830+00:00",
-  "fuel_refresh_base": "2026-12-28",
-  "fuel_refreshed_at": "2026-12-29T09:40:59.781921+00:00"
+  "fuel_refresh_base": "2026-12-29",
+  "fuel_refreshed_at": "2026-12-29T10:05:50.560333+00:00"
  },
  "a873e8a5-29cb-4b91-b45d-12b352a8b214": {
   "checksum": "ce52ae9753b2bac76862342bbb587983263bde07633abc94d975f0c0d806a1ac",
@@ -44587,6 +44596,15 @@
   "resolved_via": "end_of_day",
   "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
   "station": "kauno-ams"
+ },
+ "db5bab36-52cf-4e4e-ab10-1f198083f24e": {
+  "fuel_last_target": {
+   "0fff2da2-043a-4b2b-893f-7bdc8c2d59d4": 14.0,
+   "10a9340f-14e3-4515-9309-212b3841e358": 22.0,
+   "23167b57-e3e4-44b2-8a11-9ae2d83cbee1": 17.0,
+   "3728428a-0f6c-49c9-9c2e-6c5f92744c7c": 28.0,
+   "b1d71607-eb4e-4f6d-9e7d-b6695898f3d8": 19.0
+  }
  },
  "dbaf9489-c5a2-4a7b-bfa8-031abc90a44c": {
   "fuel_alerted": true
