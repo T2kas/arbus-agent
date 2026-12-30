@@ -11941,6 +11941,27 @@
   "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
   "station": "kauno-ams"
  },
+ "37203bdc-7bfd-492e-abf7-a4029333e190": {
+  "checksum": "39ff8173070ef000d25e0945b854337340f9084b46235bc247099b6bbe2df4e1",
+  "current_maximum": null,
+  "date": "2027-01-01",
+  "measurements": {},
+  "model_target": {
+   "38d41e0f-0c37-4796-b178-76a1c0f2061e": 13.0,
+   "6f41ab65-017e-47eb-a434-25bf0e65844c": 53.0,
+   "dacbd147-bf62-430b-afa0-85695b7e4a3b": 31.0,
+   "fffc5c83-b83f-49d6-bc21-904b1b987cb5": 3.0
+  },
+  "mt_v": 2,
+  "pending_target": {
+   "38d41e0f-0c37-4796-b178-76a1c0f2061e": 23.85,
+   "6f41ab65-017e-47eb-a434-25bf0e65844c": 69.66,
+   "dacbd147-bf62-430b-afa0-85695b7e4a3b": 5.51,
+   "fffc5c83-b83f-49d6-bc21-904b1b987cb5": 0.99
+  },
+  "resolved": false,
+  "station": "kauno-ams"
+ },
  "37488e3e-37ed-4c13-88b2-d8ea3952c6e5": {
   "resolved": true,
   "resolved_at": "2026-10-30T09:45:43.723216+00:00",
@@ -19672,6 +19693,27 @@
   "resolved_option_id": "238558f4-05e0-48c9-a6c3-dabd89ce18ca",
   "resolved_price": 2.226,
   "resolved_source": "https://www.ena.lt/Naujiena/kdk-20261014/"
+ },
+ "64add309-94f9-4ec1-8226-dc3c4e3847a0": {
+  "checksum": "9bbd1106c32bee2696cffeff0a0f85befe9c11fe657559ca1c295e26d02748f8",
+  "current_maximum": null,
+  "date": "2027-01-01",
+  "measurements": {},
+  "model_target": {
+   "41815495-fa80-4ca3-a3f6-4da0de05e5c0": 1.0,
+   "45f4a0fd-ac8c-4280-b426-9d3d111bd5cf": 61.0,
+   "6e037002-0253-4144-8699-9fe57d9ca346": 37.0,
+   "e56bd133-8ac8-4f5a-a552-87716f0bcdd4": 1.0
+  },
+  "mt_v": 2,
+  "pending_target": {
+   "41815495-fa80-4ca3-a3f6-4da0de05e5c0": 4.87,
+   "45f4a0fd-ac8c-4280-b426-9d3d111bd5cf": 36.28,
+   "6e037002-0253-4144-8699-9fe57d9ca346": 57.79,
+   "e56bd133-8ac8-4f5a-a552-87716f0bcdd4": 1.06
+  },
+  "resolved": false,
+  "station": "klaipedos-ams"
  },
  "64d397de-f75b-4dcb-be8c-5d130267fcd9": {
   "resolved": true,
@@ -28923,6 +28965,27 @@
   "resolved_option_id": "bd802ffb-a950-42f1-b4cc-6c436b7a1a62",
   "resolved_price": 1.914,
   "resolved_source": "https://www.ena.lt/Naujiena/kdk-20261009/"
+ },
+ "9541afb9-7313-4e0d-af29-dea921124983": {
+  "checksum": "3cf96ec86fffbf40e592aa6406f16d56853b76387599f2761a964bafd0cd54de",
+  "current_maximum": null,
+  "date": "2027-01-01",
+  "measurements": {},
+  "model_target": {
+   "5426c690-34f4-4074-aab9-e2bce5c6136a": 53.0,
+   "5908baca-2b52-40fb-848b-4ca82b626da6": 3.0,
+   "80e7a29e-6d29-4723-849e-542c696bc47a": 31.0,
+   "825e7600-d700-4a3c-b829-76a403449d9b": 13.0
+  },
+  "mt_v": 2,
+  "pending_target": {
+   "5426c690-34f4-4074-aab9-e2bce5c6136a": 83.87,
+   "5908baca-2b52-40fb-848b-4ca82b626da6": 0.99,
+   "80e7a29e-6d29-4723-849e-542c696bc47a": 4.67,
+   "825e7600-d700-4a3c-b829-76a403449d9b": 10.47
+  },
+  "resolved": false,
+  "station": "vilniaus-ams"
  },
  "956c8c08-465d-47b2-9447-b7eb2adfc48a": {
   "checksum": "f3936d002e3b96744570502199cbdeb892aa811132c4cb8ca3c529677312eb55",
