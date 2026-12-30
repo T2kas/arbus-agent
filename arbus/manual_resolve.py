@@ -20,6 +20,9 @@ Entry forms (one per market):
    "source": "...", "note": "..."}               # rules' equal-split clause
   {"market_id": "...", "title": "...", "freeze": true, "note": "..."}
                                                  # stop trading; an admin decides
+  {"market_id": "...", "title": "...", "reprice": {"<label>": 63, ...},
+   "note": "..."}                                # stale odds: new prices, every open
+                                                 # option listed, summing to 100
 """
 
 from __future__ import annotations
@@ -44,6 +47,25 @@ def _option_by_label(market: dict, label: str) -> dict | None:
     return None
 
 
+def _open_options(market: dict) -> list[dict]:
+    return [o for o in market.get("market_options") or [] if not o.get("resolved_outcome")]
+
+
+def _reprice_problem(market: dict, prices: dict) -> str:
+    """Why these prices cannot be applied, or "" when they can. The RPC only
+    accepts single_outcome markets with every open option priced."""
+    if market.get("outcome_structure") != "single_outcome":
+        return "only single_outcome markets can be repriced"
+    labels = [str(o.get("label") or "").strip() for o in _open_options(market)]
+    if len(set(labels)) != len(labels) or set(labels) != {k.strip() for k in prices}:
+        return f"reprice must list every open option once: {labels}"
+    if any(not 0.5 <= p <= 99.5 for p in prices.values()):
+        return "reprice values must be within 0.5-99.5"
+    if abs(sum(prices.values()) - 100) > 0.001:
+        return f"reprice values sum to {sum(prices.values())}, not 100"
+    return ""
+
+
 def plan(entries: list[dict], rows: list[dict]) -> tuple[list[dict], list[str]]:
     """Validate every entry against the live app rows. Returns (actions, errors);
     an action is {kind, market, entry, option(s)}. Any error → do nothing."""
@@ -58,9 +80,9 @@ def plan(entries: list[dict], rows: list[dict]) -> tuple[list[dict], list[str]]:
         if app_api.question_of(m).strip() != title.strip():
             errors.append(f"#{i}: title mismatch for {mid}: app has {app_api.question_of(m)!r}")
             continue
-        kinds = [k for k in ("resolve", "options", "split", "freeze") if k in e]
+        kinds = [k for k in ("resolve", "options", "split", "freeze", "reprice") if k in e]
         if len(kinds) != 1:
-            errors.append(f"#{i}: give exactly one of resolve / options / split / freeze")
+            errors.append(f"#{i}: give exactly one of resolve / options / split / freeze / reprice")
             continue
         kind = kinds[0]
         if kind == "freeze":
@@ -70,6 +92,15 @@ def plan(entries: list[dict], rows: list[dict]) -> tuple[list[dict], list[str]]:
                 actions.append({"kind": "skip", "market": m, "entry": e, "why": f"jau {app_api.status_of(m)}"})
             else:
                 actions.append({"kind": "freeze", "market": m, "entry": e})
+            continue
+        if kind == "reprice":
+            problem = _reprice_problem(m, e["reprice"])
+            if app_api.status_of(m) != "open":
+                actions.append({"kind": "skip", "market": m, "entry": e, "why": f"jau {app_api.status_of(m)}"})
+            elif problem:
+                errors.append(f"#{i}: {problem} ({title!r})")
+            else:
+                actions.append({"kind": "reprice", "market": m, "entry": e})
             continue
         if kind == "resolve":
             o = _option_by_label(m, e["resolve"])
@@ -118,6 +149,10 @@ def _describe(a: dict) -> str:
         return f"{title} · {a['option']['label']} → {word}"
     if a["kind"] == "freeze":
         return f"{title} → sustabdyta prekyba (laukia admino sprendimo)"
+    if a["kind"] == "reprice":
+        old = {o["label"].strip(): float(o.get("probability") or 0) for o in _open_options(a["market"])}
+        return f"{title} → nauji %: " + ", ".join(
+            f"{k} {old[k.strip()]:.0f}→{v:g}" for k, v in a["entry"]["reprice"].items())
     return f"{title} (praleista: {a['why']})"
 
 
@@ -131,6 +166,10 @@ def execute(a: dict) -> tuple[bool, str]:
         return app_api.settle_option(mid, a["option"]["id"], a["outcome"])
     if a["kind"] == "freeze":
         return app_api.freeze_market(mid)
+    if a["kind"] == "reprice":
+        prices = {k.strip(): v for k, v in a["entry"]["reprice"].items()}
+        return app_api.reprice_market(mid, {o["id"]: prices[o["label"].strip()]
+                                            for o in _open_options(a["market"])})
     return True, "skip"
 
 
