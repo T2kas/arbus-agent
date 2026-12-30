@@ -180,35 +180,99 @@ def _price(html: str, fuel: str) -> float | None:
     return float(val) if isinstance(val, (int, float)) and 0.3 < val < 5 else None
 
 
+# The bulletin's own text: "Gruodžio 17 d. iki 10 val. iš degalinių gauti ..."
+# and "... siekė 2,079 Eur/l, arba 0,89 proc. daugiau nei trečiadienį (gruodžio
+# 16 d.), kai buvo 2,060 Eur/l". LEA published 2026-12-16…23 under descriptive
+# slugs with no date in the URL, so the bot lost a week of prices, left markets
+# unresolved and fell back to a stale weekday table.
+_MONTHS_ALT = "|".join(_LT_MONTHS)
+_OWN_DATE_RE = re.compile(rf"({_MONTHS_ALT})\s+(\d{{1,2}})\s+d\.\s+iki\s+10\s+val", re.I)
+_PREV_RE = re.compile(
+    r"vidutin\w*\s+(dyzelino|benzino)\s+kaina\s+(?:siek[ėe]|sudar[ėe])\s+\d[.,]\d+\s*Eur/l"
+    rf"[^()]{{0,90}}\(({_MONTHS_ALT})\s+(\d{{1,2}})\s+d\.\)[^()]{{0,25}}?buvo\s+(\d[.,]\d+)", re.I)
+_SITEMAP_RE = re.compile(
+    r"<loc>(https://www\.ena\.lt/Naujiena/[^<]+)</loc>\s*<lastmod>(\d{4}-\d{2}-\d{2})")
+_FUEL_SLUG_RE = re.compile(r"/(?:kdk|ndk)-|vidutin\w*-kain|(?:benzin|dyzelin)\w*.*kain", re.I)
+# LEA re-saves a post a day or two later at most; a wider window only costs fetches.
+_SITEMAP_LASTMOD_DAYS = 5
+
+
+def _plain(html: str) -> str:
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html).replace("&nbsp;", " "))
+
+
+def _near_iso(month: str, day: str, near: date) -> str:
+    """ISO date of "<month> <day> d." in the year that puts it closest to `near`."""
+    out = []
+    for y in (near.year - 1, near.year, near.year + 1):
+        try:
+            out.append(date(y, _LT_MONTHS[month.lower()], int(day)))
+        except ValueError:
+            continue
+    return min(out, key=lambda d: abs((d - near).days)).isoformat() if out else ""
+
+
+def bulletin_own_date(html: str, near: date) -> str:
+    """The day a bulletin is about, read from its text ("" if it does not say)."""
+    m = _OWN_DATE_RE.search(_plain(html))
+    return _near_iso(m[1], m[2], near) if m else ""
+
+
+def bulletin_previous(html: str, near: date) -> dict[str, dict[str, float]]:
+    """{iso: {fuel: price}} of the earlier bulletin this one compares itself to."""
+    out: dict[str, dict[str, float]] = {}
+    for word, month, day, num in _PREV_RE.findall(_plain(html)):
+        iso, val = _near_iso(month, day, near), float(num.replace(",", "."))
+        if iso and 0.3 < val < 5:
+            fuel = "benzinas" if word.lower() == "benzino" else "dyzelinas"
+            out.setdefault(iso, {})[fuel] = val
+    return out
+
+
+def _sitemap_candidates(sitemap: str, target_iso: str) -> list[str]:
+    """Fuel bulletin URLs last saved on `target_iso` or a few days after it."""
+    t = date.fromisoformat(target_iso)
+    hits = [(lm, url) for url, lm in _SITEMAP_RE.findall(sitemap)
+            if _FUEL_SLUG_RE.search(url)
+            and 0 <= (date.fromisoformat(lm) - t).days <= _SITEMAP_LASTMOD_DAYS]
+    return [url for _, url in sorted(hits)]
+
+
+_URL_ISO: dict[str, str] = {}          # bulletin URL -> the date its price is for
+
+
 def lea_price_for_date(target_iso: str, fuel: str,
                        lookback: int | None = None) -> tuple[float | None, str]:
     """(price, source_url) for `fuel` on the EXACT `target_iso`, or (None, '') if
-    not published yet. The date is taken from the bulletin URL itself, so a
-    different day's price can never be returned — the safety this resolver needs.
-    """
+    not published yet. The date comes from the bulletin's dated URL or, for a
+    post without one, from its own text; a text that names another day is
+    refused, so a different day's price can never be returned."""
+    near = date.fromisoformat(target_iso)
     # 1) the dated bulletin URL directly (the date is in the URL).
     for prefix in ("kdk", "ndk"):
+        url = _kdk_url(target_iso, prefix)
         try:
-            price = _price(_get(_kdk_url(target_iso, prefix)), fuel)
+            html = _get(url)
         except Exception:                                # noqa: BLE001 — 404 = not published
-            price = None
-        if price is not None:
-            return price, _kdk_url(target_iso, prefix)
-    # 2) fallback: a descriptive-slug bulletin, matched by its URL date via sitemap.
+            continue
+        price = _price(html, fuel)
+        if price is not None and bulletin_own_date(html, near) in ("", target_iso):
+            _URL_ISO[url] = target_iso
+            return price, url
+    # 2) any other fuel bulletin saved around that day whose text names the day.
     try:
         sitemap = _get("https://www.ena.lt/sitemap.xml")
     except Exception as exc:                             # noqa: BLE001
         log.warning("fuel: sitemap fetch failed: %s", exc)
         return None, ""
-    for slug, y, mo, d in _KDK_SLUG_RE.findall(sitemap):
-        if f"{y}-{mo}-{d}" != target_iso:
-            continue
-        url = f"https://www.ena.lt/Naujiena/{slug}/"
+    for url in _sitemap_candidates(sitemap, target_iso):
         try:
-            price = _price(_get(url), fuel)
+            html = _get(url)
         except Exception:                                # noqa: BLE001
             continue
-        if price is not None:
+        price = _price(html, fuel)
+        if price is not None and bulletin_own_date(html, near) == target_iso:
+            _URL_ISO[url] = target_iso
             return price, url
     return None, ""
 
@@ -400,63 +464,77 @@ def fuel_bucket_probabilities(mu: float, buckets: list[dict], sigma: float) -> l
     return round_pcts([x * 100 / tot for x in w])
 
 
-def bulletin_prices(iso: str) -> dict[str, float]:
-    """Both fuels' LEA averages for the EXACT date (from its dated URL), or {}."""
-    for prefix in ("kdk", "ndk"):
-        try:
-            html = _get(_kdk_url(iso, prefix))
-        except Exception:                                # noqa: BLE001 — 404 = no bulletin
-            continue
-        out = {f: p for f in FUELS if (p := _price(html, f)) is not None}
-        if out:
-            return out
-    return {}
+def _bulletin_fetcher():
+    """fetch(iso) -> both fuels' LEA averages for the EXACT date, or {}: the dated
+    URL, else a bulletin without a date in its URL, matched by its text. The
+    sitemap is read at most once. `fetch.previous` collects the earlier day's
+    prices each bulletin quotes, which fill days LEA has no page for."""
+    pages: dict[str, str] = {}
+    sitemap: list[str] = []
 
-
-def _bulletin_prices_with_sitemap():
-    """bulletin_prices, falling back to descriptive-slug bulletins found by the
-    date in their URL in the sitemap (fetched at most once per call)."""
-    slugs: dict[str, list[str]] | None = None
+    def read(url: str) -> str:
+        if url not in pages:
+            try:
+                pages[url] = _get(url)
+            except Exception:                            # noqa: BLE001 — 404 = no bulletin
+                pages[url] = ""
+        return pages[url]
 
     def fetch(iso: str) -> dict[str, float]:
-        nonlocal slugs
-        got = bulletin_prices(iso)
-        if got:
+        near = date.fromisoformat(iso)
+
+        def prices(url: str, dated: bool) -> dict[str, float]:
+            html = read(url)
+            got = {f: p for f in FUELS if (p := _price(html, f)) is not None} if html else {}
+            if not got or bulletin_own_date(html, near) not in ((iso, "") if dated else (iso,)):
+                return {}
+            for d, v in bulletin_previous(html, near).items():
+                fetch.previous.setdefault(d, {}).update(v)
             return got
-        if slugs is None:
-            slugs = {}
+
+        for prefix in ("kdk", "ndk"):
+            got = prices(_kdk_url(iso, prefix), True)
+            if got:
+                return got
+        if not sitemap:
             try:
-                for slug, y, mo, d in _KDK_SLUG_RE.findall(_get("https://www.ena.lt/sitemap.xml")):
-                    slugs.setdefault(f"{y}-{mo}-{d}", []).append(slug)
+                sitemap.append(_get("https://www.ena.lt/sitemap.xml"))
             except Exception as exc:                     # noqa: BLE001
                 log.warning("fuel: sitemap fetch failed: %s", exc)
-        for slug in slugs.get(iso, []):
-            try:
-                html = _get(f"https://www.ena.lt/Naujiena/{slug}/")
-            except Exception:                            # noqa: BLE001
-                continue
-            out = {f: p for f in FUELS if (p := _price(html, f)) is not None}
-            if out:
-                return out
+                sitemap.append("")
+        for url in _sitemap_candidates(sitemap[0], iso):
+            got = prices(url, False)
+            if got:
+                return got
         return {}
+
+    fetch.previous = {}
     return fetch
+
+
+def bulletin_prices(iso: str) -> dict[str, float]:
+    """Both fuels' LEA averages for the EXACT date, or {}."""
+    return _bulletin_fetcher()(iso)
 
 
 def update_history(state: dict, today: date, weeks: int | None = None,
                    fetch=None) -> dict:
     """Fill state["_fuel_hist"] = {iso: {fuel: price}} for the publication days
     of the last `weeks` weeks (fetching only the missing ones; a day still
-    missing after 3 days is remembered as {} so it is not re-fetched forever)."""
+    missing after 3 days is kept as {} and looked for again once a day). A day
+    without a page of its own is filled from the next bulletin, which quotes it."""
     weeks = config.FUEL_RECENT_WEEKS if weeks is None else weeks
-    fetch = fetch or _bulletin_prices_with_sitemap()
+    fetch = fetch or _bulletin_fetcher()
     hist = state.setdefault("_fuel_hist", {})
     start = today - timedelta(days=7 * max(weeks, HISTORY_KEEP_WEEKS) + 7)
     for iso in [k for k in hist if k < start.isoformat()]:
         del hist[iso]
+    retry_holes = state.get("_fuel_hist_retry") != today.isoformat()
+    state["_fuel_hist_retry"] = today.isoformat()
     d = start
     while d <= today:
         iso = d.isoformat()
-        if is_publication_day(d) and iso not in hist:
+        if is_publication_day(d) and (iso not in hist or (retry_holes and not hist[iso])):
             try:
                 got = fetch(iso)
             except Exception as exc:                     # noqa: BLE001
@@ -465,34 +543,48 @@ def update_history(state: dict, today: date, weeks: int | None = None,
             if got or (today - d).days >= 3:
                 hist[iso] = got
         d += timedelta(days=1)
+    for iso, got in getattr(fetch, "previous", {}).items():
+        if (start.isoformat() <= iso < today.isoformat() and not hist.get(iso)
+                and is_publication_day(date.fromisoformat(iso)) and all(f in got for f in FUELS)):
+            hist[iso] = dict(got)
     return hist
 
 
 def recent_weekday_model(hist: dict, target: date, weeks: int | None = None) -> dict:
-    """{weekday: (median change €/l, sd)} from consecutive bulletins (only a
-    weekend in between, never a holiday) of the last `weeks` weeks before
-    `target`, both fuels pooled. A weekday with too few changes keeps the
-    static FUEL_WEEKDAY_MODEL entry."""
-    weeks = config.FUEL_RECENT_WEEKS if weeks is None else weeks
+    """{weekday: (typical change €/l, sd)} from consecutive bulletins (only a
+    weekend in between, never a holiday) before `target`, both fuels pooled. A
+    change's weight halves every FUEL_HALFLIFE_WEEKS, and changes far from the
+    rest count less (Student-t weights), so the newest weeks lead while a missing
+    bulletin only thins the data. The old 4-week median needed 5 changes per
+    weekday: one missing week dropped it to the static table (+6.25 ct for
+    Tuesday 2026-12-29 when the market moved +4.4). A weekday with too few
+    changes in the whole window still keeps its FUEL_WEEKDAY_MODEL entry."""
+    weeks = max(config.FUEL_RECENT_WEEKS, HISTORY_KEEP_WEEKS) if weeks is None else weeks
     lo = (target - timedelta(days=7 * weeks)).isoformat()
     days = sorted(k for k, v in hist.items() if v and lo <= k < target.isoformat())
-    changes: dict[int, list[float]] = {}
+    changes: dict[int, list[tuple[float, float]]] = {}
     for a, b in zip(days, days[1:]):
         da, db = date.fromisoformat(a), date.fromisoformat(b)
         if any((da + timedelta(days=i)).weekday() < 5 for i in range(1, (db - da).days)):
             continue                                     # a working day (holiday/missing) in between
+        weight = 0.5 ** ((target - db).days / 7 / config.FUEL_HALFLIFE_WEEKS)
         for f in FUELS:
             if f in hist[a] and f in hist[b]:
-                changes.setdefault(db.weekday(), []).append(hist[b][f] - hist[a][f])
+                changes.setdefault(db.weekday(), []).append((weight, hist[b][f] - hist[a][f]))
     model = dict(config.FUEL_WEEKDAY_MODEL)
     for wd, v in changes.items():
         if len(v) < config.FUEL_RECENT_MIN_CHANGES:
             continue
-        v = sorted(v)
-        mid = len(v) // 2
-        med = v[mid] if len(v) % 2 else (v[mid - 1] + v[mid]) / 2
-        sd = math.sqrt(sum((x - med) ** 2 for x in v) / (len(v) - 1))
-        model[wd] = (round(med, 4), round(max(sd, config.FUEL_SIGMA_FLOOR), 4))
+        tot = sum(w for w, _ in v)
+        mu = sum(w * x for w, x in v) / tot
+        for _ in range(5):
+            sd = max(math.sqrt(sum(w * (x - mu) ** 2 for w, x in v) / tot), 0.004)
+            rw = [(w * 5 / (4 + ((x - mu) / sd) ** 2), x) for w, x in v]
+            mu = sum(w * x for w, x in rw) / sum(w for w, _ in rw)
+        # effective sample size, for the usual n/(n-1) correction
+        n_eff = max(tot ** 2 / sum(w * w for w, _ in v), 2.0)
+        sd = math.sqrt(sum(w * (x - mu) ** 2 for w, x in v) / tot * n_eff / (n_eff - 1))
+        model[wd] = (round(mu, 4), round(max(sd, config.FUEL_SIGMA_FLOOR), 4))
     return model
 
 
@@ -595,6 +687,8 @@ def plan_new_markets(rows: list[dict], now: datetime, tz: ZoneInfo,
             forecast, url = latest_lea_price(fuel)
             m = re.search(r"(?:kdk|ndk)-(20\d{2})(\d{2})(\d{2})", url or "")
             base = date(int(m[1]), int(m[2]), int(m[3])) if m else None
+            if (url or "") in _URL_ISO:                  # the text's date, also without one in the URL
+                base = date.fromisoformat(_URL_ISO[url])
         if forecast is None:
             continue
         # Only days LEA actually publishes: Friday's run creates MONDAY's market.

@@ -23,11 +23,14 @@ Entry forms (one per market):
   {"market_id": "...", "title": "...", "reprice": {"<label>": 63, ...},
    "note": "..."}                                # stale odds: new prices, every open
                                                  # option listed, summing to 100
+  {"market_id": "...", "title": "...", "closes_at": "2027-12-31T23:59:00+02:00",
+   "note": "..."}                                # move an open market's close time
 """
 
 from __future__ import annotations
 
 import json
+from datetime import datetime, timezone
 from pathlib import Path
 
 from . import app as app_api, notify
@@ -66,6 +69,18 @@ def _reprice_problem(market: dict, prices: dict) -> str:
     return ""
 
 
+def _closes_at_problem(value) -> str:
+    try:
+        when = datetime.fromisoformat(str(value))
+    except ValueError:
+        return f"closes_at {value!r} is not ISO 8601"
+    if when.tzinfo is None:
+        return "closes_at has no timezone"
+    if when <= datetime.now(timezone.utc):
+        return f"closes_at {value} is not in the future"
+    return ""
+
+
 def plan(entries: list[dict], rows: list[dict]) -> tuple[list[dict], list[str]]:
     """Validate every entry against the live app rows. Returns (actions, errors);
     an action is {kind, market, entry, option(s)}. Any error → do nothing."""
@@ -80,9 +95,9 @@ def plan(entries: list[dict], rows: list[dict]) -> tuple[list[dict], list[str]]:
         if app_api.question_of(m).strip() != title.strip():
             errors.append(f"#{i}: title mismatch for {mid}: app has {app_api.question_of(m)!r}")
             continue
-        kinds = [k for k in ("resolve", "options", "split", "freeze", "reprice") if k in e]
+        kinds = [k for k in ("resolve", "options", "split", "freeze", "reprice", "closes_at") if k in e]
         if len(kinds) != 1:
-            errors.append(f"#{i}: give exactly one of resolve / options / split / freeze / reprice")
+            errors.append(f"#{i}: give exactly one of resolve / options / split / freeze / reprice / closes_at")
             continue
         kind = kinds[0]
         if kind == "freeze":
@@ -92,6 +107,15 @@ def plan(entries: list[dict], rows: list[dict]) -> tuple[list[dict], list[str]]:
                 actions.append({"kind": "skip", "market": m, "entry": e, "why": f"jau {app_api.status_of(m)}"})
             else:
                 actions.append({"kind": "freeze", "market": m, "entry": e})
+            continue
+        if kind == "closes_at":
+            problem = _closes_at_problem(e["closes_at"])
+            if app_api.status_of(m) != "open":
+                actions.append({"kind": "skip", "market": m, "entry": e, "why": f"jau {app_api.status_of(m)}"})
+            elif problem:
+                errors.append(f"#{i}: {problem} ({title!r})")
+            else:
+                actions.append({"kind": "closes_at", "market": m, "entry": e})
             continue
         if kind == "reprice":
             problem = _reprice_problem(m, e["reprice"])
@@ -149,6 +173,9 @@ def _describe(a: dict) -> str:
         return f"{title} · {a['option']['label']} → {word}"
     if a["kind"] == "freeze":
         return f"{title} → sustabdyta prekyba (laukia admino sprendimo)"
+    if a["kind"] == "closes_at":
+        return (f"{title} → uždaroma {a['entry']['closes_at'][:16].replace('T', ' ')} "
+                f"(buvo {str(a['market'].get('closes_at') or '—')[:16].replace('T', ' ')})")
     if a["kind"] == "reprice":
         old = {o["label"].strip(): float(o.get("probability") or 0) for o in _open_options(a["market"])}
         return f"{title} → nauji %: " + ", ".join(
@@ -166,6 +193,8 @@ def execute(a: dict) -> tuple[bool, str]:
         return app_api.settle_option(mid, a["option"]["id"], a["outcome"])
     if a["kind"] == "freeze":
         return app_api.freeze_market(mid)
+    if a["kind"] == "closes_at":
+        return app_api.update_market(a["market"], closes_at=a["entry"]["closes_at"])
     if a["kind"] == "reprice":
         prices = {k.strip(): v for k, v in a["entry"]["reprice"].items()}
         return app_api.reprice_market(mid, {o["id"]: prices[o["label"].strip()]

@@ -1176,6 +1176,13 @@ FUEL_SKIP_AFTER_GAP = os.environ.get("FUEL_SKIP_AFTER_GAP", "on").strip().lower(
 # 12 w normal 2.50 (last 6 weeks 2.11) → 4 w normal 2.51 (2.35) → 4 w Student-t
 # df 4 2.69 (2.74). Adaptive window choice and σ inflation were tested and lost.
 FUEL_RECENT_WEEKS = _env_int("FUEL_RECENT_WEEKS", 4)
+# 2026-12-30 (owner review of benje, +95 % ROI on 49 fuel bets): a change's weight
+# now halves every 1.5 weeks over the 13 kept weeks instead of a flat 4-week
+# median, which fell back to the static table as soon as bulletins were missing.
+# Walk-forward on 177 bulletins (mean log density, 1 / 2 days ahead): 2.602 /
+# 2.194 -> 2.650 / 2.229; Nov-Dec 2.586 / 2.315 -> 2.701 / 2.392.
+# FUEL_RECENT_WEEKS above now only switches the refit on (> 0) or off (0).
+FUEL_HALFLIFE_WEEKS = _env_float("FUEL_HALFLIFE_WEEKS", 1.5)
 FUEL_RECENT_MIN_CHANGES = _env_int("FUEL_RECENT_MIN_CHANGES", 5)   # per weekday, fuels pooled
 FUEL_SIGMA_FLOOR = _env_float("FUEL_SIGMA_FLOOR", 0.010)
 # Day changes have fat tails (oil shocks, a chain's price war): bucket odds come

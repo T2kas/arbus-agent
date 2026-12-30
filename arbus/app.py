@@ -383,8 +383,9 @@ def wants_dual_chart(options: list[dict]) -> bool:
     return len(options) == 2 and labels != {"taip", "ne"}
 
 
-def update_market(row: dict, *, liquidity: float | None = None, image_url: str | None = None) -> tuple[bool, str]:
-    """Change an existing market's liquidity and/or picture via admin_update_market, every
+def update_market(row: dict, *, liquidity: float | None = None, image_url: str | None = None,
+                  closes_at: str | None = None) -> tuple[bool, str]:
+    """Change an existing market's liquidity, picture and/or close time via admin_update_market, every
     other field passed back as it is (the RPC sets all of them). Needs the service_role key."""
     if not config.ARBUS_WRITE_KEY:
         return False, "reikia ARBUS_WRITE_KEY (service_role)"
@@ -398,6 +399,8 @@ def update_market(row: dict, *, liquidity: float | None = None, image_url: str |
         "p_rules": row.get("rules"),
         "p_context": row.get("context"),
     }
+    if closes_at is not None:                            # left out = unchanged
+        payload["p_closes_at"] = closes_at
     rows, error = _rpc("admin_update_market", payload, key=config.ARBUS_WRITE_KEY)
     if error:
         return False, _resolve_error_hint(error)

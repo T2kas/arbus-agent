@@ -104,11 +104,16 @@ def cached_prices(state: dict, fuel: str, start: date, end: date, now: datetime,
     (see final_cutoff). Fetches only what the cache lacks, within `budget`."""
     cache = state.setdefault("_lea_prices", {}).setdefault(fuel, {})
     gone = state.setdefault("_lea_missing", {}).setdefault(fuel, [])
+    hist = state.get("_fuel_hist") or {}
     out: dict[date, float] = {}
     d = start
     while d <= end:
         if is_publication_day(d) and now >= final_cutoff(d, tz):
             iso = d.isoformat()
+            if iso not in cache and hist.get(iso, {}).get(fuel) is not None:
+                cache[iso] = hist[iso][fuel]             # e.g. quoted by the next bulletin
+                if iso in gone:
+                    gone.remove(iso)
             if iso in cache:
                 out[d] = cache[iso]
             elif iso not in gone and budget[0] > 0:

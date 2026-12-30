@@ -440,3 +440,88 @@ def test_refresh_reprices_by_model_change_only_once(monkeypatch):
     assert len(calls["reprice"]) == 1                     # +5 ct vs the 2.0 opening -> moved
     fuel.refresh_markets([m], now, fuel._tz(), state, do_resolve=True)
     assert len(calls["reprice"]) == 1                     # same target -> no second move
+
+
+# ── bulletins without a date in their URL (LEA, 2026-12-16 … 23) ─────────────
+
+def _bulletin(day, a95, diesel, prev_day, prev_a95, prev_diesel):
+    return (f"<p>Gruodžio {day} d. iki 10 val. iš degalinių gauti duomenys rodo. "
+            f"Vidutinė dyzelino kaina siekė {diesel} Eur/l, arba 0,89 proc. daugiau nei "
+            f"trečiadienį (gruodžio {prev_day} d.), kai buvo {prev_diesel} Eur/l. "
+            f"Vidutinė benzino kaina sudarė {a95} Eur/l, arba 1,86 proc. daugiau nei "
+            f"trečiadienį (gruodžio {prev_day} d.), kai buvo {prev_a95} Eur/l.</p>")
+
+
+def _site(monkeypatch, pages):
+    base = "https://www.ena.lt/Naujiena/"
+    sitemap = "".join(f"<url><loc>{base}{slug}/</loc><lastmod>{lm}</lastmod></url>"
+                      for slug, (lm, _) in pages.items())
+    seen = []
+
+    def get(url, timeout=20):
+        seen.append(url)
+        if url.endswith("sitemap.xml"):
+            return sitemap
+        slug = url[len(base):].strip("/")
+        if slug not in pages:
+            raise RuntimeError("404")
+        return pages[slug][1]
+    monkeypatch.setattr(fuel, "_get", get)
+    return seen
+
+
+SLUG = "ketvirtadienio-ryta-padidejo-benzino-dyzelino-ir-snd-vidutines-kainos"
+
+
+def test_bulletin_without_a_dated_url_is_found_by_its_text(monkeypatch):
+    _site(monkeypatch, {SLUG: ("2026-12-17", _bulletin(17, "1,692", "2,079", 16, "1,661", "2,060"))})
+    price, url = fuel.lea_price_for_date("2026-12-17", "benzinas")
+    assert price == 1.692 and SLUG in url
+    # the same post is never taken for the day before or after
+    assert fuel.lea_price_for_date("2026-12-16", "benzinas") == (None, "")
+    assert fuel.lea_price_for_date("2026-12-18", "benzinas") == (None, "")
+    assert fuel.bulletin_prices("2026-12-17") == {"benzinas": 1.692, "dyzelinas": 2.079}
+
+
+def test_dated_url_with_another_days_text_is_refused(monkeypatch):
+    _site(monkeypatch, {"kdk-20261218": ("2026-12-18", _bulletin(17, "1,692", "2,079", 16, "1,661", "2,060"))})
+    assert fuel.lea_price_for_date("2026-12-18", "benzinas") == (None, "")
+    assert fuel.bulletin_prices("2026-12-18") == {}
+
+
+def test_previous_day_is_read_across_new_year():
+    from datetime import date
+    html = _bulletin(31, "1,650", "2,040", 30, "1,656", "2,050")
+    assert fuel.bulletin_own_date(html, date(2027, 1, 4)) == "2026-12-31"
+    assert fuel.bulletin_previous(html, date(2027, 1, 4)) == {
+        "2026-12-30": {"benzinas": 1.656, "dyzelinas": 2.05}}
+
+
+def test_history_holes_are_refilled_once_a_day(monkeypatch):
+    from datetime import date
+    seen = _site(monkeypatch, {SLUG: ("2026-12-17", _bulletin(17, "1,692", "2,079", 16, "1,661", "2,060"))})
+    state = {"_fuel_hist": {"2026-12-16": {}, "2026-12-17": {}}}
+    fuel.update_history(state, date(2026, 12, 23))
+    assert state["_fuel_hist"]["2026-12-17"] == {"benzinas": 1.692, "dyzelinas": 2.079}
+    assert state["_fuel_hist"]["2026-12-16"] == {"benzinas": 1.661, "dyzelinas": 2.06}   # quoted by the 17th
+    assert state["_fuel_hist"]["2026-12-15"] == {}
+    seen.clear()
+    fuel.update_history(state, date(2026, 12, 23))
+    assert not [u for u in seen if "20261215" in u]      # not looked for again the same day
+
+
+def test_missing_week_does_not_drop_to_the_static_table():
+    from datetime import date
+    from arbus import config
+    h = _hist([[-0.01, +0.04, -0.02, -0.01, 0.0]] * 12)
+    for iso in ("2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16"):
+        h[iso] = {}
+    m = fuel.recent_weekday_model(h, date(2026, 10, 27))
+    assert m[1][0] == pytest.approx(0.04) and m[1] != config.FUEL_WEEKDAY_MODEL[1]
+
+
+def test_newest_weeks_lead_the_weekday_model():
+    from datetime import date
+    old, new = [-0.01, 0.06, -0.02, -0.02, 0.0], [-0.01, 0.02, -0.02, 0.015, 0.0]
+    m = fuel.recent_weekday_model(_hist([old] * 8 + [new] * 4), date(2026, 10, 27))
+    assert m[1][0] < 0.03 and m[3][0] > 0.0
