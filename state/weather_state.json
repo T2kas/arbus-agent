@@ -2102,7 +2102,7 @@
   "resolved_via": "sports"
  },
  "0c325033-9dda-461d-88d1-6c80a2278556": {
-  "checksum": "7d680c4a1b5abfe3da6ef45cba67e98b98d46752505b98386724d844f0347c7a",
+  "checksum": "9e3738180ae457a7485dd7ece546d5f3b2eff5b2ca6bfd1e2c141b2c9552fe47",
   "current_maximum": 6.2,
   "date": "2026-12-30",
   "max_received_at": "2026-12-30T05:10:56.197218+00:00",
@@ -2188,6 +2188,12 @@
    "2026-12-30 11:00:00": {
     "checksum": "7d680c4a1b5abfe3da6ef45cba67e98b98d46752505b98386724d844f0347c7a",
     "received_at": "2026-12-30T11:10:54.956125+00:00",
+    "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
+    "temp": 5.8
+   },
+   "2026-12-30 12:00:00": {
+    "checksum": "9e3738180ae457a7485dd7ece546d5f3b2eff5b2ca6bfd1e2c141b2c9552fe47",
+    "received_at": "2026-12-30T12:10:49.863940+00:00",
     "source": "https://api.meteo.lt/v1/stations/klaipedos-ams/observations/latest",
     "temp": 5.8
    }
@@ -8392,7 +8398,7 @@
   "station": "vilniaus-ams"
  },
  "2381a7ab-0140-4952-b84b-7767a9e7b1c3": {
-  "checksum": "c1404f537bacdd884f7f63d00b52f4ac6e6a4566863fd8bf740ab87d992d5052",
+  "checksum": "f7ac91a220f7e6213da16ab8d95a26a5e211a8c61efe4534ac5401f1b268b303",
   "current_maximum": null,
   "date": "2026-12-31",
   "measurements": {},
@@ -8420,7 +8426,7 @@
   "station": "kauno-ams"
  },
  "23b9649c-7691-4742-985d-7f26231a3022": {
-  "checksum": "7d680c4a1b5abfe3da6ef45cba67e98b98d46752505b98386724d844f0347c7a",
+  "checksum": "9e3738180ae457a7485dd7ece546d5f3b2eff5b2ca6bfd1e2c141b2c9552fe47",
   "current_maximum": null,
   "date": "2026-12-31",
   "measurements": {},
@@ -18776,11 +18782,11 @@
  },
  "5e8e5ba4-e8da-4148-82d7-9e6d0a72e5e3": {
   "fuel_last_target": {
-   "0e3bb7da-c2ef-48bb-9ab1-20c25a572678": 30.178715885456388,
-   "79fc4a29-e51a-418f-a8f0-5718bf262898": 5.301147186043739,
-   "7ea6cf87-6d2a-45c4-b35c-ca82285a6e78": 2.4405775274441766,
-   "b9c1fef4-c60a-4419-be61-601340f6e45c": 49.70256726288238,
-   "bdf56898-7abc-445b-8aa7-8685680e35ef": 12.376992138173314
+   "0e3bb7da-c2ef-48bb-9ab1-20c25a572678": 5.918642201290143,
+   "79fc4a29-e51a-418f-a8f0-5718bf262898": 2.1393331522525676,
+   "7ea6cf87-6d2a-45c4-b35c-ca82285a6e78": 29.182080615291095,
+   "b9c1fef4-c60a-4419-be61-601340f6e45c": 22.1883009097656,
+   "bdf56898-7abc-445b-8aa7-8685680e35ef": 40.57164312140059
   },
   "fuel_rebase_detail": "ok",
   "fuel_rebase_price": 1.656,
@@ -18794,7 +18800,7 @@
   "fuel_rebased": "2026-12-30",
   "fuel_rebased_at": "2026-12-30T09:35:47.070197+00:00",
   "fuel_refresh_base": "2026-12-30",
-  "fuel_refreshed_at": "2026-12-30T10:05:53.809473+00:00"
+  "fuel_refreshed_at": "2026-12-30T12:10:49.863940+00:00"
  },
  "5ede0c49-6a11-4471-ace1-48543975e05c": {
   "checksum": "4ab01e6d61ae56678be83712be88d5be56dda194fdf06388d462752d2be32cb3",
@@ -27529,7 +27535,7 @@
   "station": "klaipedos-ams"
  },
  "8ad3efcb-8828-4bfe-8a99-6cc4ba77cc0b": {
-  "checksum": "589c367822bf161193cee621f81ce5d932493a50649b7f529321737b1909a3e3",
+  "checksum": "96d0d26cfb68b613ce91e46f2c78b12aa431cc916506b50356a6d09516de55ea",
   "current_maximum": 4.4,
   "date": "2026-12-30",
   "max_received_at": "2026-12-30T11:10:54.956125+00:00",
@@ -27615,6 +27621,12 @@
    "2026-12-30 11:00:00": {
     "checksum": "589c367822bf161193cee621f81ce5d932493a50649b7f529321737b1909a3e3",
     "received_at": "2026-12-30T11:10:54.956125+00:00",
+    "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
+    "temp": 4.4
+   },
+   "2026-12-30 12:00:00": {
+    "checksum": "96d0d26cfb68b613ce91e46f2c78b12aa431cc916506b50356a6d09516de55ea",
+    "received_at": "2026-12-30T12:10:49.863940+00:00",
     "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
     "temp": 4.4
    }
@@ -28325,7 +28337,7 @@
   "station": "kauno-ams"
  },
  "90ed5e1b-dd76-4fc1-aaa5-8815cf9b84a2": {
-  "checksum": "589c367822bf161193cee621f81ce5d932493a50649b7f529321737b1909a3e3",
+  "checksum": "96d0d26cfb68b613ce91e46f2c78b12aa431cc916506b50356a6d09516de55ea",
   "current_maximum": null,
   "date": "2026-12-31",
   "measurements": {},
@@ -31244,12 +31256,27 @@
    "benzinas": 1.699,
    "dyzelinas": 2.102
   },
-  "2026-12-16": {},
-  "2026-12-17": {},
-  "2026-12-18": {},
+  "2026-12-16": {
+   "benzinas": 1.661,
+   "dyzelinas": 2.06
+  },
+  "2026-12-17": {
+   "benzinas": 1.692,
+   "dyzelinas": 2.079
+  },
+  "2026-12-18": {
+   "benzinas": 1.68,
+   "dyzelinas": 2.071
+  },
   "2026-12-21": {},
-  "2026-12-22": {},
-  "2026-12-23": {},
+  "2026-12-22": {
+   "benzinas": 1.691,
+   "dyzelinas": 2.076
+  },
+  "2026-12-23": {
+   "benzinas": 1.657,
+   "dyzelinas": 2.05
+  },
   "2026-12-28": {
    "benzinas": 1.641,
    "dyzelinas": 2.035
@@ -31263,6 +31290,7 @@
    "dyzelinas": 2.05
   }
  },
+ "_fuel_hist_retry": "2026-12-30",
  "_lea_missing": {
   "benzinas": [
    "2026-12-16",
@@ -33192,10 +33220,10 @@
   "station": "vilniaus-ams"
  },
  "a599dd5b-5830-4e86-9f4b-9de3b005a1e4": {
-  "checksum": "c1404f537bacdd884f7f63d00b52f4ac6e6a4566863fd8bf740ab87d992d5052",
-  "current_maximum": 5.4,
+  "checksum": "f7ac91a220f7e6213da16ab8d95a26a5e211a8c61efe4534ac5401f1b268b303",
+  "current_maximum": 5.6,
   "date": "2026-12-30",
-  "max_received_at": "2026-12-30T10:11:09.220712+00:00",
+  "max_received_at": "2026-12-30T12:10:49.863940+00:00",
   "measurements": {
    "2026-12-29 22:00:00": {
     "checksum": "db3de06128cf66b2d601e962a64acb8803fc0dafee94350eb1ef819ead0a9bcc",
@@ -33280,6 +33308,12 @@
     "received_at": "2026-12-30T11:10:54.956125+00:00",
     "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
     "temp": 5.3
+   },
+   "2026-12-30 12:00:00": {
+    "checksum": "f7ac91a220f7e6213da16ab8d95a26a5e211a8c61efe4534ac5401f1b268b303",
+    "received_at": "2026-12-30T12:10:49.863940+00:00",
+    "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
+    "temp": 5.6
    }
   },
   "model_target": {
@@ -45137,11 +45171,11 @@
  },
  "db5bab36-52cf-4e4e-ab10-1f198083f24e": {
   "fuel_last_target": {
-   "0fff2da2-043a-4b2b-893f-7bdc8c2d59d4": 3.717816352125288,
-   "10a9340f-14e3-4515-9309-212b3841e358": 18.017136555325227,
-   "23167b57-e3e4-44b2-8a11-9ae2d83cbee1": 3.4105562596496832,
-   "3728428a-0f6c-49c9-9c2e-6c5f92744c7c": 53.00472775413203,
-   "b1d71607-eb4e-4f6d-9e7d-b6695898f3d8": 21.849763078767776
+   "0fff2da2-043a-4b2b-893f-7bdc8c2d59d4": 1.7061715780162778,
+   "10a9340f-14e3-4515-9309-212b3841e358": 39.654981304739856,
+   "23167b57-e3e4-44b2-8a11-9ae2d83cbee1": 36.70853568459528,
+   "3728428a-0f6c-49c9-9c2e-6c5f92744c7c": 17.474329428940763,
+   "b1d71607-eb4e-4f6d-9e7d-b6695898f3d8": 4.455982003707816
   },
   "fuel_rebase_detail": "ok",
   "fuel_rebase_price": 2.05,
@@ -45155,7 +45189,7 @@
   "fuel_rebased": "2026-12-30",
   "fuel_rebased_at": "2026-12-30T09:35:47.070197+00:00",
   "fuel_refresh_base": "2026-12-30",
-  "fuel_refreshed_at": "2026-12-30T10:05:53.809473+00:00"
+  "fuel_refreshed_at": "2026-12-30T12:10:49.863940+00:00"
  },
  "dbaf9489-c5a2-4a7b-bfa8-031abc90a44c": {
   "fuel_alerted": true
