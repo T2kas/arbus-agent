@@ -9989,6 +9989,27 @@
   "resolved_price": 2.168,
   "resolved_source": "https://www.ena.lt/Naujiena/kdk-20261124/"
  },
+ "2e247be6-b11e-4131-a559-beaaab58721e": {
+  "checksum": "4adcb1aedc78eec99c2fbe568736a45f74836cbfe727d8e91440df9b41b51fb4",
+  "current_maximum": null,
+  "date": "2027-01-02",
+  "measurements": {},
+  "model_target": {
+   "199a7d23-ae72-4196-b74b-f4ff75fc622f": 43.0,
+   "334e7b2d-e748-416e-9a93-5c87963e73ce": 45.0,
+   "a46efb9b-3588-4756-8546-0fabc5c23be9": 6.0,
+   "f055b013-f80e-414f-ae4f-f1f61b7f1a9f": 6.0
+  },
+  "mt_v": 2,
+  "pending_target": {
+   "199a7d23-ae72-4196-b74b-f4ff75fc622f": 8.66,
+   "334e7b2d-e748-416e-9a93-5c87963e73ce": 73.57,
+   "a46efb9b-3588-4756-8546-0fabc5c23be9": 0.99,
+   "f055b013-f80e-414f-ae4f-f1f61b7f1a9f": 16.79
+  },
+  "resolved": false,
+  "station": "vilniaus-ams"
+ },
  "2e6976a6-ccb3-4b66-b5cc-caf399b01b84": {
   "checksum": "2cae6df85f816cd3e69e2c23a473cd8118884bac20a0171fa0e010a0a2f21071",
   "current_maximum": 12.7,
@@ -18924,6 +18945,27 @@
   "resolved_option_id": "61f66bf6-a157-41b5-a67d-4d8916d98165",
   "resolved_price": 1.925,
   "resolved_source": "https://www.ena.lt/Naujiena/kdk-20261026/"
+ },
+ "5cf74722-22b8-410e-a77a-800de9583f08": {
+  "checksum": "07d99cc5f7c50974e317ace4c5167a8d66b054128df21d0f123decfb4d6dafde",
+  "current_maximum": null,
+  "date": "2027-01-02",
+  "measurements": {},
+  "model_target": {
+   "4a687764-8988-4758-bfab-77d4a523117f": 52.0,
+   "a381fbd2-fdd5-48a5-8031-0ffeeaccfc23": 3.0,
+   "b950bc2f-d08c-46d4-811d-88e006916101": 12.0,
+   "f085a438-0e2e-4b72-a089-d461e2a75311": 33.0
+  },
+  "mt_v": 2,
+  "pending_target": {
+   "4a687764-8988-4758-bfab-77d4a523117f": 50.32,
+   "a381fbd2-fdd5-48a5-8031-0ffeeaccfc23": 0.99,
+   "b950bc2f-d08c-46d4-811d-88e006916101": 47.43,
+   "f085a438-0e2e-4b72-a089-d461e2a75311": 1.26
+  },
+  "resolved": false,
+  "station": "kauno-ams"
  },
  "5d01a8d2-61de-4da3-ae28-6fb800d4d1b1": {
   "checksum": "b2994d704625b10e50713dcd78f3819605be4d728fc1cbe830610f9f930fb572",
@@ -38314,6 +38356,27 @@
   "resolved_via": "decline",
   "source": "https://api.meteo.lt/v1/stations/vilniaus-ams/observations/latest",
   "station": "vilniaus-ams"
+ },
+ "bb518d1e-93ad-4a3a-afdb-437d0ae85a9d": {
+  "checksum": "9080e775bbbe53de419c4976ead4c3ad69b965e8d9c8f1c5d8caa24c47043cdc",
+  "current_maximum": null,
+  "date": "2027-01-02",
+  "measurements": {},
+  "model_target": {
+   "6572b2a8-b3b1-4843-aa54-635100639963": 61.0,
+   "ae3f044e-10e9-4f01-ac6e-e70b07f6f66e": 37.0,
+   "b66e7877-5048-4261-a186-abcc6d3e942b": 1.0,
+   "bdd873c2-7f67-40e9-9328-f1fc6e24b750": 1.0
+  },
+  "mt_v": 2,
+  "pending_target": {
+   "6572b2a8-b3b1-4843-aa54-635100639963": 64.71,
+   "ae3f044e-10e9-4f01-ac6e-e70b07f6f66e": 26.05,
+   "b66e7877-5048-4261-a186-abcc6d3e942b": 8.24,
+   "bdd873c2-7f67-40e9-9328-f1fc6e24b750": 0.99
+  },
+  "resolved": false,
+  "station": "klaipedos-ams"
  },
  "bbbc456b-4fe5-4918-affc-d4efcdc503ee": {
   "resolved": true,
