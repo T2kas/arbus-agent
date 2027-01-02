@@ -1319,7 +1319,7 @@
  },
  "0837c9cc-f972-48c1-bfad-1d1a31852527": {},
  "0837fc13-7dcd-44af-90fb-e622830ce5b6": {
-  "checksum": "3a0ea638bcfef8d50ef6e9d4b02e1f1372594f96d7821cda8f025c882c3db1eb",
+  "checksum": "d2e8f829b9915189c98b0e37f4d208c43ef2826a474b5ff64a5b4e0329c34d71",
   "current_maximum": null,
   "date": "2027-01-04",
   "measurements": {},
@@ -9263,7 +9263,7 @@
   "resolved_source": "https://www.ena.lt/Naujiena/kdk-20261104/"
  },
  "292dea1c-afd5-4da1-848e-5a60f2668209": {
-  "checksum": "e284fe804043016d317b1642777f933489fcb0de38f3872a64bbb6ad5099b77d",
+  "checksum": "1f8c2c8994810cd83bc9d0f3d59bea4a68285b91a9ca45d79cabf517c12dfec6",
   "current_maximum": null,
   "date": "2027-01-04",
   "measurements": {},
@@ -9291,7 +9291,7 @@
   "station": "klaipedos-ams"
  },
  "299069f1-b4e1-4996-9ee3-822f0fcb0196": {
-  "checksum": "c1d888aa9e2dff5def026a65ee27ec128365df99406cf7b80be7ade7a523bfba",
+  "checksum": "57da5a2b7e967b9391933004047b57a18d400a0e65ce0d8f9731d07e86ae8b34",
   "current_maximum": null,
   "date": "2027-01-03",
   "measurements": {},
@@ -19338,14 +19338,14 @@
   "resolved_source": "https://www.ena.lt/Naujiena/kdk-20261026/"
  },
  "5cf74722-22b8-410e-a77a-800de9583f08": {
-  "checksum": "c1d888aa9e2dff5def026a65ee27ec128365df99406cf7b80be7ade7a523bfba",
-  "current_maximum": 3.6,
+  "checksum": "57da5a2b7e967b9391933004047b57a18d400a0e65ce0d8f9731d07e86ae8b34",
+  "current_maximum": 3.9,
   "date": "2027-01-02",
   "eliminated": [
    "a381fbd2-fdd5-48a5-8031-0ffeeaccfc23",
    "f085a438-0e2e-4b72-a089-d461e2a75311"
   ],
-  "max_received_at": "2027-01-02T16:10:48.394949+00:00",
+  "max_received_at": "2027-01-02T18:10:49.477750+00:00",
   "measurements": {
    "2027-01-01 22:00:00": {
     "checksum": "f731e07bb31a02b788ac56104749c0504686a7ebe0917328386209132372c70a",
@@ -19466,6 +19466,12 @@
     "received_at": "2027-01-02T17:10:49.586098+00:00",
     "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
     "temp": 3.6
+   },
+   "2027-01-02 18:00:00": {
+    "checksum": "57da5a2b7e967b9391933004047b57a18d400a0e65ce0d8f9731d07e86ae8b34",
+    "received_at": "2027-01-02T18:10:49.477750+00:00",
+    "source": "https://api.meteo.lt/v1/stations/kauno-ams/observations/latest",
+    "temp": 3.9
    }
   },
   "model_target": {
@@ -31001,7 +31007,7 @@
   "resolved_source": "https://www.ena.lt/Naujiena/kdk-20261109/"
  },
  "975589ae-db30-40e1-8c5c-e383468033a8": {
-  "checksum": "3a0ea638bcfef8d50ef6e9d4b02e1f1372594f96d7821cda8f025c882c3db1eb",
+  "checksum": "d2e8f829b9915189c98b0e37f4d208c43ef2826a474b5ff64a5b4e0329c34d71",
   "current_maximum": null,
   "date": "2027-01-03",
   "measurements": {},
@@ -31012,6 +31018,12 @@
    "cab0ddcc-8ff6-472f-9a25-27891198fd0d": 0.99
   },
   "mt_v": 2,
+  "pending_target": {
+   "3307bb9e-7f7d-4723-b9f4-ded7cabb442a": 90.86,
+   "4efbad83-010a-4455-b82f-9d6bb258a595": 2.25,
+   "533831b2-4119-49e2-9f47-c0c4ef50dd3b": 5.89,
+   "cab0ddcc-8ff6-472f-9a25-27891198fd0d": 0.99
+  },
   "reprice": {
    "floor": null,
    "lead": 0.76,
@@ -36980,7 +36992,7 @@
  "b0bc7e3d-0f39-46f4-b0f0-98017a9308d1": {},
  "b18421a6-e897-463f-a8ce-9ef0a6c5f0cd": {},
  "b29ce4b9-79ad-4322-bcd2-b963bf463133": {
-  "checksum": "c1d888aa9e2dff5def026a65ee27ec128365df99406cf7b80be7ade7a523bfba",
+  "checksum": "57da5a2b7e967b9391933004047b57a18d400a0e65ce0d8f9731d07e86ae8b34",
   "current_maximum": null,
   "date": "2027-01-04",
   "measurements": {},
@@ -37183,7 +37195,7 @@
   "station": "klaipedos-ams"
  },
  "b3e65b94-9289-4abe-b0c7-fa65c74da8f5": {
-  "checksum": "e284fe804043016d317b1642777f933489fcb0de38f3872a64bbb6ad5099b77d",
+  "checksum": "1f8c2c8994810cd83bc9d0f3d59bea4a68285b91a9ca45d79cabf517c12dfec6",
   "current_maximum": null,
   "date": "2027-01-03",
   "measurements": {},
@@ -37194,6 +37206,12 @@
    "e5c27566-7276-4ff8-a48c-db7d70918739": 1.0
   },
   "mt_v": 2,
+  "pending_target": {
+   "0f5250a9-0e98-45c8-86ea-5abf7abd64c7": 2.59,
+   "1b2f0451-fcfa-4a6c-a25b-64534e3973c0": 37.28,
+   "4728c44e-b648-48ba-9666-d92ed710bb5f": 59.13,
+   "e5c27566-7276-4ff8-a48c-db7d70918739": 1.0
+  },
   "reprice": {
    "floor": null,
    "lead": 0.97,
