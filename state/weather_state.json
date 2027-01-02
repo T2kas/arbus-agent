@@ -31012,31 +31012,25 @@
   "date": "2027-01-03",
   "measurements": {},
   "model_target": {
-   "3307bb9e-7f7d-4723-b9f4-ded7cabb442a": 90.52,
-   "4efbad83-010a-4455-b82f-9d6bb258a595": 4.26,
-   "533831b2-4119-49e2-9f47-c0c4ef50dd3b": 4.23,
+   "3307bb9e-7f7d-4723-b9f4-ded7cabb442a": 90.9,
+   "4efbad83-010a-4455-b82f-9d6bb258a595": 2.24,
+   "533831b2-4119-49e2-9f47-c0c4ef50dd3b": 5.87,
    "cab0ddcc-8ff6-472f-9a25-27891198fd0d": 0.99
   },
   "mt_v": 2,
-  "pending_target": {
-   "3307bb9e-7f7d-4723-b9f4-ded7cabb442a": 90.86,
-   "4efbad83-010a-4455-b82f-9d6bb258a595": 2.25,
-   "533831b2-4119-49e2-9f47-c0c4ef50dd3b": 5.89,
-   "cab0ddcc-8ff6-472f-9a25-27891198fd0d": 0.99
-  },
   "reprice": {
    "floor": null,
-   "lead": 0.76,
+   "lead": 0.7,
    "models": {
-    "ecmwf_aifs025_single": 2.8,
-    "icon_seamless": 2.7,
+    "ecmwf_aifs025_single": 3.0,
+    "icon_seamless": 2.8,
     "ukmo_seamless": 3.0
    },
-   "move_pp": 4.1,
-   "mu": 2.95,
-   "sigma": 0.58
+   "move_pp": 2.0,
+   "mu": 3.07,
+   "sigma": 0.56
   },
-  "repriced_at": "2027-01-02T16:40:51.269312+00:00",
+  "repriced_at": "2027-01-02T18:15:49.467824+00:00",
   "resolved": false,
   "station": "vilniaus-ams"
  },
@@ -37200,31 +37194,25 @@
   "date": "2027-01-03",
   "measurements": {},
   "model_target": {
-   "0f5250a9-0e98-45c8-86ea-5abf7abd64c7": 4.05,
-   "1b2f0451-fcfa-4a6c-a25b-64534e3973c0": 34.94,
-   "4728c44e-b648-48ba-9666-d92ed710bb5f": 60.02,
+   "0f5250a9-0e98-45c8-86ea-5abf7abd64c7": 2.59,
+   "1b2f0451-fcfa-4a6c-a25b-64534e3973c0": 37.28,
+   "4728c44e-b648-48ba-9666-d92ed710bb5f": 59.14,
    "e5c27566-7276-4ff8-a48c-db7d70918739": 1.0
   },
   "mt_v": 2,
-  "pending_target": {
-   "0f5250a9-0e98-45c8-86ea-5abf7abd64c7": 2.59,
-   "1b2f0451-fcfa-4a6c-a25b-64534e3973c0": 37.28,
-   "4728c44e-b648-48ba-9666-d92ed710bb5f": 59.13,
-   "e5c27566-7276-4ff8-a48c-db7d70918739": 1.0
-  },
   "reprice": {
    "floor": null,
-   "lead": 0.97,
+   "lead": 0.7,
    "models": {
-    "ecmwf_aifs025_single": 4.0,
-    "icon_seamless": 4.5,
-    "ukmo_seamless": 4.8
+    "ecmwf_aifs025_single": 4.1,
+    "icon_seamless": 4.7,
+    "ukmo_seamless": 4.7
    },
-   "move_pp": 6.6,
-   "mu": 4.6,
-   "sigma": 0.95
+   "move_pp": 2.3,
+   "mu": 4.68,
+   "sigma": 0.89
   },
-  "repriced_at": "2027-01-02T11:45:49.236410+00:00",
+  "repriced_at": "2027-01-02T18:15:49.467824+00:00",
   "resolved": false,
   "station": "klaipedos-ams"
  },
